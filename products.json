@@ -160,27 +160,6 @@
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-tapa-pu-rosa-marra-n-quinceaa-era"
   },
   {
-    "id": 9531236581596,
-    "name": "Tira Magnética para Dios Todo Es Posible",
-    "cost": 3790,
-    "price": 4700,
-    "old": 4690,
-    "available": true,
-    "sku": "6006937112742",
-    "isbn": "6006937112742",
-    "cat": "Regalos",
-    "tags": [
-      "Autor Christian Art Gifts",
-      "Mastercategory Regaleria",
-      "Publisher CHRISTIAN ART GIFTS",
-      "Section Tiras Magneticas"
-    ],
-    "description": "Estas tiras magnéticas de colores vivos llevan escrito un versículo de la Biblia acompañado de diseños y gráficos modernos y llamativos. Son perfectas para colocar en refrigeradores, casilleros, cubículos o en cualquier otra superficie magnética. Por su tamaño, son un medio ideal para llevar palabras de inspiración y ánimo a cualquier parte; se pueden mandar por correo en una carta y caben en cualquier espacio haciendo de estas tiras económicas y prácticas el regalo ideal. Esta tira de fondo amarillo está adornada con estrellas y lleva escrito el versículo de Mateo 19:26 «para Dios todo es posible». Tamaño: 7 ½\" x ¾\" (190 x 19 mm)",
-    "image": "https://covers.openlibrary.org/b/isbn/6006937112742-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/tira-magnetica-para-dios-todo-es-posible"
-  },
-  {
     "id": 9531236155612,
     "name": "¿Estamos Juntos en Verdad?",
     "cost": 37990,
@@ -340,31 +319,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9798890980076-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-grande-tamano-manual-leon-de-juda-3d-bronce-simil-piel"
-  },
-  {
-    "id": 9119059017948,
-    "name": "Biblia RVR 1960 Compacta Marrón Índice Cierre",
-    "cost": 42990,
-    "price": 53700,
-    "old": 165990,
-    "available": false,
-    "sku": "9780829774009",
-    "isbn": "9780829774009",
-    "cat": "Biblias",
-    "tags": [
-      "BLACK FRIDAY",
-      "Features Font Size Compacta",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher VIDA",
-      "TOP 40 BLACK FRIDAY",
-      "Translation RVR 1960"
-    ],
-    "description": "La Biblia RVR 1960 Compacta, Letra Grande y Cómoda es una Biblia en español que incluye el texto completo de la Reina-Valera Revisión 1960, el texto bíblico más usado en español. Esta edición especial, con letra grande en la innovadora fuente Comfort Print®, será la favorita de todos los lectores que deseen sumergirse en la Palabra de Dios sin distracciones gracias a su alta legibilidad. Disfrute de su tiempo leyendo y explorando la Palabra de Dios con esta hermosa Biblia, ideal para regalar. Cafetería Símil Piel Religión / Estudios Bíblicos / Profecía 336 paginas Público: Adultos Idioma: Español",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829774009-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-compactamarron-indice-cierre"
   },
   {
     "id": 9119058624732,
@@ -773,7 +727,7 @@
     "cost": 78990,
     "price": 98700,
     "old": 186990,
-    "available": true,
+    "available": false,
     "sku": "9781087739571",
     "isbn": "9781087739571",
     "cat": "Biblias",
@@ -910,7 +864,7 @@
     "cost": 22990,
     "price": 28700,
     "old": 26990,
-    "available": true,
+    "available": false,
     "sku": "9780789922779",
     "isbn": "9780789922779",
     "cat": "Libros",
@@ -1340,30 +1294,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780829774764-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-estudio-para-ninos-tapa-dura"
-  },
-  {
-    "id": 15406987411676,
-    "name": "Biblia RVR 1960 Letra Grande 12.5 puntos Tamaño Manual Tapa Flex Flores Rosas",
-    "cost": 68990,
-    "price": 86200,
-    "old": 84990,
-    "available": true,
-    "sku": "9798885163200",
-    "isbn": "9798885163200",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Regalo",
-      "Features Audience Mujeres",
-      "Features Font Size Letra Grande",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher Sociedad Biblica",
-      "Translation RVR 1960"
-    ],
-    "description": "Reina Valera 1960, tamaño manual (138x212 mm), cubierta Imitación piel, palabras de Jesús en rojo, concordancia , Concordancia de personajes bíblicos. ayudas, referencias cruzadas. 32 páginas a todo color con ayudas y esquemas. 12 mapas a todo color .Letra 12.5 puntos",
-    "image": "https://covers.openlibrary.org/b/isbn/9798885163200-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-grande-12-5-puntos-tamano-manual-tapa-flex-flores-rosas"
   },
   {
     "id": 9267642597596,
@@ -7086,7 +7016,7 @@
     "cost": 45990,
     "price": 57500,
     "old": 57990,
-    "available": true,
+    "available": false,
     "sku": "9780789928924",
     "isbn": "9780789928924",
     "cat": "Libros",
@@ -17243,7 +17173,7 @@
     "cost": 134990,
     "price": 168700,
     "old": 172990,
-    "available": true,
+    "available": false,
     "sku": "9781414314785",
     "isbn": "9781414314785",
     "cat": "Biblias",
@@ -17713,7 +17643,7 @@
     "cost": 49990,
     "price": 62500,
     "old": 61990,
-    "available": true,
+    "available": false,
     "sku": "9781496411310",
     "isbn": "9781496411310",
     "cat": "Libros",
@@ -20062,33 +19992,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9788482677033-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/diccionario-enciclopedico-de-imagenes-y-simbolos-de-la-b"
-  },
-  {
-    "id": 8025909854428,
-    "name": "Diccionario Bíblico Ilustrado Baker",
-    "cost": 69990,
-    "price": 87500,
-    "old": 206990,
-    "available": false,
-    "sku": "9781949206067",
-    "isbn": "9781949206067",
-    "cat": "Libros",
-    "tags": [
-      "Autor Mark Strauss",
-      "Autor Peter Enns",
-      "Autor Tremper Longman III",
-      "BLACK FRIDAY",
-      "Formato Tapa Dura",
-      "Mastercategory Referencia",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher MONSGO",
-      "Section Diccionarios",
-      "TOP 40 BLACK FRIDAY"
-    ],
-    "description": "UNA COMPLETA REFERENCIA RÁPIDA para TEMAS BÍBLICOS La importancia de la Biblia para la formación espiritual no puede sobreestimarse. Es en las páginas de las Escrituras que llegamos a conocer a Dios a través de Jesucristo. A veces, el mundo bíblico puede parecer extraño y distante y el número de temas mencionados es virtualmente innumerable. El Diccionario Ilustrado Bíblico Baker le ayuda a leer la Biblia con mayor comprensión y confianza, ofreciendo fácil acceso a artículos sobre personas, lugares, cosas y eventos en las Escrituras, incluso si aparecen en un solo versículo. Es completa, con extensas referencias cruzadas a artículos relacionados; incluye artículos autorizados sobre los libros de la Biblia; y proporciona una referencia rápida a actualizada a investigaciones de estudios bíblicos, arqueológicos, geográficos, históricos y teológicos con más de Es un diccionario para usar con las versiones más populares de la Biblia: RVR 1960, DHH, LBLA, NTV, NVI, PDT, RVC, RVR 1995 y TLA ?1867 páginas a todo color ?400 ilustraciones a color, mapas y fotos ?5000 artículos por importantes académicos evangélicos. Completamente nuevo, actualizado, no técnico y fácil de usar, este completo diccionario bíblico será una referencia indispensable para su estudio personal de la Palabra de Dios o en preparación para la enseñanza. Tremper Longman III (Dr., Universidad de Yale) es el Profesor de Estudios Bíblicos Robert H. Gundry del Westmont College en Santa Barbara, California. Antes de llegar a Westmont, enseñó en el Westminster Theological Seminary en Filadelfia. Ha escrito y coescrito numerosos libros y comentarios, incluyendo los volúmenes sobre Job y Proverbios en el Comentario Baker sobra la Sabiduría y Salmos del Antiguo Testamento, el Comentario de Aplicación de la NIV sobre Daniel e Introducción al Antiguo Testameto.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781949206067-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/diccionario-biblico-ilustrado-baker"
   },
   {
     "id": 8025908314332,
@@ -23631,30 +23534,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780311031467-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/comentario-bmh-tomo-22-tesaloni"
-  },
-  {
-    "id": 9016011948252,
-    "name": "Biblia NBLA de Estudio de La Reforma Edición Condensada Marrón Claro",
-    "cost": 130990,
-    "price": 163700,
-    "old": 199990,
-    "available": true,
-    "sku": "9781642896725",
-    "isbn": "9781642896725",
-    "cat": "Biblias",
-    "tags": [
-      "Autor R.C. Sproul",
-      "Bible Type Biblias de Estudio Features Audience Pastores",
-      "BLACK FRIDAY",
-      "Mastercategory Biblias",
-      "NOVEDADES 2025",
-      "Publisher POIEMA",
-      "Translation NBLA"
-    ],
-    "description": "La Biblia de Estudio de la Reforma, Edición Condensada, ofrece un comentario conciso y de confianza en un formato portátil, cuidadosamente elaborado bajo la dirección editorial de R.C. Sproul y con la colaboración de 75 distinguidos teólogos y pastores de todo el mundo. Las notas han sido condensadas de la Biblia de Estudio de la Reforma a fin de ofrecer una solución más conveniente para uso cotidiano.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781642896725-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-nbla-de-estudio-de-la-reforma-edicion-condensada-marron-claro"
   },
   {
     "id": 9015990255836,
@@ -29678,7 +29557,7 @@
     "cost": 37990,
     "price": 47500,
     "old": 45990,
-    "available": true,
+    "available": false,
     "sku": "9781965296141",
     "isbn": "9781965296141",
     "cat": "Libros",
@@ -32978,28 +32857,6 @@
     "url": "https://vidalibros.com.co/products/la-respuesta-a-la-ansiedad"
   },
   {
-    "id": 8543365660892,
-    "name": "Evangelio",
-    "cost": 28990,
-    "price": 36200,
-    "old": 36990,
-    "available": false,
-    "sku": "9781087737195",
-    "isbn": "9781087737195",
-    "cat": "Libros",
-    "tags": [
-      "Autor Devon Provencher",
-      "Formato Tapa Dura",
-      "Mastercategory Niños",
-      "Publisher BROADMAN HOLMAN",
-      "Section Niños"
-    ],
-    "description": "Cada libro en la serie deTeología Grande para corazones pequeños presenta una idea Grande de la Biblia con definiciones concisas e ilustraciones cautivadoras que ayudarán a las mentes jóvenes a obtener un entendimiento fundamental de la Palabra de Dios. Cada volumen está escrito para complementar a los demás y está diseñado para ayudar a los niños a desarrollar un marco teológico cohesivo que incluya a Dios, Jesús, la creación, la humanidad y el evangelio. Esto te permitirá comenzar a tener conversaciones cruciales con tus hijos a la edad más temprana posible. Each book in the Big Theology for Little Hearts series introduces a big idea from the Bible with concise definitions and engaging illustrations to help young minds gain a foundational understanding of God's word. With each volume written to complement all the others, this series is designed to help children develop a cohesive framework of theology that includes God, creation, humanity, Jesus, and the gospel-allowing you to start having crucial conversations with your children as early as possible.About the AuthorDevon Provencher (MA, Southern Baptist Theological Seminary) invirtió tres años en el ministerio para universitarios con la junta de misiones North American Mission Board. Devon es miembro de Third Avenue Baptist Church en Louisville, Kentucky. Jessica Robyn Provencher es ilustradora, esposa de Devon y madre de tres hijos. Estudió artes en la Universidad Bautista de California y ahora diseña productos para Illustrated Faith. Aparte de ilustrar retratos familiares, es autora deABC: An Illustrated Alphabet Primer. Jessica es miembro de la Iglesia Bautista Third Avenue en Louisville, Kentucky. Devon Provencher (MA, Southern Baptist Theological Seminary) spent three years in college ministry with the North American Mission Board. Devon is a member of Third Avenue Baptist Church in Louisville, Kentucky. Jessica Robyn Provencher is an illustrator, the wife of Devon, and a mom of three children. She studied visual arts at California Baptist University and now designs products for Illustrated Faith, illustrates custom family portraits, and is the author ofABC: An Illustrated Alphabet Primer. Jessica is a member of Third Avenue Baptist Church in Louisville, Kentucky.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781087737195-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/evangelio"
-  },
-  {
     "id": 8543365136604,
     "name": "El Milagro de la Paz",
     "cost": 12490,
@@ -34282,7 +34139,7 @@
     "cost": 34990,
     "price": 43700,
     "old": 41990,
-    "available": true,
+    "available": false,
     "sku": "9780825418150",
     "isbn": "9780825418150",
     "cat": "Libros",
@@ -64742,7 +64599,7 @@
     "cost": 7690,
     "price": 9600,
     "old": 11490,
-    "available": true,
+    "available": false,
     "sku": "9781642895889",
     "isbn": "9781642895889",
     "cat": "Libros",
@@ -81858,8 +81715,8 @@
       "Translation RVR 1960"
     ],
     "description": "La Biblia de letra súper gigante es nuestra edición más fácil de leer. Es ideal para la lectura o estudio sin esfuerzo. El tipo de letra, diseñado exclusivamente para Biblias Holman, es el doble del tamaño promedio de otras Biblias. Las referencias y ayudas adicionales son el complemento perfecto al texto de la Reina-Valera 1960, la versión preferida en español. Esta Biblia le permite disfrutar plenamente de la lectura de la Palabra. Características:Referencias en cadenaConcordancia temáticaPanorama histórico de la BibliaPlan de lectura anualBuenas nuevas de salvaciónPalabras de Cristo en rojo.Introducción y bosquejo de cada libroArmonía de los EvangeliosMapas a todo colorAtributos de JesúsPalabras de aliento para tu caminar con Dios The Super Giant Print Bible is our easiest to read. It is ideal for an effortless Bible reading or study. The typeface, exclusively designed for Biblias Holman, is twice the average size of other Bibles The references and additional tools are the perfect complement to the Reina Valera 1960 text, the most preferred version in Spanish. This Bible allows you fully enjoy the reading of the Word. Features:Cross-referencesConcordanceOverview of the Bible?s historyRead the Bible in a yearThe Good News of salvationWords of Christ in redIntroduction & outline of each bookHarmony of the GospelsFull-color MapsAttributes of JesusWords of encouragement for your walk with God",
-    "image": null,
-    "cover_source": null,
+    "image": "https://covers.openlibrary.org/b/isbn/9781462791323-L.jpg",
+    "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/rvr-1960-biblia-letra-super-gigante-aqua-simil-piel"
   },
   {
@@ -85662,8 +85519,8 @@
       "Section Jovenes"
     ],
     "description": "Doce lecciones listas para usarse en grupos juveniles que son perfectas para grupos de escuela dominical, reuniones juveniles o ministerios de grupos pequeños. Las lecciones están diseñadas para estimular el aprendizaje y contienen ilustraciones y diagramas para hacer el aprendizaje más efectivo. Tienen un enfoque totalmente contemporáneo y adecuado a la juventud del nuevo siglo. Usan lecciones interactivas, dramatizaciones, diálogo y discusiones. No hay productos semejantes en el mercado. About the Author Germán Ortíz es pastor de jóvenes en Buenos Aires Argentina y ha sido el fundador de Liderazgo y Adolescencia, Grupo de Amigos (LAGRAM) y ministerio que trabaja en el evangelismo y discipulado de adolescentes. Es autor y conferencista Internacional.Howard Andruejol es pastor e ingeniero y tiene más de 15 años de experiencia en el ministerio juvenil a tiempo completo. Ha sido facilitador de entrenamientos y proyectos para líderes juveniles en diferentes ciudades de América Latina y hoy es el Director del instituto Especialidades Juveniles en Guatemala y el Editor Ejecutivo de la revista Líder Juvenil. Además de pastor de la Iglesia El Mansaje de Vida en la capital Guatemalteca, Howard posee un espacio radial llamado (El Bunker) que es ampliamente escuchado por la juventud latinoamericana a través del Internet en www.elbunker.net",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829765977-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/lecciones-biblicas-creativas-genesis-especialidades-juveniles-lecciones-biblicas-creativas-spanish-edition-1"
   },
   {
