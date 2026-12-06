@@ -545,7 +545,7 @@
     "cost": 74990,
     "price": 93700,
     "old": 165990,
-    "available": true,
+    "available": false,
     "sku": "9780829774009",
     "isbn": "9780829774009",
     "cat": "Biblias",
@@ -893,7 +893,7 @@
     "cost": 26990,
     "price": 33700,
     "old": 33990,
-    "available": true,
+    "available": false,
     "sku": "9786125026057",
     "isbn": "9786125026057",
     "cat": "Libros",
@@ -1207,30 +1207,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780311031429-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/cbmh-18-hechos-2"
-  },
-  {
-    "id": 8684907725020,
-    "name": "Biblia RVR 1960 Promesas Letra Grande Tamaño Manual Rosada",
-    "cost": 74990,
-    "price": 93700,
-    "old": 123990,
-    "available": false,
-    "sku": "9780789925763",
-    "isbn": "9780789925763",
-    "cat": "Biblias",
-    "tags": [
-      "Features Font Size Letra Grande",
-      "Features Font Size Tamaño Manual",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "Publisher UNILIT",
-      "Puntaje Letra 12",
-      "Translation RVR 1960"
-    ],
-    "description": "En nuestra Biblia de Promesas se resaltan más de 1?800 promesas y palabras de afirmación de nuestro Dios para nosotros. Dios tiene las palabras que necesitamos tanto en nuestros momentos de mayor angustia como nuestros episodios de mayor celebración. Las promesas de Dios te acompañan en todo momento y para siempre. La nueva tipografía a 12 puntos y su elegante y delgado diseño, en múltiples y exclusivas opciones, permite una agradable lectura, estudio e interacción con el texto bíblico.Más de diez millones de ejemplares de Biblias de Promesas distribuidas a nivel mundial.La Palabra y las promesas de Dios en un tamaño fácil de llevar y leerCaracterísticas: Texto bíblico de la Reina-Valera 1960, la versión preferida de los hispanohablantes Más de 1800 promesas y palabras de afirmación resaltadas para una fácil consulta y aplicación personal Tipografía de fácil lectura y letra gigante de 12 pts. Palabras del Señor Jesús en rojo Referencias cruzadas Plan de salvación Sección de promesas por temas Índice de promesas Concordancia breve Mapas Cinta marcadora Cremallera e índice opcionales en todos los estilosOur Promise Bible highlights more than 1,800 promises and words of affirmation from our God to us. God has the words we need both in our times of deepest anguish and our episodes of greatest celebration. God's promises are with you at any time and forever. The new 12-point typeface and its elegant and slim design, in multiple and exclusive options, allows for a pleasant reading, study and interaction with the biblical text.More than ten million copies of Promise Bibles distributed worldwide.God's Word and promises in an easy to carry and read size.Features: Bible text from the Reina-Valera 1960, the preferred version of Spanish speakers Over 1,800 promises and words of affirmation highlighted for easy reference and personal application Easy to read typography and giant 12 pt. font Words of the Lord Jesus in red Cross references Salvation Plan Promises section by subject Promises index Short concordance Maps Marker ribbon Optional zipper and index on all styles",
-    "image": "https://covers.openlibrary.org/b/isbn/9780789925763-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-promesas-letra-grande-tamano-manual-rosada"
   },
   {
     "id": 8684906840284,
@@ -2508,30 +2484,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781602550612-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/como-influenciar-personas"
-  },
-  {
-    "id": 8025896583388,
-    "name": "Biblia RVR 1977 de Estudio Mensaje Profético y Escatológico Tapa Dura Interior a Dos Colores",
-    "cost": 99990,
-    "price": 125000,
-    "old": 206990,
-    "available": false,
-    "sku": "9788482679051",
-    "isbn": "9788482679051",
-    "cat": "Biblias",
-    "tags": [
-      "Autor Alfonso Ropero",
-      "Autor Jose Maria De Rus",
-      "Bible Type Biblias de Estudio",
-      "Formato Tapa Dura",
-      "Mastercategory Biblias",
-      "Publisher CLIE",
-      "Translation RVR 1977"
-    ],
-    "description": "¿Qué es la profecía bíblica? ¿Cómo me afecta? ¿Es la profecía bíblica algo más que el libro del Apocalipsis? La Biblia de Estudio del Mensaje Profético y Escatológico, editada por Alfonso Ropero y José María de Rus, es la primera Biblia de estudio que examina holísticamente las profecías bíblicas y los mandamientos divinos de forma global, histórica e integral, según los usos que de ellas hicieron los profetas y escritores bíblicos. La profecía NO es solo el anuncio de eventos futuros como escatología, eventos del porvenir o el final de los tiempos. También es la visión del cumplimiento del pasado, del presente y la relación entre esos tiempos cronológicos y el mensaje que nos da Dios por medio de esas profecías históricas e integrales. Mediante el aviso y amonestación, que llega hasta la amenaza, los profetas y escritores bíblicos intentan ganar la mente y los corazones de aquellos que se apartan o rechazan la voluntad de Dios. Y nos llama a reconducir nuestro camino y avivar nuestra fe y obediencia. Las notas están clasificadas para identificar rápidamente el contenido de la nota, y así seleccionar el concepto clave que se quiere usar en el estudio. Proféticas Contextuales Doctrinales Devocionales Filológicas Exegéticas Un gran Valor de las notas son la correspondencia y relación que se establece entre el Antiguo y el Nuevo Testamento, y que están marcada en las notas de estudio para su seguimiento. La idea de esta Biblia es contribuir a instruir y formar en la lectura profética de la Biblia en su conjunto o globalmente, pero también para enriquecernos espiritual y moralmente, y poder caminar con más fuerza e ilusión en Nuestro Señor Jesucristo.",
-    "image": "https://covers.openlibrary.org/b/isbn/9788482679051-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1977-de-estudio-mensaje-profetico-y-escatologico-tapa-dura-interior-a-dos-colores"
   },
   {
     "id": 8025896386780,
@@ -11345,7 +11297,7 @@
     "cost": 111990,
     "price": 140000,
     "old": 144990,
-    "available": true,
+    "available": false,
     "sku": "9780829774351",
     "isbn": "9780829774351",
     "cat": "Biblias",
@@ -13158,7 +13110,7 @@
     "cost": 53990,
     "price": 67500,
     "old": 68990,
-    "available": true,
+    "available": false,
     "sku": "9781496488954",
     "isbn": "9781496488954",
     "cat": "Biblias",
@@ -13497,33 +13449,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9798400500787-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-bilingue-nlt-ntv-rustica-blue-watercolor"
-  },
-  {
-    "id": 9016010866908,
-    "name": "Biblia RVR 1960 Compacta Duotono Lila Símil Piel con Índice y Cierre",
-    "cost": 103990,
-    "price": 130000,
-    "old": 130990,
-    "available": false,
-    "sku": "9798885169578",
-    "isbn": "9798885169578",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Regalo",
-      "Features Audience Jovenes",
-      "Features Font Size Letra Grande",
-      "Features Format Biblias Compactas",
-      "Format Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher ABBA BIBLES",
-      "Translation RVR 1960",
-      "Type Biblias"
-    ],
-    "description": "Reina Valera 1960, tamaño compacto (110x160 mm), I/piel con cierre e índice, canto dorado palabras de Jesús en rojo. Concordancia amplia de palabras de la Biblia, concordancia personajes. 32 páginas a todo color con ayudas y esquemas. 12 mapas a todo color .Referencias cruzadas. Letra: 12 puntos.",
-    "image": "https://covers.openlibrary.org/b/isbn/9798885169578-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-compacta-duotono-lila-lila-simil-piel-con-indice-con-cierre"
   },
   {
     "id": 9016009720028,
@@ -19351,30 +19276,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780789900746-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/el-profeta-elias-la-fe-y-obediencia-de-un-hombre-que-consagro-su-vida-al-servicio-de-dios"
-  },
-  {
-    "id": 8054030368988,
-    "name": "El Poder del Esposo que Ora: Favoritos",
-    "cost": 22990,
-    "price": 28700,
-    "old": 26990,
-    "available": true,
-    "sku": "9780789913517",
-    "isbn": "9780789913517",
-    "cat": "Libros",
-    "tags": [
-      "Autor Stormie Omartian",
-      "Formato Bolsillo",
-      "Mastercategory Bolsillo",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher UNILIT",
-      "Section Hombres",
-      "Section Oracion"
-    ],
-    "description": "No hay mejor manera de amar a su esposa que orar por ella. Usted encontrará el gozo y la esperanza que viene del Dios que oye y contesta la oración en su matrimonio. About the Author No hay mejor manera de amar a su esposa que orar por ella. Usted encontrará el gozo y la esperanza que viene del Dios que oye y contesta la oración en su matrimonio.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780789913517-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/el-poder-del-esposo-que-ora"
   },
   {
     "id": 8054030303452,
@@ -31639,7 +31540,7 @@
     "cost": 49990,
     "price": 62500,
     "old": 61990,
-    "available": true,
+    "available": false,
     "sku": "9798384502340",
     "isbn": "9798384502340",
     "cat": "Libros",
@@ -32411,29 +32312,6 @@
     "image": null,
     "cover_source": null,
     "url": "https://vidalibros.com.co/products/pack-sticky-notes-alegria"
-  },
-  {
-    "id": 9016010113244,
-    "name": "Pack Libreta y Bolígrafo: La Senda de la Vida",
-    "cost": 47990,
-    "price": 60000,
-    "old": 56990,
-    "available": false,
-    "sku": "723592077419",
-    "isbn": null,
-    "cat": "Regalos",
-    "tags": [
-      "Author Abba Gifts",
-      "Mastercategory Regalos",
-      "Publisher ABBA GIFTS",
-      "Section Boligrafos",
-      "Section Notepads",
-      "Type Regalos"
-    ],
-    "description": "Regale este hermoso set de libreta con bolígrafo empacado en una caja. Toma notas con estilo, con un mensaje inspiracional. Tamaño con libreta: 148x210mm. 184 páginas",
-    "image": null,
-    "cover_source": null,
-    "url": "https://vidalibros.com.co/products/pack-libreta-y-boligrafo-2"
   },
   {
     "id": 9016007786716,
@@ -38696,7 +38574,7 @@
     "cost": 45990,
     "price": 57500,
     "old": 70990,
-    "available": true,
+    "available": false,
     "sku": "9781087738161",
     "isbn": "9781087738161",
     "cat": "Libros",
@@ -62421,8 +62299,8 @@
       "Section Iglesia"
     ],
     "description": "El autor de este libro trata temas como principales objeciones contra el diezmo, el diezmo y la segunda venida de Cristo, diezmar es contrario a la naturaleza humana, trampas para el que diezma, y sólo devolvemos lo que vino de las manos de Dios. From the Back Cover Based on the Bible and the experiences of many who tithe regularly, the author of this book deals with topics such as: main objections against tithing, tithing and the second coming, tithing is contrary to human nature, and we only return what came from God.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829704785-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/diezmo-y-bendiciones-una-invitacion-para-que-pruebe-a-dios"
   },
   {
@@ -91281,8 +91159,8 @@
       "Section Carismatico"
     ],
     "description": "El reino de Dios está cerca Durante su ministerio en la tierra, Jesús varias veces habló, explicó y definió el reino de Dios. Cuando anunció que el reino de Dios estaba cerca, fue un momento decisivo en la historia de la humanidad. ¿Pero qué quiso decir? ¿Cómo eso aplica a nuestras familias y comunidades hoy en día? En El Rey invisible y su reino, John Eckhardt presenta las buenas nuevas de las promesas de Dios para el mundo y cómo obtenerlas. Reta la visión negativa que muchos cristianos tienen del mundo; explica las realidades del reino de Dios que está aquí ahora y da respuestas a preguntas importantes como: · ¿Cuáles son las señales del reino de Dios? · ¿Cómo entramos y tenemos acceso a este reino?· ¿Cómo vivimos en este reino?· ¿Cómo operamos en el poder y la autoridad de este reino? ¡El Reino de Dios ha estado avanzando enérgicamente desde los días de Juan el Bautista y lo continúa haciendo hoy día! Descubra cómo apoderarse del reino de sanidad, liberación y fe, y cómo demostrar la autoridad sobre el poder de las tinieblas. About the Author El apóstol John Eckhardt es supervisor de los ministerios Crusaders Ministries, ubicado en Chicago, Illinois. Con el don de un gran llamado apostólico, él ha ministrado a través de los Estados Unidos y en el extranjero en más de 80 países. Es un conferencista muy buscado, produce el programa de televisiónPerfecting the Saints y es el autor de más de 20 libros, incluyendo el éxito de ventasOraciones que derrotan a los demonios, Oraciones que rompen maldiciones, Oraciones que traen sanidad, Oraciones que revelan el cielo en la tierra yTodavía Dios habla. Eckhardt reside en el área de Chicago con su esposa, Wanda, y sus cinco hijos.",
-    "image": null,
-    "cover_source": null,
+    "image": "https://covers.openlibrary.org/b/isbn/9781616383046-L.jpg",
+    "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/el-rey-invisible-y-su-reino"
   },
   {
