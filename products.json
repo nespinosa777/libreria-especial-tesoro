@@ -31,7 +31,7 @@
     "cost": 165990,
     "price": 207500,
     "old": 215990,
-    "available": true,
+    "available": false,
     "sku": "7899938420454",
     "isbn": "7899938420454",
     "cat": "Biblias",
@@ -77,7 +77,7 @@
     "cost": 18990,
     "price": 23700,
     "old": 23990,
-    "available": true,
+    "available": false,
     "sku": "723592080556",
     "isbn": null,
     "cat": "Regalos",
@@ -475,7 +475,7 @@
     "cost": 18990,
     "price": 23700,
     "old": 28990,
-    "available": true,
+    "available": false,
     "sku": "723592077877",
     "isbn": null,
     "cat": "Regalos",
@@ -520,7 +520,7 @@
     "cost": 20990,
     "price": 26200,
     "old": 28990,
-    "available": true,
+    "available": false,
     "sku": "723592077440",
     "isbn": null,
     "cat": "Regalos",
@@ -628,35 +628,12 @@
     "url": "https://vidalibros.com.co/products/son-las-personas-buenas-por-naturaleza"
   },
   {
-    "id": 9015960895708,
-    "name": "Un Año en Sus Caminos",
-    "cost": 36990,
-    "price": 46200,
-    "old": 61990,
-    "available": false,
-    "sku": "9798384508939",
-    "isbn": "9798384508939",
-    "cat": "Libros",
-    "tags": [
-      "Author Broadman Holman",
-      "Formato Tapa Dura",
-      "Mastercategory Vida Cristiana",
-      "Publisher BROADMAN HOLMAN",
-      "Section Devocional",
-      "Type Libros"
-    ],
-    "description": "¿Quién no quisiera crecer en sabiduría? Todos necesitamos tiempo para meditar y crecer en sabiduría. La sabiduría se adquiere poco a poco, día a día. Un año en Sus caminos es un libro con 365 devocionales que nos ayudarán y motivarán a centrar nuestro tiempo en la Palabra. Un año en Sus caminos nos da la oportunidad de meditar en la Palabra y conocer a Dios cada día del año. Este devocional nos permite aplicar las Escrituras a nuestra vida diaria y crecer en sabiduría.Who wouldn't want to grow in wisdom? We all need time to meditate and grow in wisdom. Wisdom is acquired little by little, day by day. A Year in His Ways is a book with 365 devotionals that will help and motivate us to focus our time on the Word. Un año en Sus caminos allows us to meditate on the Word and know God every day of the year. This devotional allows us to apply the Scriptures to our daily lives and grow in wisdom.",
-    "image": "https://covers.openlibrary.org/b/isbn/9798384508939-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/un-ano-en-sus-caminos"
-  },
-  {
     "id": 8945863655644,
     "name": "Al Borde del Oscuro Mar de las Tinieblas - Libro 1 Saga Wingfeather",
     "cost": 65990,
     "price": 82500,
     "old": 82990,
-    "available": true,
+    "available": false,
     "sku": "9781430083566",
     "isbn": "9781430083566",
     "cat": "Libros",
@@ -833,29 +810,6 @@
     "url": "https://vidalibros.com.co/products/tus-cicatrices-son-hermosas-pa"
   },
   {
-    "id": 8684912214236,
-    "name": "Diez Mujeres de la Biblia",
-    "cost": 61990,
-    "price": 77500,
-    "old": 76990,
-    "available": false,
-    "sku": "9781418599362",
-    "isbn": "9781418599362",
-    "cat": "Libros",
-    "tags": [
-      "Autor Max Lucado",
-      "Formato Rustica",
-      "Mastercategory Referencia",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher GRUPO NELSON",
-      "Section Referencia"
-    ],
-    "description": "Un estudio bíblico de 10 secciones en el que Max Lucado le lleva a conocer a profundidad a 10 mujeres de la Biblia y lo que se puede aprender de sus experiencias.Ni siquiera sabemos algunos de sus nombres. A algunas se las menciona sólo por su nacionalidad. A otras se las conoce sólo por el lugar en donde vivían. Algunas llegarían a ser reinas, en tanto que otras vivirían en los márgenes de la sociedad. Una daría luz a una nación, y otra daría a luz al Mesías. A menudo se pasa por alto su cultura o se resta la importancia a las contribuciones de las mujeres, y sin embargo los escritores de las Escrituras hallaron a estas mujeres y el papel que ellas cumplieron asombrosamente para narrar la historia de Dios.Al estudiar las vidas de las mujeres de la Biblia hallamos verdades importantes que Dios quiere que captemos. Vivieron en un mundo diferente al nuestro, pero nosotros enfrentamos las mismas circunstancias que ellas. Y sin embargo, incluso más, estas mujeres nos muestran que hay un Dios que nos ve, y ve dónde estamos, y nos ama por lo que somos. Es el que se cierne sobre todas las páginas de la Biblia, forjando vidas, rescatando corazones, sanando enfermedades, revivificando a la vida lo que estuvo muerto, y asignando altas vocaciones a los que escogen seguirle y tienen fe en él.En este cuaderno de trabajo de 10 sesiones, Max Lucado relata algunas de las experiencias favoritas de estas 10 mujeres: Sara, Abigaíl, Ester, la samaritana, María Magdalena y otras, y describe lo que las distinguió.CADA SESIÓN INCLUYE:50 estudios bíblicos a profundidad para ayudarle a estudiar los relatos bíblicosPuntos diarios para recordar, para ayudarle a resumir los puntos claveOraciones diarias para ayudarle a concentrar sus pensamientos y avanzar en su tiempo de quietudVersículos semanales para memorizar para ayudarle a guardar en su corazón la palabra de DiosNotas adicionales para ayudarle a dirigir a un grupo en este estudioDiez Mujeres de la Biblia es ideal para uso individual o de un grupo pequeño.Ten Women of the Bible As we study the lives of the women in the Bible, we find important truths that God wants us to grasp. They lived in a different world than our own, but we find ourselves facing the same issues they faced. Yet even more, these women show us there is a God who sees us where we are and loves us for who we are. He is the one who hovers over all the pages of the Bible, shaping lives, rescuing hearts, healing sicknesses, raising what was dead to life, and assigning high callings to those who choose to follow him and have faith in him.In this 10-session workbook, Max Lucado tells some of his favorite accounts of these ten women-Sarah, Abigail, Esther, the Samaritan Woman, Mary Magdalene, and others-and describes what set them all apart.EACH SESSION INCLUDES50 in-depth Bible studies to help you navigate the stories in ScriptureDaily points to remember to help you summarize the key pointsDaily prayers to help you focus your thoughts and move into your quiet timeWeekly memory verses to help you hide God's word in your heartAdditional notes to help you lead a group through the studyTen Women of the Bible is ideal for both individual use and for study in a small-group setting.About the AuthorDesde su inicio en el Ministerio en 1978, Max Lucado ha servido a iglesias en Miami, Florida; Río de Janeiro, Brasil y San Antonio, Texas. Actualmente sirve como ministro principal en la Iglesia de Oak Hills en San Antonio. Es el autor inspiracional más vendido de Estados Unidos con más de 140 millones de libros impresos.Siga su sitio web en MaxLucado.comFacebook.com/Max LucadoTwitter.com/MaxLucado",
-    "image": "https://covers.openlibrary.org/b/isbn/9781418599362-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/diez-mujeres-de-la-biblia-sc"
-  },
-  {
     "id": 8684909199580,
     "name": "Comentario BMH: Tomo 18 Hechos",
     "cost": 53990,
@@ -951,51 +905,6 @@
     "url": "https://vidalibros.com.co/products/biblia-nbla-artistica-ilustrada-rosa-tapa-dura"
   },
   {
-    "id": 8543370281180,
-    "name": "Planificador 2024-2025 Catalejo",
-    "cost": 11990,
-    "price": 15000,
-    "old": 16990,
-    "available": false,
-    "sku": "9781648490712",
-    "isbn": "9781648490712",
-    "cat": "Regaleria",
-    "tags": [
-      "Autor Prats",
-      "Mastercategory Regaleria",
-      "NOVEDADES JUNIO 2024",
-      "NOVEDADES SEPTIEMBRE 2023",
-      "Publisher PRATS",
-      "Section Agendas y Calendarios"
-    ],
-    "description": "Planificador 2024-2025 Catalejo",
-    "image": "https://covers.openlibrary.org/b/isbn/9781648490712-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/planificador-2024-2025-taza"
-  },
-  {
-    "id": 8543366578396,
-    "name": "Juego de las Preguntas Bíblicas. Nivel Maestro Juego con 52 Cartas en Caja Metálica",
-    "cost": 18990,
-    "price": 23700,
-    "old": 28990,
-    "available": false,
-    "sku": "723592076467",
-    "isbn": null,
-    "cat": "Regaleria",
-    "tags": [
-      "Mastercategory Regaleria",
-      "OFERTA NAVIDENA",
-      "Publisher Abba Gifts",
-      "Section Juegos",
-      "Section Regaleria"
-    ],
-    "description": "Juego de las preguntas bíblicas. Nivel maestro Juego con 52 cartas en caja metálica. Más de 150 preguntas, tres modalidades de juego.",
-    "image": null,
-    "cover_source": null,
-    "url": "https://vidalibros.com.co/products/juego-de-las-preguntas-biblicas-nivel-maestro-juego-con-52-cartas-en-caja-metalica"
-  },
-  {
     "id": 8543362646236,
     "name": "Caja Metálica con 50 Promesas. Promesas de Fe",
     "cost": 18990,
@@ -1015,31 +924,6 @@
     "image": null,
     "cover_source": null,
     "url": "https://vidalibros.com.co/products/caja-metalica-con-50-promesas-promesas-de-fe-50-tarjetas-con-promesas-biblicas-en-caja-metalica-de-bello-diseno-tamano-de-las-tarjetas-40x80-mm-en-el-reverso-hay-espacio-para-una-dedicatoria"
-  },
-  {
-    "id": 8543355896028,
-    "name": "Biblia NVI Económica Letra Grande Rústica",
-    "cost": 32990,
-    "price": 41200,
-    "old": 40990,
-    "available": false,
-    "sku": "9780829772685",
-    "isbn": "9780829772685",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias Economicas",
-      "Features Audience Iglesias",
-      "Features Font Size Letra Grande",
-      "Formato Rustica",
-      "Mastercategory Biblias",
-      "Publisher VIDA",
-      "Section",
-      "Translation NVI"
-    ],
-    "description": "La NVI Letra Grande es un clásico moderno ahora con el texto revisado 2022 de la Nueva Versión Internacional.Un Biblia de bajo costo que incluye la tipografía Comfort Print®; la cual es ideal para el trabajo ministerial y congregacional.Diseñada por expertos para el texto de la Nueva Versión Internacional (NVI), el exclusivo tipo de letra Comfort Print® de Vida ofrece una experiencia de lectura suave que complementa la traducción de la Biblia al español contemporáneo más leída.Esta Biblia económica contiene: Texto completo de la Nueva Versión Internacional (2022), preciso, legible y claro Prefacio de la NVI Glosario ¿Cómo puedes conocer a Dios personalmente? Plan de salvación Plan de lectura Tabla de pesos, medidas y monedas Tamaño de letra de 9 puntos Tipografía exclusiva NVI Comfort Print® de VidaNVI Revised Text 2022, Economy Large Print Edition, Soft CoverThe New International Version of the Bible is a modern classic that now includes the revised 2022 text of the NVI.A low-cost NIV Bible featuring a new Comfort Print® font that makes it ideal for ministerial and congregational work.This economy Bible Includes: Complete text of the accurate, readable, and clear Nueva Versión Internacional (2022) Preface of the NVI Glossary of words How can you know God personally? Plan of Salvation Reading plan Table of weights and measures Font size 9 Vida’s Exclusive NVI Comfort Print® typeface",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829772685-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-nvi-economica-letra-grande-rustica"
   },
   {
     "id": 8274483347676,
@@ -1136,28 +1020,6 @@
     "url": "https://vidalibros.com.co/products/la-clave-de-navidad-devocionales-diarios-para-celebrar-el-adviento-spanish-edition"
   },
   {
-    "id": 8274453201116,
-    "name": "Escoge el Gozo: Devocionales de 3 Minutos para Mujeres",
-    "cost": 14490,
-    "price": 18100,
-    "old": 24990,
-    "available": false,
-    "sku": "9781643526690",
-    "isbn": "9781643526690",
-    "cat": "Libros",
-    "tags": [
-      "Autor Casa Promesa",
-      "Formato Bolsillo",
-      "Mastercategory Bolsillo",
-      "Publisher CASA PROMESA",
-      "Section Vida Cristiana"
-    ],
-    "description": "Choose Joy Today! Got 3 minutes to spare? You'll find the spiritual pick-me-up you need in Choose Joy: 3-Minute Devotions for Women. Written especially the twenty-first-century woman, this delightful devotional packs a powerful dose of comfort, encouragement, and joy into just-right-sized readings. Minute 1: scripture to meditate on; Minute 2: a short devotional reading; Minute 3: a prayer to jump-start a conversation with God. This portable package makes a fabulous any-occasion gift for every woman. ¡Escoge hoy el gozo! ¿Puedes sacar tres minutos? En Escoge el gozo: Devocionales de 3 minutos para mujeres las lectoras encontrarán el reconstituyente espiritual que desean. Escrito de manera especial para la mujer del siglo XXI, este maravilloso devocional contiene una poderosa dosis de consuelo, estímulo y gozo en sus lecturas de tamaño ideal. Primer minuto: versículos en los que meditar; segundo minuto: una breve lectura devocional; tercer minuto: una oración para impulsar una conversación con Dios. Esta manejable presentación es un regalo fantástico para todas las mujeres en cualquier ocasión. About the Author Barbour Publishing is a leading Christian book publisher offering bestselling books featuring exceptional value, biblical encouragement, and the highest quality. Barbour is the home of New York Times Bestselling author Wanda E. Brunstetter along with well-known fiction authors Gilbert Morris, Olivia Newport, Michelle Griep and many others. If your interest is Christian Living or Bible Reference, you?ll find excellent titles by bestselling authors Josh McDowell, Jonathan McKee, Debora Coty, and Stephen M. Miller?s The Complete Guide to the Bible. Barbour also publishes the top classic devotionals God Calling by A.J. Russell, and Come Away My Beloved by Frances J. Roberts. With inspirational Christian books available in all genres--fiction for adults and children, Bible Promise books, devotionals, Bibles, Bible reference, puzzle books, and gift books there's something for everyone to enjoy.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781643526690-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/escoge-el-gozo"
-  },
-  {
     "id": 8274447565020,
     "name": "Doctrinas Bíblicas",
     "cost": 24990,
@@ -1248,30 +1110,6 @@
     "url": "https://vidalibros.com.co/products/amor-debe-ser-firme-mm"
   },
   {
-    "id": 8054052454620,
-    "name": "Una Mujer Conforme al Corazón de Dios",
-    "cost": 18990,
-    "price": 23700,
-    "old": 26990,
-    "available": false,
-    "sku": "9780789914095",
-    "isbn": "9780789914095",
-    "cat": "Libros",
-    "tags": [
-      "Autor Elizabeth George",
-      "Formato Bolsillo",
-      "Mastercategory Bolsillo",
-      "OFERTA NAVIDENA",
-      "Publisher UNILIT",
-      "Section Mujeres",
-      "TOP 40 OFERTA NAVIDENA"
-    ],
-    "description": "Genuine peace and joy come when women follow God in every area of their lives, and become women after His own heart. The author shares practical, scriptural insights on how you can pursue God's priorities concerning: your husband, your children, your home, your walk with the Lord, and your ministry. Let God fulfill His greatest desire for you. About the Author Elizabeth George, whose books have sold more than 9 million copies, is the author of several books for teens (combined sales of 700,000), including A Young Woman's Guide to Making Right Choices, A Young Woman's Call to Prayer, and A Young Woman After God's Own Heart--A Devotional. She's taught high school and college students and currently teaches and speaks at Christian events worldwide. Elizabeth and her husband, Jim, have two married daughters.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780789914095-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/una-mujer-conforme-al-corazon-de-dios-favoritos"
-  },
-  {
     "id": 8054048325852,
     "name": "Biblia RVR 1960 para Regalos y Premios Negro Tapa Dura",
     "cost": 37990,
@@ -1294,30 +1132,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781433607974-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/rvr-1960-biblia-para-regalos-y-p-1"
-  },
-  {
-    "id": 8054030270684,
-    "name": "El Poder de la Madre que Ora",
-    "cost": 22990,
-    "price": 28700,
-    "old": 26990,
-    "available": false,
-    "sku": "9780789922779",
-    "isbn": "9780789922779",
-    "cat": "Libros",
-    "tags": [
-      "Autor Stormie Omartian",
-      "Formato Bolsillo",
-      "Mastercategory Bolsillo",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher UNILIT",
-      "Section Mujeres",
-      "Section Oracion"
-    ],
-    "description": "Toda mujer que desea una relación más íntima con Dios apreciará esta mirada refrescante al poder de la oración. About the Author Toda mujer que desea una relación más íntima con Dios apreciará esta mirada refrescante al poder de la oración.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780789922779-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/el-poder-de-la-madre-que-ora-bolsillo"
   },
   {
     "id": 8054029320412,
@@ -1367,49 +1181,6 @@
     "url": "https://vidalibros.com.co/products/comentario-exeg-y-exp-t-i-a-t-1"
   },
   {
-    "id": 8054024044764,
-    "name": "Caja de Evangelios de Juan Agua Viva 100/piezas",
-    "cost": 45990,
-    "price": 57500,
-    "old": 123990,
-    "available": false,
-    "sku": "AGUA0412",
-    "isbn": null,
-    "cat": "Libros",
-    "tags": [
-      "Bible Type Biblias Economicas",
-      "Features Audience Iglesias",
-      "Mastercategory Biblias",
-      "Publisher Agua Viva"
-    ],
-    "description": "Carton De Evangelios De Juan Agua Viva 100/Ctn",
-    "image": null,
-    "cover_source": null,
-    "url": "https://vidalibros.com.co/products/carton-de-evangelios-de-juan-agua-viva-100-ctn"
-  },
-  {
-    "id": 8054020669660,
-    "name": "Biblia RVR 1960 Mi Legado Colección Premier Piel Genuina Negra de Cabra Interior a Dos Colores Una Columna",
-    "cost": 410990,
-    "price": 513700,
-    "old": 829990,
-    "available": false,
-    "sku": "9780829702835",
-    "isbn": "9780829702835",
-    "cat": "Biblias",
-    "tags": [
-      "Features Audience Pastores",
-      "Formato Piel",
-      "Mastercategory Biblias",
-      "Publisher VIDA",
-      "Translation RVR 1960"
-    ],
-    "description": "La Reina Valera 1960 Biblia Mi Legado, Colección Premier, Una Columna combina la fina calidad artesanal con el elegante texto de una sola columna. Con una cubierta de piel de cabra suave, una encuadernación duradera con lomos forrados, papel europeo de Biblia de primera calidad, hermosos bordes dorados artísticos y tres marcadores de cinta, esta edición especial es un tesoro para toda una vida en la Palabra de Dios.El texto de la Biblia Reina Valera 1960 es el más utilizado en español. Esta edición especial en la innovadora y atractiva tipografía Comfort Print® 9, será la favorita de todo el que desea sumergirse en la lectura de la Palabra de Dios sin distracción, debido a su altísima legibilidad y la claridad del texto. Características Encuadernación cosida y alineada para hacerla flexible y resistenteCubierta de piel de cabra cosida a manoPapel europeo de Biblia de calidad superior, 36 GSMTres cintas marcadoras de 3/8 pulgadas (1 cm)Solapas generosasTexto íntegro de la Reina Valera 1960Amplios márgenesNodos en el lomoBorde dorado de las páginasDiseño de página a dos coloresLíneas del texto bíblico emparejadasLetra exclusiva fácil de leer Comfort Print® 9 Reina Valera 1960 Legacy Bible, Premium Goatskin Leather, Premier CollectionThe Reina Valera 1960 Legacy Bible, Premium Goatskin Leather, Premier Collection combines fine craftsmanship with the elegant single-column text. Featuring a supple goatskin leather cover, durable edge-lined binding, premium European Bible paper, beautiful art gilded edges, and three ribbon markers, this special edition is a treasure for a lifetime in God?s Word.Reina Valera 1960 is the Spanish version most popular. This special edition, in the attractive and innovative typesetting Comfort Print® 9, will be the favorite of many who want to immerse themselves in the reading of the Word of God without distractions, thanks to its high readability and textual clarity. Features include:Full text of the Reina Valera 1960Hand-bound in a supple goatskin leather coverSmyth-sewn and edge-lined construction for flexibility and durabilityPremium European Bible paper, 36 GSMThree double-sided satin ribbon markers, each 3/8 inch wideWide marginsGenerous yappSpine hubsArt gilt page edgesTwo-color page design throughoutLine-matched Bible text for clearer readingExclusive easy to read Comfort Print® font 9",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829702835-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-m-legado-coleccion-premier-negro-una-columna-interior-a-dos-colores"
-  },
-  {
     "id": 8054017360092,
     "name": "Biblia RVR 1960 ESV Bilingüe Letra Grande Piel Marrón",
     "cost": 130990,
@@ -1454,30 +1225,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780829702767-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-nbla-de-estudio-tapa-dura-interior-a-dos-colores"
-  },
-  {
-    "id": 8054014017756,
-    "name": "Biblia NBLA Devocional Mujer Verdadera Duotono Aqua",
-    "cost": 180990,
-    "price": 226200,
-    "old": 230990,
-    "available": false,
-    "sku": "9780825458859",
-    "isbn": "9780825458859",
-    "cat": "Biblias",
-    "tags": [
-      "Autor Nancy DeMoss Wolgemuth",
-      "Bible Type Biblias de Devocional",
-      "Features Audience Mujeres",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "Publisher PORTAVOZ",
-      "Translation NBLA"
-    ],
-    "description": "About the Author Nancy Leigh DeMoss es la anfitriona y maestra del programa Aviva nuestro corazón, que se transmite en inglés por más de 500 emisoras de radio en los Estados Unidos. Es también la autora del libro de más venta, Mentiras que las mujeres creen, y muchos más publicados por Editorial Portavoz.Nancy Leigh DeMoss is the host and teacher for Revive Our Hearts, a radio program for women heard daily on more than five hundred outlets in the USA. para mujeres que buscan arraigarse en el fundamento sólido de las Escrituras Esta Biblia ayudará a que las mujeres se conecten con la Palabra de Dios y la hagan parte integral de sus vidas, a través de las siguientes ayudas, entre otras:66 introducciones a los libros de la Biblia escritas por el pastor Sugel MichelénAmplios márgenes que facilitan la toma de notas, pensamientos y oraciones, o dibujar los versículos favoritosArtículos transformacionales enfocados en la feminidad bíblica365 lecturas devocionales escritas para la mujer de hoyVersión de la Biblia Nueva Biblia de las Americas This Bible will help women to connect with the Word of God and make it an integral part of their lives, through the following resources, among others: 66 introductions to the books of the Bible written by Pastor Sugel MichelénWide margins that make it easy to take notes, thoughts and sentences, or draw favorite versesTransformational articles focused on biblical femininity365 written devotional readings for today's womanNueva Biblia de las Americas translation",
-    "image": "https://covers.openlibrary.org/b/isbn/9780825458859-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-devocional-mujer-verdadera-nbla-duotono-aqua"
   },
   {
     "id": 8054013362396,
@@ -1555,7 +1302,7 @@
     "cost": 45990,
     "price": 57500,
     "old": 57990,
-    "available": true,
+    "available": false,
     "sku": "9781462791828",
     "isbn": "9781462791828",
     "cat": "Libros",
@@ -1671,7 +1418,7 @@
     "cost": 177990,
     "price": 222500,
     "old": 227990,
-    "available": true,
+    "available": false,
     "sku": "9780829770353",
     "isbn": "9780829770353",
     "cat": "Biblias",
@@ -1753,29 +1500,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9788417521981-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/la-historia-de-pablo-grandes-historias-para-pequenos-lectores"
-  },
-  {
-    "id": 8025928925404,
-    "name": "La Fórmula del Liderazgo",
-    "cost": 24990,
-    "price": 31200,
-    "old": 61990,
-    "available": false,
-    "sku": "9781535962537",
-    "isbn": "9781535962537",
-    "cat": "Libros",
-    "tags": [
-      "Autor Juan Sanchez",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "OFERTA NAVIDENA",
-      "Publisher BROADMAN HOLMAN",
-      "Section Liderazgo"
-    ],
-    "description": "Basado en 1 Timoteo 3, el Pastor Juan Sánchez nos entrega la formula que él exitosamente ha usado en su iglesia para preparar a nuevos líderes: Carácter + competencia + cuidado/tiempo = credibilidad. Based on 1 Timothy 3, Pastor Juan Sánchez provides a formula he has successfully used with his local church for developing new leaders: Character + competency + care/time = credibility. About the Author Juan Sánchez es pastor de la Iglesia Bautista Hight Point en Austin, Texas, y es miembro del Consejo de Coalición por el Evangelio y líder del movimiento reformado en Latinoamérica. Juan Sánchez, is Pastor of High Pointe Baptist, Austin, Texas, a member of The Gospel Coalition Council, and a leader of the Reformed movement in Latin America.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781535962537-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/la-formula-del-liderazgo-como-desarrollar-a-la-nueva-generacion-lideres-en-la-iglesia"
   },
   {
     "id": 8025928401116,
@@ -2194,25 +1918,6 @@
     "url": "https://vidalibros.com.co/products/dios-me-hizo-1-2-3-edicion-bilingue"
   },
   {
-    "id": 15547021164764,
-    "name": "Pack Navideño 6",
-    "cost": 54990,
-    "price": 68700,
-    "old": 182980,
-    "available": false,
-    "sku": "9781000300406",
-    "isbn": "9781000300406",
-    "cat": "Libros",
-    "tags": [
-      "OFERTA NAVIDENA",
-      "PACK NAVIDAD 2026"
-    ],
-    "description": "Pack Navideño 6 9781496445902 Biblia RVR 1960 Referencia Ultrafina Letra Grande Palabras de Jesús en Rojo Símil Piel Ciruela Tyndale 9781400233502 Jesús Escucha Sarah Young",
-    "image": "https://covers.openlibrary.org/b/isbn/9781000300406-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/pack-navideno-31"
-  },
-  {
     "id": 15547020804316,
     "name": "Pack Navideño 4",
     "cost": 59990,
@@ -2346,30 +2051,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/7898521806651-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-em-portugues-ra045lg-tapa-imitacion-cuero-negro"
-  },
-  {
-    "id": 9267639451868,
-    "name": "Biblia RVR 1960 Letra Grande Mamual Rosa Flores Índice",
-    "cost": 84990,
-    "price": 106200,
-    "old": 107990,
-    "available": false,
-    "sku": "9798893840896",
-    "isbn": "9798893840896",
-    "cat": "Biblias",
-    "tags": [
-      "Features Audience Mujeres",
-      "Features Font Size Letra Grande",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher ABBA",
-      "Translation RVR 1960"
-    ],
-    "description": "Tamaño de letra: 12 puntos El tipo de traducción de la Reina-Valera 1960 es de equivalencia formal, todo esto sin alterar el sentido básico del mensaje bíblico y preservando además el estilo y cadencia del texto de Reina.? Esta es la versión más aceptada por todas las iglesias de Latinoamérica y España. Esta edición de Biblia en Reina Valera 1960 es ideal para aquellas personas que quieran una Biblia de letra grande de 12 puntos y a la vez que sea un tamaño práctico para llevar. Contiene 32 páginas a todo color con ayudas. Características de la Biblia: - Palabras de Jesús en rojo - Referencias cruzadas a pie de página. - Abreviaturas e Introducciones por C.H Spurgeon y J.C. Ryle - Concordancia de 120 páginas - Genealogía de Jesús/Fiestas Judías - Parábolas y Milagros de Jesús - Plan de salvación - Pasajes y versículos claves de la Biblia. - Plan de lectura Bíblica - Mapas de tiempos Bíblicos a todo color - 12 Mapas a todo color - Tipología de los salmos - Plano del templo - Cronología de reyes y profetas - Promesas de Dios",
-    "image": "https://covers.openlibrary.org/b/isbn/9798893840896-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-grande-mamual-rosa-flores-indice"
   },
   {
     "id": 9267638272220,
@@ -2728,29 +2409,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781949206630-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/devocional-para-la-familia-tomo-2-buscando-a-dios-en-tu-hogar"
-  },
-  {
-    "id": 8054049472732,
-    "name": "Biblia RVR 1960 de Estudio Thompson Marrón Duo",
-    "cost": 195990,
-    "price": 245000,
-    "old": 249990,
-    "available": false,
-    "sku": "9780829757880",
-    "isbn": "9780829757880",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Estudio",
-      "Features Audience Pastores",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "Publisher VIDA",
-      "Translation RVR 1960"
-    ],
-    "description": "La Santa Biblia Thompson edición Especial para el Estudio Bíblico RVR 1960, ofrece una serie de herramientas enriquecedoras al momento de analizar cada rincón de la Palabra de Dios. Algo que hace ésta Biblia única son las notas en cadena escritas por el Dr. Thompson, contribuyendo aún más al entendimiento de las Escrituras.Entre el material que brinda, el lector encontrará una sección de temas de la vida cotidiana que lo guiarán a aplicar los principios de Dios de manera práctica y sencilla. El lector también descubrirá semblanzas de personajes bíblicos, notas arqueológicas, entre otros temas de gran ayuda. Igualmente cuenta con un útil buscador temático, siendo esta una característica importante de esta Biblia.Sin lugar a dudas, es una Biblia especial para estudiar a detalle y de manera profunda todos aquellos temas y personajes de interés para el crecimiento espiritual.Características:Más de 1,600 tópicos relacionados con la vida diaria que lo guiarán a versículos conectados a un tópico.100 tablas en cadena de las Escrituras.Notas arqueológicas.Semblanzas de los personajes prominentes de la Biblia.Lista de profecías cumplidas acerca de Jesús.Tablas de personajes.Mapas a todo color.Introducción a cada libro de la Biblia.Buscador temático.Special Edition Thompson Study Bible RVR 1960The Special Edition Thompson Study Bible RVR 1960 offers a series of enriching tools to analyze every corner of the Word of God. Something that makes this Bible unique is the chain notes written by Dr. Thompson, further contributing to the understanding of the Scriptures.Among the material it provides, the reader will find a section on topics from everyday life that will guide him to apply the principles of God in a practical and simple way. The reader will also discover portraits of Biblical characters, archaeological notes, among other helpful topics. It also has a useful thematic search engine, this being an important feature of this Bible.Undoubtedly, it is a special Bible to study in detail and in depth all those topics and characters of interest, for spiritual growth.Features:More than 1,600 topics related to daily life that will guide you to verses connected to the topic.100 chain tables of Scripture.Archaeological notes.Portraits of the prominent figures in the Bible.List of fulfilled prophecies about Jesus.Tables of characters.Maps in full color.Introduction to each book of the Bible.Thematic search engine. From the Back Cover The Thompson Study Bible is one of the most complete study Bibles you can find. It uses 1600 life related topics and a simple format. Many of the helps are moved up into the Scripture. Maps, charts, character studies all become relevant to the passage you are reading.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829757880-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/rvr-thompson-ed-esp-est-1"
   },
   {
     "id": 8054048129244,
@@ -9500,7 +9158,7 @@
     "cost": 61990,
     "price": 77500,
     "old": 76990,
-    "available": true,
+    "available": false,
     "sku": "9798400512278",
     "isbn": "9798400512278",
     "cat": "Biblias",
@@ -10436,29 +10094,6 @@
     "url": "https://vidalibros.com.co/products/mi-crush-noviazgo-sexo-caprichos-y-otros-mambos"
   },
   {
-    "id": 9531254669532,
-    "name": "Biblia NTV de Estudio del Diario Vivir  Símil Piel Café Letra Roja",
-    "cost": 211990,
-    "price": 265000,
-    "old": 268990,
-    "available": false,
-    "sku": "9798400506772",
-    "isbn": "9798400506772",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Estudio",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher TYNDALE",
-      "Translation NTV"
-    ],
-    "description": "¡De saber a vivir!La Biblia de estudio del diario vivir NTV es la Biblia de estudio más vendida a nivel mundial ya que resalta el significado original de las Escrituras, ayudándolo a entender lo que la Biblia dice en su contexto y lo que eso significa para su vida hoy. Tal como lo ha hecho con millones de personas alrededor del mundo, esta gran Biblia de estudio lo guiará hacia la aplicación y la transformación para que el conocimiento bíblico se convierta en una verdad vivida.Incluye el texto claro, preciso y comprensible de la Nueva Traducción Viviente (NTV) Presenta las palabras de Cristo en rojo Contiene más de 10.000 notas de estudio que ayudan a dar luz a las Escrituras Introducciones a cada libro con resúmenes y datos esenciales para darle un entendimiento más profundo Más de 100 perfiles biográficos sobre personajes clave y las lecciones que aprendemos de sus vidas Alrededor de 300 cuadros y 200 mapas que le orientarán sobre la geografía y los temas centrales de la Biblia Una armonía incorporada de los Evangelios muestra los paralelismos que existen entre los cuatro relatos de la vida de Jesús La concordancia de la NTV mejorará su estudio El sistema extenso de referencias cruzadas en la columna lateral facilita un estudio más profundo de la Biblia También Incluye: Formato de una sola columna para una experiencia de lectura sencilla Encuadernación duradera, diseñada para un uso frecuente Recursos para el obrero cristiano, un suplemento especial para ayudarlo a realizar un ministerio más efectivo Página de presentación para personalizar la Biblia como regalo o recuerdo Go From Knowing Scripture to Living It Out!The Biblia de estudio del diario vivir [Life Application Study Bible] NTV is the #1-selling study Bible in the world. This Bible brings the Bible’s original meaning off the page and into your life. As it has for millions of others, this unique study Bible will help you clearly understand what the Bible says and what that means for today. But it doesn’t stop there. It also guides you to apply these insights to your daily life, transforming understanding into lived truth.Features the accurate and understandable Nueva Traducción Viviente (NTV) Presents the words of Jesus in red letters Contains 10,000+ study features that help bring Scripture to life Helpful introductions and overviews give you deeper understanding 100+ profiles introduce you to key Bible people and lessons from their lives 500+ maps and charts orient you to the geography and themes of the Bible A built-in harmony of the Gospels shows the parallels between the accounts of Jesus’ life The NTV concordance enhances your study The extensive side-column cross-reference system facilitates deeper study Additional Features: Single-column format for a simplified reading experience A durable, quality, lay-flat binding made for frequent use A Christian Worker’s Resource to help you do more effective ministry A presentation page to personalize the Bible as a gift or keepsake",
-    "image": "https://covers.openlibrary.org/b/isbn/9798400506772-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-ntv-de-estudio-del-diario-vivir-simil-piel-cafe-letra-roja"
-  },
-  {
     "id": 9531246346460,
     "name": "El Evangelio",
     "cost": 26990,
@@ -10714,30 +10349,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780829774276-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-esv-nbla-bilingue-piel-gris"
-  },
-  {
-    "id": 9267639517404,
-    "name": "Biblia RVR 1960 Letra Grande ManuaL 12 Puntos Cierre Jardin Turquesa Índice Canto Floral",
-    "cost": 111990,
-    "price": 140000,
-    "old": 141990,
-    "available": false,
-    "sku": "9798885169882",
-    "isbn": "9798885169882",
-    "cat": "Biblias",
-    "tags": [
-      "Features Audience Mujeres",
-      "Features Font Size Letra Grande",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher ABBA",
-      "Translation RVR 1960"
-    ],
-    "description": "El tipo de traducción de la Reina-Valera 1960 es de equivalencia formal, todo esto sin alterar el sentido básico del mensaje bíblico y preservando además el estilo y cadencia del texto de Reina. Esta es la versión más aceptada por todas las iglesias de Latinoamérica y España. Esta edición de Biblia en Reina Valera 1960 es ideal para aquellas personas que quieran una Biblia de letra grande de 12 puntos y a la vez que sea un tamaño práctico para llevar. Contiene 32 páginas a todo color con ayudas. 6.00 (in)8.75 (in)X8.75 (in) Características de la Biblia: CANTO FLORAL - Palabras de Jesús en rojo - Referencias cruzadas a pie de página. - Abreviaturas e Introducciones por C.H Spurgeon y J.C. Ryle - Concordancia de 120 páginas - Genealogía de Jesús/Fiestas Judías - Parábolas y Milagros de Jesús - Plan de salvación - Pasajes y versículos claves de la Biblia. - Plan de lectura Bíblica - Mapas de tiempos Bíblicos a todo color - 12 Mapas a todo color - Tipología de los salmos - Plano del templo - Cronología de reyes y profetas - Promesas de Dios",
-    "image": "https://covers.openlibrary.org/b/isbn/9798885169882-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-grande-manual-12-puntos-cierre-jardin-turquesa-indice-canto-floral"
   },
   {
     "id": 9267638632668,
@@ -11659,7 +11270,7 @@
     "cost": 103990,
     "price": 130000,
     "old": 134990,
-    "available": true,
+    "available": false,
     "sku": "9780939125067",
     "isbn": "9780939125067",
     "cat": "Libros",
@@ -12182,29 +11793,6 @@
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-compacta-letra-grande-11-puntos-simil-piel-negro-con-cierre-y-indice"
   },
   {
-    "id": 9119048401116,
-    "name": "Biblia NTV Mi Bella Princesa Símil Piel Violeta Brillante",
-    "cost": 91990,
-    "price": 115000,
-    "old": 114990,
-    "available": false,
-    "sku": "9781496489470",
-    "isbn": "9781496489470",
-    "cat": "Biblias",
-    "tags": [
-      "Autor Sheri Rose Shepherd",
-      "Mastercategory Biblias",
-      "NOVEDADES 2025",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher TYNDALE",
-      "Translation NTV"
-    ],
-    "description": "La Biblia NTV, Mi Bella princesa es ¡la Biblia perfecta para las princesitas de Dios!Las niñas sueñan con ser Bellas princesas. En el Reino de Dios, descubrimos que Él nos ha llamado a cada una de nosotras para ser Sus hijas, y que somos preciosas ante Sus ojos. Cuando lo invitamos a entrar a nuestro corazón, nos convertimos en hijas del Rey de todos los reyes: nos convertimos en ¡princesas de Dios!Aun antes de que yo naciera, Dios me eligió y me llamó por su gracia maravillosa.Gálatas 1:15Las características de la Biblia NTV, Mi Bella princesa incluyen: El texto bíblico entero en la clara y precisa Nueva Traducción Viviente Un hermoso diseño interior rosa y morado para captar la atención de las niñas y animar la lectura de la Palabra de Dios 10 Bellas cartas de Dios para ayudar a las niñas a comprender cuán Grande es Su amor 10 oraciones para animar a las niñas a comunicarse con nuestro Padre en el cielo 10 perfiles de mujeres importantes de la Biblia para ayudar a las niñas a comprender su Valor 14 versículos con hermosas promesas de las Escrituras para que las niñas desarrollaren una fe profunda 500 versículos destacados para iluminar las verdades bíblicas más importantes que las niñas deben guardar en sus corazones 66 frases introductorias, una para cada libro de la Biblia, que proveen una base de comprensión Todas las características de esta Biblia fueron creadas específicamente para captar la atención de las niñas e inculcarles la verdad sobre quién es Dios, cómo las ve como Sus hijas y los planes perfectos que Él tiene para ellas.La Nueva Traducción Viviente es una traducción de la Biblia clara y precisa. Es fácil de comprender, y transmite el significado preciso de los idiomas originales en un estilo de escritura fluido y natural que promueve una lectura significativa y accesible.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781496489470-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-ntv-mi-bella-princesa-simil-piel-violeta-brillante"
-  },
-  {
     "id": 9119047942364,
     "name": "Biblia NTV GO para Niños Tapa Dura): Una Biblia para Niños que Transforma Go Bible",
     "cost": 103990,
@@ -12542,31 +12130,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781496486646-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-estudio-del-diario-vivir-simil-piel-morado-oscuro-letra-roja"
-  },
-  {
-    "id": 9016006082780,
-    "name": "Biblia RVR 1960 Letra Gigante Tricolor Lila Rosa Morado Símil Piel con Índice y Cierre",
-    "cost": 141990,
-    "price": 177500,
-    "old": 180990,
-    "available": false,
-    "sku": "9798885168953",
-    "isbn": "9798885168953",
-    "cat": "Biblias",
-    "tags": [
-      "Features Audience Mujeres",
-      "Features Font Size Letra Gigante",
-      "Format Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher ABBA BIBLES",
-      "Translation RVR 1960",
-      "Type Biblias"
-    ],
-    "description": "Reina Valera 1960, tamaño manual (138x212 mm), Letra gigante 14 puntos, i/piel, con cierre, índice, canto plateado, palabras de Jesús en rojo, concordancia , Concordancia de personajes bíblicos. ayudas, referencias cruzadas. 32 páginas a todo color con ayudas y esquemas. 12 mapas a todo color .Letra 14 puntos",
-    "image": "https://covers.openlibrary.org/b/isbn/9798885168953-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-gigante-tricolor-lila-rosa-morado-simil-piel-con-indice-con-cierre"
   },
   {
     "id": 9016005034204,
@@ -15019,29 +14582,6 @@
     "url": "https://vidalibros.com.co/products/comentario-exegetico-al-texto-griego-del-nuevo-testamento-apocalipsis-spanish-edition"
   },
   {
-    "id": 8684909822172,
-    "name": "Comentario Bíblico Conciso Holman Nueva Portada",
-    "cost": 53990,
-    "price": 67500,
-    "old": 64990,
-    "available": false,
-    "sku": "9781535948821",
-    "isbn": "9781535948821",
-    "cat": "Libros",
-    "tags": [
-      "Autor Broadman Holman",
-      "Formato Tapa Dura",
-      "Mastercategory Referencia",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher BROADMAN HOLMAN",
-      "Section Comentarios"
-    ],
-    "description": "Excelente comentario inicial para estudios bíblicos. ElComentario Bíblico Conciso Holman, con su excelente erudición y excepcional claridad, brinda a los lectores una idea de los temas clave y los propósitos de los 66 libros de la Biblia. Sin embargo, no hay que confundir conciso con incompleto, este volumen también contiene: ? Introducciones detalladas a las diez unidades clave de la Escritura (los Evangelios, las cartas de Pablo, etc.) ? Mapas relacionados con la historia bíblica ? Gráficos informativos ? Franjas laterales con información exhaustiva ElComentario Bíblico Conciso Holman incluye numerosos elementos estéticamente agradables que harán del aprendizaje un placer con el soporte de algunos de eruditos evangélicos destacados de nuestra época. Constituye una publicación ideal para aportar un enfoque adicional a lecciones de estudio bíblico, sermones y devocionales personales.Holman Concise Bible Commentary Great commentary for first-time use in bible studies. With solid scholarship and exceptional clarity,Comentario Bíblico Conciso Holman, the Spanish edition of the Holman Concise Bible Commentary, gives readers a feel for the key themes and intentions of all 66 books in the Bible. But don't mistake concise for incomplete; this volume also contains: ? Detailed introductions to the ten major units of Scripture (the Gospels, Paul?s letters, etc.) ? Maps related to biblical history ? Informational charts ? In-depth sidebars. TheHolman Concise Bible Commentary includes numerous aesthetically pleasing elements that will make the learning process more enjoyable in support with some prominent evangelical scholars of our time. It's a perfect resource for adding an extra level of insight to Sunday school lessons, sermons, and personal devotional times. About the Author David S. Dockery es presidente de Union Univeristy en Jackson, Tennessee. Es autor y editor de más de 30 libros, entre ellos Renewing Minds [Renovando la mente], Southern Baptist Consensus and Renewal [El consenso y renovación de los bautistas del sur], Theologians of the Baptist Tradition [Teólogos de la tradición bautista], y Holman Bible Handbook? [Manual bíblico Holman]. Dockery sirve en diferentes comités de educación y ministerio y es un editor para la revista Christianity Today. David S. Dockery is president of Union University in Jackson, Tennessee. He is the author or editor of more than thirty books, including Renewing Minds, Southern Baptist Consensus and Renewal, Theologians of the Baptist Tradition, and the Holman Bible Handbook. Dockery serves on several education and ministry boards and is a consulting editor for Christianity Today magazine.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781535948821-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/comentario-biblico-conciso-holman"
-  },
-  {
     "id": 8684909428956,
     "name": "Celebración de la Disciplina",
     "cost": 49990,
@@ -15620,7 +15160,7 @@
     "cost": 68990,
     "price": 86200,
     "old": 84990,
-    "available": true,
+    "available": false,
     "sku": "9798885165969",
     "isbn": "9798885165969",
     "cat": "Biblias",
@@ -15857,7 +15397,7 @@
     "cost": 45990,
     "price": 57500,
     "old": 57990,
-    "available": true,
+    "available": false,
     "sku": "9781644737972",
     "isbn": "9781644737972",
     "cat": "Libros",
@@ -16990,29 +16530,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780829730708-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-nbla-de-estudio-piel-gris-interior-a-dos-colores"
-  },
-  {
-    "id": 8274423611612,
-    "name": "Biblia Infográfica 2",
-    "cost": 45990,
-    "price": 57500,
-    "old": 57990,
-    "available": false,
-    "sku": "9780825459436",
-    "isbn": "9780825459436",
-    "cat": "Libros",
-    "tags": [
-      "Autor Brian Hurst",
-      "Formato Tapa Dura",
-      "Mastercategory Niños",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher PORTAVOZ",
-      "Section Niños"
-    ],
-    "description": "¡Luz y oscuridad, héroes y villanos, y hechos bíblicos asombrosos! Un volumen a todo color y profusamente ilustrado, para que niños, adolescentes y jóvenes (y con toda seguridad que muchos adultos también) conozcan a detalle y profundidad cientos de datos, acontecimientos y enseñanzas de la Biblia a través de divertidas, interesantes y educativas infografías. Los lectores podrán conocer y contrastar a los personajes y características opuestas entre sí a los que se refiere la palabra de Dios y serán testigos de las más épicas batallas entre el bien y el mal. Conocimiento bíblico puro, expuesto e ilustrado inteligentemente. A colorful and richly illustrated volume for children, teenagers and young people (and probably many adults as well!). The readers will learn hundreds of facts, events and teachings of the Bible through fun, interesting and educational infographics. Readers of all ages will be able to learn about and compare opposites of all sorts found in the Word of God and will witness the most epic battles between good and evil. Pure biblical knowledge, presented and illustrated in a very fun way.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780825459436-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-infografica-volumen-2"
   },
   {
     "id": 8274423513308,
@@ -18711,30 +18228,6 @@
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-estudio-teologico-tapa-dura-negro-con-indice"
   },
   {
-    "id": 8054016377052,
-    "name": "Biblia RVR 1960 de Estudio Macarthur Letra Grande Leathersoft Café con Índice y Cierre",
-    "cost": 253990,
-    "price": 317500,
-    "old": 326990,
-    "available": false,
-    "sku": "9780829772104",
-    "isbn": "9780829772104",
-    "cat": "Biblias",
-    "tags": [
-      "Biblias de Estudio",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher VIDA",
-      "Translation RVR 1960",
-      "Type Biblias"
-    ],
-    "description": "El conocido pastor John MacArthur ofrece a través de esta Biblia, más de 20,000 notas de estudio personal, producto de más de 40 años de investigación exegética y de interpretación, con la finalidad de aclarar pasajes complejos, explicar a detalle y con fundamento, palabras que son de interés en el área teológica. A través de la versión Reina Valera 1960, el lector descubrirá recursos valiosos que ninguna otra Biblia de estudio ofrece. Incluyendo: Cómo obtuvimos la Biblia Cómo estudiar la Biblia Introducción detallada a cada libro (incluyendo retos de interpretación). Bosquejo completo del libro, tema por tema. Introducciones por bloques de libros Armonía de los Evangelios Armonía de los libros de Samuel, Reyes y Crónicas en orden cronológico. Mapas. Esquemas. Referencias cruzadas Comentario exegético de todo el texto bíblico al pie de página. Índice temático. Introducción al Período intertestamentario Estudio panorámico de teología Tipografía exclusiva ComfortPrint® de 11 puntos The well-known pastor John MacArthur offers through this Bible, more than 20,000 personal study notes, a product of 40 years of exegetical research and interpretation, aiming to clarify complex passages, explain in detail and with foundation, words that are of interest in the theological area. Through the Reina Valera 1960 version, the reader will discover valuable resources that no other study Bible offers. Including: How we got the BibleHow to study the BibleDetailed introduction to each book (includes interpretation challenges)Complete sketch of the book, theme by themeIntroductions by groups of booksHarmony of the GospelsHarmony of the books of Samuel, Kings and Chronicles in chronological orderMapsChartsCross-referencesExegetical Commentary on the entire Biblical text at the foot of the page Thematic indexIntroduction to the intertestamental period Panoramic Theology Study Exclusive Vida Comfort Print typeface 11 pts John MacArthur ha servido como pastor-maestro de Grace Community Church en Sun Valley, California desde 1969. También es presidente de The Master's College and Seminary y se le escucha diariamente en «Gracia a Vosotros», un programa distribuido a nivel internacional en diferentes formatos, para alcanzar a millones cada día. Con más de cinco décadas de ministerio, ha escrito y editado muchos libros incluyendo el ganador del premio Medallón de Oro, La Biblia de estudio MacArthur.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829772104-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-estudio-macarthur-letra-grande-leathersoft-cafe-con-indice-con-cierre"
-  },
-  {
     "id": 8054016213212,
     "name": "Biblia RVR 1909 Letra Súper Gigante Símil Piel Vinotinto",
     "cost": 114990,
@@ -19556,30 +19049,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780764236099-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/nube-por-el-dia-fuego-por-la-noche"
-  },
-  {
-    "id": 8025940164828,
-    "name": "Biblia NBLA Letra Súper Gigante Leathersoft Beige Palabras de Jesús en Rojo Comfort Print",
-    "cost": 161990,
-    "price": 202500,
-    "old": 206990,
-    "available": false,
-    "sku": "9780829770315",
-    "isbn": "9780829770315",
-    "cat": "Biblias",
-    "tags": [
-      "Features Font Size Letra Super Gigante",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher VIDA",
-      "Puntaje Letra 17",
-      "Translation NBLA"
-    ],
-    "description": "El texto íntegro de la Nueva Biblia de las Américas retiene de manera muy precisa el significado de los idiomas originales, al mismo tiempo que provee claridad y legibilidad únicas. Respetando el mismo vocabulario, la gramática y la estructura de los originales, la Nueva Biblia de las Américas es la traducción moderna más literal disponible en español latinoamericano. Incluye referencias. Características:Texto íntegro de la Nueva Biblia de las AméricasReferenciasResumen gráfico e Indice de TópicosConcordancia Temática Plan de SalvaciónPlan de LecturaTipografía Comfort Print? 14+ Prefacio de la NBLA 8 Mapas a todo colorNotas contextuales a la traducciónMisma paginación que la Biblia del Ministro NBLA NBLA Super Giant Print Holy Bible Spanish Edition: The full text of the Nueva Biblia de las Américas accurately retains the meaning of the original languages, providing at the same time of unique clarity and legibility. Keeping the same vocabulary, the grammar, and the structure of the original languages, the Nueva Biblia de las Américas is the most literal modern translation of the Bible available in Latin American Spanish. Includes references. Features:Full text of the Nueva Biblia de las AméricasReferencesGraphic overview and Index of topicsThematic concordance Salvation planComfort Print? 17 FontPreface of the NBLA8 Full color mapsContextual notes to the translationPanoramic outlook of the message of the BibleMatches page-for-page the NBLA Minister's Bible",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829770315-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/nbla-santa-biblia-letra-supergigante-leathersoft-beige-edicion-letra-roja"
   },
   {
     "id": 8025937838300,
@@ -22853,7 +22322,7 @@
     "cost": 211990,
     "price": 265000,
     "old": 268990,
-    "available": true,
+    "available": false,
     "sku": "9798400510151",
     "isbn": "9798400510151",
     "cat": "Biblias",
@@ -23047,29 +22516,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780825451164-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/sal-de-la-cueva-sigue-tu-llamado"
-  },
-  {
-    "id": 9531238940892,
-    "name": "Pack Diario y Boligrafo Pom Pom: Vivo por Fe",
-    "cost": 56990,
-    "price": 71200,
-    "old": 70990,
-    "available": false,
-    "sku": "882526304240",
-    "isbn": null,
-    "cat": "Regalos",
-    "tags": [
-      "Author PURA VIDA",
-      "Mastercategory Regalos",
-      "Publisher PURA VIDA",
-      "Section Boligrafos",
-      "Section Notepads",
-      "Type Regalos"
-    ],
-    "description": "Este hermoso set incluye una libreta tipo journal de tapa dura tamaño A5, con un diseño elegante y encuadernación delicada que resalta su estilo sofisticado. Contiene 96 páginas de papel grueso (100-gsm), cada una con un versículo bíblico diferente en la parte inferior, perfecto para inspirarte mientras escribes, reflexionas o planificas tu día. Tamaño A5 | 96 páginas | Papel 100-gsm 8 versículos bíblicos distintos (uno en cada hoja) Diseño femenino, suave y delicado Bolígrafo exclusivo que hace juego con la libreta Presentación en caja dorada, lista para regalar Un detalle Único, elegante y significativo. Ideal para regalar en momentos especiales o para acompañarte en tu día a día con propósito. Empaque: Presentado en una caja dorada elegante y plastificada.",
-    "image": null,
-    "cover_source": null,
-    "url": "https://vidalibros.com.co/products/pack-diario-y-boligrafo-pom-pom-vivo-por-fe"
   },
   {
     "id": 9531236122844,
@@ -24413,7 +23859,7 @@
     "cost": 194990,
     "price": 243700,
     "old": 248990,
-    "available": true,
+    "available": false,
     "sku": "9780829771169",
     "isbn": "9780829771169",
     "cat": "Biblias",
@@ -25134,29 +24580,6 @@
     "url": "https://vidalibros.com.co/products/biblia-rvr1960-el-campo-de-batalla-de-la-mente-tapa-dura"
   },
   {
-    "id": 9531281277148,
-    "name": "Biblia RVR1960 El Campo de Batalla de la Mente Símil Piel Azul Turquesa",
-    "cost": 149990,
-    "price": 187500,
-    "old": 230990,
-    "available": false,
-    "sku": "9781966427087",
-    "isbn": "9781966427087",
-    "cat": "Biblias",
-    "tags": [
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "OFERTA NAVIDENA",
-      "Publisher CASA CREACION",
-      "Translation RVR 1960",
-      "Type Biblias"
-    ],
-    "description": "La Biblia Campo de Batalla de la Mente Todo en la vida —las decisiones que tomamos, las palabras que hablamos y las acciones que realizamos— comienza en la mente. Antes de decir o hacer algo, lo pensamos. Nuestros pensamientos tienen poder. Por eso el enemigo, Satanás, ataca nuestra mente con tanta frecuencia y de manera tan estratégica. Pero no importa lo que haga: ya ha sido derrotado. Jesús ganó la victoria, y nos invita a vivir en esa libertad. La Biblia Campo de Batalla de la Mente te ayudará a conectar las verdades del libro más reconocido de Joyce Meyer con la Palabra de Dios, y a transformar tu vida al transformar tu manera de pensar. Si luchas con pensamientos negativos, esta Biblia te mostrará cómo ganar esas batallas cruciales a través de la aplicación práctica de la Palabra de Dios a tu vida. Con notas, artículos, oraciones, comentarios prácticos e ideas inéditas de Joyce Meyer, este recurso fue creado para ayudarte a identificar las mentiras del enemigo y reemplazarlas con la verdad de Dios. Desde Génesis hasta Apocalipsis, encontrarás versículos que te enseñan a pensar con sabiduría, fe y propósito, y a enfocar tu mente para pensar como Dios piensa. Características especiales incluyen: Introducciones a los libros – reflexiones sobre la importancia de cada libro y cómo se relaciona con el campo de batalla de la mente. Ganando las batallas de la mente – enseñanzas esenciales para aplicar verdades bíblicas específicas y vencer en la batalla. Oraciones de victoria – oraciones basadas en la Palabra para reclamar la garantía de victoria de Dios. Oraciones para renovar tu mente – recursos para aprender a pensar como Dios piensa. Claves para una vida victoriosa – verdades prácticas para superar desafíos mentales y emocionales. Puntos de poder – consejos sobre cómo pensar, hablar y vivir en victoria. Declara la Palabra de Dios – confesiones bíblicas en primera persona para entrenar tu mente hacia la victoria definitiva. Escrituras sobre pensamientos y palabras – más de 200 pasajes bíblicos que enseñan cómo pensar y hablar de acuerdo con la Palabra de Dios. “Oro para que esta Biblia se convierta en un recurso valioso en tu vida espiritual, y que te sirva como una poderosa arma para ayudarte a ganar la batalla de la mente.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781966427087-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr1960-el-campo-de-batalla-de-la-mente-simil-piel-azul-turquesa"
-  },
-  {
     "id": 9531280818396,
     "name": "Discipulado: Alumno #2",
     "cost": 10690,
@@ -25386,7 +24809,7 @@
     "cost": 26990,
     "price": 33700,
     "old": 30990,
-    "available": true,
+    "available": false,
     "sku": "601273901560",
     "isbn": null,
     "cat": "Libros",
@@ -27287,28 +26710,6 @@
     "url": "https://vidalibros.com.co/products/cristianos-culturales-en-la-iglesia-primitiva"
   },
   {
-    "id": 9531253162204,
-    "name": "El Pentecostes En La Iglesia Antigua",
-    "cost": 37990,
-    "price": 47500,
-    "old": 45990,
-    "available": false,
-    "sku": "9780311150632",
-    "isbn": "9780311150632",
-    "cat": "Libros",
-    "tags": [
-      "Autor Justo Gonzalez",
-      "Formato Rustica",
-      "Mastercategory Referencia",
-      "Publisher MUNDO HISPANO",
-      "Section Referencia"
-    ],
-    "description": "A lo largo de estas páginas el doctor González nos mostrará la importancia del Pentecostés para los judíos y los cristianos; veremos los hechos importantes en Pentecostés como la venida del Espíritu Santo y la aparición del don de lenguas (glosolalia). Luego del estudio de la Biblia sobre estos temas conoceremos lo que los escritores cristianos de los primeros siglos dijeron al respecto. Como en los libros anteriores sobre las celebraciones cristianas, el libro tiene una sección final de textos de los grandes autores cristianos de la antigüedad: Gregorio Nacianceno, Juan Crisóstomo, Agustín, Tertuliano, y muchos más.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780311150632-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/el-pentecostes-en-la-iglesia-antigua"
-  },
-  {
     "id": 9531253096668,
     "name": "Tejiendo el Legado",
     "cost": 41990,
@@ -27583,7 +26984,7 @@
     "cost": 20990,
     "price": 26200,
     "old": 32990,
-    "available": true,
+    "available": false,
     "sku": "723592074197",
     "isbn": null,
     "cat": "Regalos",
@@ -28460,7 +27861,7 @@
     "cost": 32990,
     "price": 41200,
     "old": 51990,
-    "available": true,
+    "available": false,
     "sku": "882526304134",
     "isbn": null,
     "cat": "Regalos",
@@ -32985,30 +32386,6 @@
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-grande-tamano-manual-simil-piel-tricolor-lila-flores-lila-con-indice-con-cierre"
   },
   {
-    "id": 8543355338972,
-    "name": "Biblia NBLA Aventura Tapa Dura con Cierre Magnético",
-    "cost": 126990,
-    "price": 158700,
-    "old": 153990,
-    "available": false,
-    "sku": "9780829772319",
-    "isbn": "9780829772319",
-    "cat": "Biblias",
-    "tags": [
-      "Biblias para Niños",
-      "Features Audience Niños",
-      "Formato Tapa Dura",
-      "Mastercategory Biblias",
-      "Publisher VIDA",
-      "Translation NBLA",
-      "Type Biblias"
-    ],
-    "description": "En esta edición revisada la NVI Biblia Aventura, ahora con el texto bíblico de la NBLA, los niños de 8 a 12 años descubrirán el tesoro de la Palabra de Dios. Llena de Grandes aventuras y características emocionantes, la NBLA Biblia Aventura abre un nuevo encuentro con las Escrituras para los niños, especialmente en un momento en el que están tratando de desarrollar sus propias ideas y opiniones independientemente de sus padres. Diseñada para despertar la curiosidad, sus características incluyen: A todo color, con información más interesante sobre la Biblia y lo que significa ser cristiano. La vida en los tiempos bíblicos – ayuda a los niños a entender cómo era la vida en tiempos de la Biblia Personajes de los tiempos bíblicos – ayuda a los lectores a distinguir entre Zacarías y Sofonías, y entre Josafat y Joás Palabras del tesoro – destaca versos bíblicos populares para que los niños los memoricen ¿Lo sabías? – señala muchos de los hechos y cifras interesantes que se encuentran en la Biblia ¡Vívela! – sugiere actividades, como representar una historia o dibujar una caricatura para reforzar las lecciones bíblicas Introducciones a los libros con datos útiles sobre cada libro de la Biblia (quién lo escribió, dónde tuvo lugar y por qué se escribió) Índice de tópicos Texto completo de la Nueva Biblia de las Américas (NBLA) Las ilustraciones coloridas, entre muchas actividades más, hacen de esta Biblia un libro único para los que inician en la hermosa aventura de fe en Jesús. Tapa Dura con Cierre Magnético",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829772319-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-nbla-aventura-tapa-dura-con-cierre-magnetico"
-  },
-  {
     "id": 8543355240668,
     "name": "Biblia NBLA Aventura Leathersoft Azul con Cierre",
     "cost": 144990,
@@ -34164,29 +33541,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781087755649-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/cartas-abierta"
-  },
-  {
-    "id": 8274434162908,
-    "name": "Bienvenido Espíritu Santo",
-    "cost": 61990,
-    "price": 77500,
-    "old": 76990,
-    "available": false,
-    "sku": "9780881131536",
-    "isbn": "9780881131536",
-    "cat": "Libros",
-    "tags": [
-      "Autor Benny Hinn",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher GRUPO NELSON",
-      "Section Carismatico"
-    ],
-    "description": "Lleva a los lectores a conocer el trabajo del Espíritu Santo en el mundo de hoy.About the AuthorBenny Hinn nació en Jaffa, Israel. Es un notable evangelista, maestro y autor de éxitos de librería como Buenos días Espíritu Santo, La sangre y muchos otros. Su programa televisivo, \"¡Este es tu día!\", es uno de los programas más visto del mundo transmitido en más de doscientos países. Es un ministro internacional desde hace más de tres décadas, y ha predicado el Evangelio cara a cara y a través de la televisión a millones de personas.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780881131536-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/bienvenido-espiritu-santo"
   },
   {
     "id": 8274433638620,
@@ -36022,7 +35376,7 @@
     "cost": 103990,
     "price": 130000,
     "old": 134990,
-    "available": true,
+    "available": false,
     "sku": "9780829772135",
     "isbn": "9780829772135",
     "cat": "Biblias",
@@ -37415,28 +36769,6 @@
     "url": "https://vidalibros.com.co/products/doce-mujeres-extraordinar"
   },
   {
-    "id": 8025910378716,
-    "name": "Dios",
-    "cost": 26990,
-    "price": 33700,
-    "old": 34990,
-    "available": false,
-    "sku": "9781087737171",
-    "isbn": "9781087737171",
-    "cat": "Libros",
-    "tags": [
-      "Autor Devon Provencher",
-      "Formato Tapa Dura",
-      "Mastercategory Niños",
-      "Publisher BROADMAN HOLMAN",
-      "Section Niños"
-    ],
-    "description": "Cada libro en la serie de Teología Grande para corazones pequeños presenta una idea Grande de la Biblia con definiciones concisas e ilustraciones cautivadoras que ayudarán a las mentes jóvenes a obtener un entendimiento fundamental de la Palabra de Dios. Cada volumen está escrito para complementar a los demás y está diseñado para ayudar a los niños a desarrollar un marco teológico cohesivo que incluya a Dios, Jesús, la creación, la humanidad y el evangelio. Esto te permitirá comenzar a tener conversaciones cruciales con tus hijos a la edad más temprana posible. Each book in the Big Theology for Little Hearts series introduces a big idea from the Bible with concise definitions and engaging illustrations to help young minds gain a foundational understanding of God's word. With each volume written to complement all the others, this series is designed to help children develop a cohesive framework of theology that includes God, creation, humanity, Jesus, and the gospel-allowing you to start having crucial conversations with your children as early as possible. About the Author Devon Provencher (MA, Southern Baptist Theological Seminary) invirtió tres años en el ministerio para universitarios con la junta de misiones North American Mission Board. Devon es miembro de Third Avenue Baptist Church en Louisville, Kentucky. Jessica Robyn Provencher es ilustradora, esposa de Devon y madre de tres hijos. Estudió artes en la Universidad Bautista de California y ahora diseña productos para Illustrated Faith. Aparte de ilustrar retratos familiares, es autora de ABC: An Illustrated Alphabet Primer. Jessica es miembro de la Iglesia Bautista Third Avenue en Louisville, Kentucky. Devon Provencher (MA, Southern Baptist Theological Seminary) spent three years in college ministry with the North American Mission Board. Devon is a member of Third Avenue Baptist Church in Louisville, Kentucky. Jessica Robyn Provencher is an illustrator, the wife of Devon, and a mom of three children. She studied visual arts at California Baptist University and now designs products for Illustrated Faith, illustrates custom family portraits, and is the author of ABC: An Illustrated Alphabet Primer. Jessica is a member of Third Avenue Baptist Church in Louisville, Kentucky.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781087737171-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/dios"
-  },
-  {
     "id": 8025906512092,
     "name": "Cuadro Art Scroll Fíate",
     "cost": 20990,
@@ -37734,28 +37066,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781941538364-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/atraidos-por-el-mismo-sexo"
-  },
-  {
-    "id": 8025883246812,
-    "name": "Aprovecha Bien el Tiempo",
-    "cost": 32990,
-    "price": 41200,
-    "old": 65990,
-    "available": false,
-    "sku": "9781400223176",
-    "isbn": "9781400223176",
-    "cat": "Libros",
-    "tags": [
-      "Autor Ana Avila",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "Publisher GRUPO NELSON",
-      "Section Vida Cristiana"
-    ],
-    "description": "¿Cómo puedes ser más efectivo al buscar vivir para la gloria de Dios? Aprovecha bien el tiempo cambiará tu forma de ver la productividad como un concepto fundamental que te ayudará a ser eficiente y organizado en tu vida y en todo lo que emprendas. Trabajas todo el tiempo, pero sientes que nunca satisfaces tus expectativas? Sientes que te esfuerzas demasiado, que trabajas largas horas, pero siempre te quedas corto con los resultados. Al final, terminas preguntándote, «¿qué estoy haciendo mal? ¿Qué es lo que me falta?».Quizás te encuentras en el otro extremo y nunca has pensado demasiado en alcanzar Grandes objetivos. Te has acostumbrado a enfrentar la vida conforme a lo que se te presenta por delante. Los planes no son lo tuyo, pero hubo un momento en que te preguntaste: «¿Cómo llegué aquí? Seguramente tiene que haber algo más que ir flotando por la vida».En este libro descubriremos que sí; hay mucho más.Aprovecha bien el tiempo cambiará la manera en que entiendes la productividad a través de seis principios, para que puedas ser eficiente y organizado en todas las áreas de tu vida:Tiempo: Tienes tiempo para hacer lo que deberías estar haciendo.Límites: No puedes hacerlo todo.Decisiones: No tienes que hacerlo todo.Enfoque: Si no fijas los ojos en la meta, acabarás perdido.Hábitos: Cada paso en la dirección correcta, cuenta.Herramientas: Tu cerebro fue creado para crear, no para almacenar.En Aprovecha bien el tiempo aprenderás que ser productivo no es algo demasiado complicado. Ser productivo es vivir la vida que Dios te ha llamado a vivir, para Su gloria y el bien de los demás. Make the Most of Your TimeHow can you be more effective in living for the glory of God? Make the Most of Your Time will change the way you see productivity as a fundamental concept to help you be efficient and organized in your life and in everything you do. Do you work all the time, but feel like you never meet your expectations? Do you feel that you try hard, work long hours, but still fall short with your intended results? In the end, do you find yourself asking, \"What am I doing wrong?? ?What am I missing?? Maybe you're at the other end of the spectrum and have never given much thought to achieving big goals. You've grown accustomed to living life as it comes, without planning. But then there came a moment when you asked yourself, \"How did I get here? Surely there must be more to life than just going with the flow.?In this book we will discover that there IS much more.Make the Most of Your Time will change your view of productivity through six principles that will revolutionize the way you approach your daily tasks:Time: You have time to do what you SHOULD be doing.Limits: You can't do everything.Decisions: You don't have to do it all.Focus: If you don't keep your eyes on the goal, you will fail.Habits: Every step in the right direction, counts.Tools: Your brain was created to create, not just to store information. About the Author Ana Ávila sirve como editora en Coalición por el Evangelio, el sitio web de contenido cristiano más Grande en español. Tiene un título de Química Bióloga Clínica por la Universidad de Sonora y actualmente está cursando un diplomado de Estudios Bíblicos en el Instituto Integridad y Sabiduría. Le apasiona ayudar a las personas a pensar más claramente acerca de Dios y el mundo que los rodea. Escribe sobre temas de ciencia, productividad y lectura. Además, se encarga de la sección de reseñas y el contenido de fe y ciencia que se publica en Coalición. En 2016 dirigió la creación de Coalición Lee, un grupo de lectura virtual que hoy cuenta con más de 8.000 miembros. Ha trabajado como profesora de ciencias a nivel de preparatoria y universidad, y ha impartido talleres sobre escritura y productividad. Sirve como líder de alabanza en la Iglesia Reforma. Vive en Guatemala junto a su esposo, Uriel.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781400223176-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/aprovecha-bien-el-tiempo-una-guia-practica-para-honrar-a-dios-con-tu-dia"
   },
   {
     "id": 8025883017436,
@@ -40014,7 +39324,7 @@
     "cost": 65990,
     "price": 82500,
     "old": 82990,
-    "available": true,
+    "available": false,
     "sku": "9781424563524",
     "isbn": "9781424563524",
     "cat": "Libros",
@@ -40960,29 +40270,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9788482674643-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/hermanos-no-somos-profesionales"
-  },
-  {
-    "id": 8025920733404,
-    "name": "Exclusión y Acogida",
-    "cost": 86990,
-    "price": 108700,
-    "old": 123990,
-    "available": false,
-    "sku": "9788418810732",
-    "isbn": "9788418810732",
-    "cat": "Libros",
-    "tags": [
-      "Author Miroslav Volf",
-      "Formato Rustica",
-      "Mastercategory Referencia",
-      "Publisher CLIE",
-      "Section Teologia",
-      "Type Libros"
-    ],
-    "description": "Descubre cómo el plan de reconciliación mediante Cristo Jesús brinda la respuesta a la erradicación del repudio social en una obra galardonada con el Premio Grawemeyer de Religión de 2002 y mencionado como uno de los mejores libros del siglo XX por la revista Christianity Today Exclusión y acogida es más que una obra literaria, es una exposición sobre la plaga social de la exclusión, un acto que ha llevado al ser humano a rechazar de manera política y académica a aquellos que son considerados diferentes, olvidando la bondad de Dios sobre nosotros. En esta edición, Volf demuestra por qué y cómo el libro es más relevante en el mundo actual de identidades resurgentes y enfrentadas que cuando lo escribió originalmente. La verdad importa, la justicia importa, la paz importa, y no necesitamos sacrificarlas en el altar de nuestras identidades individuales y colectivas. En este libro el autor desarrolla diversos temas alrededor del título: La sombra social producto de la apatía Consecuencias del ciclo desesperado de la violencia por la indiferencia El mensaje de la salvación como fuente de reconciliación y el perdón Enfoque político-teológico sobre la justicia absoluta de Dios y su amor sobre todas las cosas, para remediar las faltas de insultos y humillación contra los hermanos",
-    "image": "https://covers.openlibrary.org/b/isbn/9788418810732-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/exclusion-y-acogida"
   },
   {
     "id": 8025908543708,
@@ -43889,28 +43176,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780825457029-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/como-ser-padres-cristianos-exitosos"
-  },
-  {
-    "id": 8054013165788,
-    "name": "Biblia RVR 1960 de Estudio Diario Vivir Tapa Dura Vino Tinto con Índice",
-    "cost": 165990,
-    "price": 207500,
-    "old": 211990,
-    "available": false,
-    "sku": "9781496411266",
-    "isbn": "9781496411266",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Estudio",
-      "Formato Tapa Dura",
-      "Mastercategory Biblias",
-      "Publisher TYNDALE",
-      "Translation RVR 1960"
-    ],
-    "description": "La Biblia de estudio del diario vivir se ha mantenido como una de las Biblias de estudio de mayor venta durante muchos años, y ¡ahora está mejor que nunca! Esta edición ha sido completamente revisada y actualizada y ofrece aún más contenido que la edición RVR60 anterior. El contenido nuevo incluye:Un glosario integral, al pie de página, que provee sinónimos para términos menos comunes y tasas de conversión para los pesos y medidas bíblicasEl tiempo entre el Antiguo y el Nuevo TestamentoUna concordancia amplia de la RVR60Recursos para el obrero cristiano16 mapas a todo colorCon casi 10.000 notas y cientos de mapas y cuadros, esta Biblia incorpora erudición actualizada para responder a las preguntas de la vida diaria. Más de cien perfiles biográficos resaltan los principales personajes bíblicos, y cada libro va acompañado de una introducción, esquema, cronología y datos importantes para que todo lector obtenga una mejor comprensión del contexto en el que fue escrita la Biblia. Además, la Biblia de estudio del diario vivir incluye una armonía de los Evangelios y referencias cruzadas.The Biblia de estudio del diario vivir [Life Application Study Bible] has been one of the most popular study Bibles for many years, and now it is better than ever! This edition has been completely revised and updated and now offers even more content than the previous RVR60 edition. The new content includes:Integrated glossary notes with synonyms for unfamiliar words and conversion factors for Biblical weights and measuresThe Time Between the Old & New TestamentsAn extensive RVR60 concordanceA Christian Worker?s Resource16 full-color mapsWith nearly 10,000 notes, maps, and charts, this Bible incorporates today?s top scholarship in answering your real-life questions. More than 100 biographical profiles highlight key Bible characters, and each book is accompanied by an introduction, outline, timeline, and vital statistics to help the reader gain a deeper understanding of the context in which the Scriptures were written. The Biblia de estudio del diario vivir also includes a harmony of the Gospels and cross-references. From the Back Cover Emprenda un nuevo viaje hacia el conocimiento, la comprensión y la aplicación de la Palabra de Dios en su vida diaria.Ahora con mucho más contenido y nuevas características especiales:Notas de aplicación y estudio: alrededor de 10.000 notas ampliadas y actualizadas le ayudan a comprender las verdades eternas de la Biblia y a aplicarlas en su vida diariaCuadros: casi 300 cuadros reúnen información temática en un formato claro y sencilloMapas: alrededor de 200 mapas le ayudan a visualizar las tierras de la Biblia y a trazar los viajes de sus personajesPerfiles biográficos: presentan más de 100 personajes clave y destacan lecciones importantes para la vida actualIntroducción a cada libro: resalta el mensaje central y los datos esenciales del libroEsquemas y megatemas: proporcionan un panorama general de cada libro, resaltan los temas principales, explican su significado y señalan aplicaciones relevantes para el mundo actualCronologías: ubican los sucesos y libros bíblicos en su entorno históricoArmonía de los Evangelios: una lista cronológica de 250 acontecimientos de la vida de Cristo que facilita encontrar los sucesos, las parábolas y los milagros de Jesús, así como también comparar los cuatro relatosRecursos para el obrero cristiano: esta guía le ayuda a acompañar a un nuevo creyente y a explicar los fundamentos de la fe cristiana. También provee un método y modelo para la preparación de sermones o de lecciones para un estudio bíblicoConcordancia de la RVR60: le ayuda a localizar pasajes que contienen ciertas palabras o temas específicosY más: referencias cruzadas, palabras de Cristo en rojo, índice de contenido, 16 mapas a todo color y una página de presentación",
-    "image": "https://covers.openlibrary.org/b/isbn/9781496411266-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-de-estudio-diario-vivir-rvr-1960-letra-roja-tapa-dura-vino-tinto-indice"
   },
   {
     "id": 8054012018908,
@@ -59834,30 +59099,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781087770253-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-gigante-floral-simil-piel-con-indice"
-  },
-  {
-    "id": 8945650630876,
-    "name": "Biblia RVR 1960 Letra Súper Gigante Cuero Genuino Azul con Índice",
-    "cost": 269990,
-    "price": 337500,
-    "old": 642990,
-    "available": false,
-    "sku": "9788418853012",
-    "isbn": "9788418853012",
-    "cat": "Biblias",
-    "tags": [
-      "Features Audience Pastores",
-      "Features Font Size Letra Super Gigante",
-      "Format Piel",
-      "Mastercategory Biblias",
-      "Publisher MONSGO",
-      "Translation RVR 1960",
-      "Type Biblias"
-    ],
-    "description": "Biblia RVR 1960 Letra Súper Gigante Cuero Genuino Azul con Índice La Biblia de letra súper gigante 18 puntos es nuestra edición más fácil de leer, y el tamaño de letra es el doble del tamaño promedio de otras Biblias. La Santa Biblia es la palabra de Dios. La Reina Valera 1960 es la traducción más utilizada por la iglesia evangélica de habla hispana Características: Tamaño de letra: 18 pts Cuero azul Versión Reina Valera 1960 Tipografía Clara Palabras de Jesús en rojo Canto Dorado Detalles del producto ISBN: 9788418853012 Tapa: Símil Piel 1786 páginas Dimensiones: 27.3 x 19 x 4.6cm Peso kg: 1.13 Tamaño de Letra Puntaje: 18 puntos Palabras Jesús Rojo: Si Canto: Dorado",
-    "image": "https://covers.openlibrary.org/b/isbn/9788418853012-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-super-gigante-cuero-genuino-azul-con-indice"
   },
   {
     "id": 8945649582300,
