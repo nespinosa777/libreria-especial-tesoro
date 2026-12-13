@@ -1,11 +1,35 @@
 [
   {
+    "id": 8684901695708,
+    "name": "Biblia RVR 1960 de Estudio Teológico Tamaño Personal Negro Símil Piel con Índice",
+    "cost": 165990,
+    "price": 207500,
+    "old": 215990,
+    "available": true,
+    "sku": "7899938420454",
+    "isbn": "7899938420454",
+    "cat": "Biblias",
+    "tags": [
+      "Bible Type Biblias de Estudio",
+      "Formato Simil Piel",
+      "Mastercategory Biblias",
+      "NOVEDADES NOVIEMBRE 2026",
+      "Publisher SOCIEDAD BIBLICA",
+      "Section",
+      "Translation RVR 1960"
+    ],
+    "description": "Biblia RVR 1960 de Estudio Teologico Tamaño Personal Negro Símil Piel con Índice",
+    "image": "https://covers.openlibrary.org/b/isbn/7899938420454-L.jpg",
+    "cover_source": "Open Library",
+    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-estudio-teologico-tamano-personal-negro-simil-piel-con-indice"
+  },
+  {
     "id": 8054048030940,
     "name": "Biblia RVR 1960 de Apuntes Gris y Floreado Tela Impresa",
     "cost": 95990,
     "price": 120000,
     "old": 149990,
-    "available": true,
+    "available": false,
     "sku": "9781433650529",
     "isbn": "9781433650529",
     "cat": "Libros",
@@ -583,30 +607,6 @@
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-promesas-tamano-manual-edicion-negro-imitacion-piel-con-indice"
   },
   {
-    "id": 9016005230812,
-    "name": "Biblia RVR 1960 de Estudio Teológico Flores Naranja con Índice",
-    "cost": 280990,
-    "price": 351200,
-    "old": 349990,
-    "available": false,
-    "sku": "7899938422885",
-    "isbn": "7899938422885",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Estudio",
-      "Features Audience Pastores",
-      "Format Simil Piel",
-      "Mastercategory Biblias",
-      "Publisher SOCIEDAD BIBLICA",
-      "Translation RVR 1960",
-      "Type Biblias"
-    ],
-    "description": "Biblia RVR 1960 de Estudio Teologico Flores Naranja con Índice",
-    "image": "https://covers.openlibrary.org/b/isbn/7899938422885-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-estudio-teologico-flores-naranja-con-indice"
-  },
-  {
     "id": 9016002969820,
     "name": "¿Son las Personas Buenas por Naturaleza?",
     "cost": 9590,
@@ -840,7 +840,7 @@
     "cost": 65990,
     "price": 82500,
     "old": 132990,
-    "available": true,
+    "available": false,
     "sku": "9781430082279",
     "isbn": "9781430082279",
     "cat": "Biblias",
@@ -1065,29 +1065,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781433607974-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/rvr-1960-biblia-para-regalos-y-p-1"
-  },
-  {
-    "id": 8054029320412,
-    "name": "El Dios Pródigo",
-    "cost": 30990,
-    "price": 38700,
-    "old": 37990,
-    "available": false,
-    "sku": "9781955182065",
-    "isbn": "9781955182065",
-    "cat": "Libros",
-    "tags": [
-      "Autor Timothy Keller",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher POIEMA",
-      "Section Vida Cristiana"
-    ],
-    "description": "En este breve libro, Timothy Keller utiliza la para?bola del hijo pro?digo para arrojar luz al mensaje central de Jesu?s: el evangelio de gracia, esperanza y salvacio?n; con el fin de exponer el fundamento de la fe cristiana. Keller nos muestra co?mo esta para?bola es de las ma?s conocidas, pero tambie?n de las menos comprendidas. Con esta historia, Jesu?s nos muestra al Dios que lo gasto? todo, y que no es otra cosa sino pro?digo con nosotros, Sus hijos. La gracia desmesurada de Dios es nuestra mayor esperanza, una experiencia que transforma vidas y el tema principal de este libro. El Dios pro?digo retara? tanto a los esce?pticos como a los religiosos. ¿Co?mo cambiari?an nuestras vidas al basarlas en el mensaje de Jesu?s sobre el pecado, la gracia y la esperanza?",
-    "image": "https://covers.openlibrary.org/b/isbn/9781955182065-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/el-dios-prodigo"
   },
   {
     "id": 8054024995036,
@@ -2893,26 +2870,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781000300451-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/pack-navideno-36"
-  },
-  {
-    "id": 15547022115036,
-    "name": "Pack Navideño 10",
-    "cost": 54990,
-    "price": 68700,
-    "old": 132980,
-    "available": false,
-    "sku": "9781000300444",
-    "isbn": "9781000300444",
-    "cat": "Libros",
-    "tags": [
-      "HOMEPAGE FEATURED",
-      "OFERTA NAVIDENA",
-      "PACK NAVIDAD 2026"
-    ],
-    "description": "Pack Navideño 10 9781949206593 BIBLIA PARA NINOS: DESCUBRE Y EXPERIMENTA LA BIBLIA Janice Emmerson 9780781435987 SEIS LINDOS DIAS: LA MARAVILLA HISTORIA DE LA CREACION David Acquistapace",
-    "image": "https://covers.openlibrary.org/b/isbn/9781000300444-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/pack-navideno-35"
   },
   {
     "id": 15547021852892,
@@ -5295,7 +5252,7 @@
     "cost": 40990,
     "price": 51200,
     "old": 57990,
-    "available": true,
+    "available": false,
     "sku": "9781941538326",
     "isbn": "9781941538326",
     "cat": "Libros",
@@ -6176,29 +6133,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781950135905-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/el-sermon-del-monte-y-el-florecimiento-humano"
-  },
-  {
-    "id": 15406907982044,
-    "name": "El Príncipe Caspian",
-    "cost": 30990,
-    "price": 38700,
-    "old": 37990,
-    "available": false,
-    "sku": "9781400351855",
-    "isbn": "9781400351855",
-    "cat": "Libros",
-    "tags": [
-      "Autor C.S. Lewis",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher GRUPO BOOKS",
-      "Section Vida Cristiana"
-    ],
-    "description": "Narnia... la tierra entre el farol y el castillo de Cair Paravel, donde los animales hablan, donde ocurren cosas mágicas...y donde comienza la aventura.Peter, Susan, Edmund y Lucy van de regreso al internado y se encuentran en una lúgubre estación de tren cuando reciben el llamado (del propio cuerno mágico de Susan) para regresar a Narnia, la tierra donde gobernaron como reyes y reinas y donde se necesita de su ayuda urgentemente.Por primera vez, el lenguaje de los siete libros clásicos ha sido adaptado para el lector latinoamericano y editado para garantizar la coherencia de los nombres, personajes, lugares y acontecimientos dentro del universo de Narnia. Además, presentan las cubiertas e ilustraciones originales de Pauline Barnes.Aunque forma parte de una saga, este es un libro independiente. Si quieres descubrir más sobre Narnia, puedes leer La travesía del Viajero del Alba, el quinto libro de Las crónicas de Narnia.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781400351855-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/el-principe-caspian-1"
   },
   {
     "id": 15406907588828,
@@ -7930,7 +7864,7 @@
     "cost": 30990,
     "price": 38700,
     "old": 37990,
-    "available": true,
+    "available": false,
     "sku": "9780311461288",
     "isbn": "9780311461288",
     "cat": "Libros",
@@ -9068,7 +9002,7 @@
     "cost": 22990,
     "price": 28700,
     "old": 34990,
-    "available": true,
+    "available": false,
     "sku": "9781602551800",
     "isbn": "9781602551800",
     "cat": "Biblias",
@@ -13853,30 +13787,6 @@
     "url": "https://vidalibros.com.co/products/veo-a-jesus"
   },
   {
-    "id": 8684930760924,
-    "name": "Soy Niña",
-    "cost": 34990,
-    "price": 43700,
-    "old": 41990,
-    "available": false,
-    "sku": "9781087782959",
-    "isbn": "9781087782959",
-    "cat": "Libros",
-    "tags": [
-      "Author Betsy Gomez",
-      "Format Tapa Dura",
-      "Mastercategory Ninos",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher BROADMAN HOLMAN",
-      "Section Ninos",
-      "Type Libros"
-    ],
-    "description": "Este libro es el primero de una serie de 6 libros de BH Español Niños.Este importante libro por Betsy Gómez enseña a las niñas pequeñas los Valores de ser creada a la imagen de Dios y que ser mujer es algo maravilloso. Anclado en verdades bíblicas, este libro servirá como un punto de partida para discusiones familiares valiosas sobre el importante tema del género.Betsy explica en términos simples y a la vez profundos que todos somos creados a la imagen de Dios, y mientras las niñas son en realidad diferentes a los niños, Dios nos ama y Valora de la misma manera. Por lo tanto, las niñas deben celebrar y Valorar su lugar especial en la creación de Dios.This book is first of a 6-book series from BH Español Kids.This important book by Betsy Gómez teaches young girls the values of being made in the image of God and how being female is a wonderful thing. Anchored in Biblical truth, this book will serve as a starting point for meaningful family discussions about important the issue of gender.Betsy explains in simple, yet profound terms that we all are created in the image of God, and while girls are in fact different from boys, God loves and values us equally. Therefore, girls should celebrate and value their special place in God's creation.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781087782959-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/soy-nina"
-  },
-  {
     "id": 8684930629852,
     "name": "Las 7 Palabras",
     "cost": 28990,
@@ -14116,7 +14026,7 @@
     "cost": 41990,
     "price": 52500,
     "old": 53990,
-    "available": true,
+    "available": false,
     "sku": "9786124252761",
     "isbn": "9786124252761",
     "cat": "Libros",
@@ -14139,7 +14049,7 @@
     "cost": 49990,
     "price": 62500,
     "old": 64990,
-    "available": true,
+    "available": false,
     "sku": "9789506831325",
     "isbn": "9789506831325",
     "cat": "Libros",
@@ -14829,7 +14739,7 @@
     "cost": 88990,
     "price": 111200,
     "old": 111990,
-    "available": true,
+    "available": false,
     "sku": "9798885162586",
     "isbn": "9798885162586",
     "cat": "Biblias",
@@ -19263,7 +19173,7 @@
     "cost": 57990,
     "price": 72500,
     "old": 72990,
-    "available": true,
+    "available": false,
     "sku": "9789506832414",
     "isbn": "9789506832414",
     "cat": "Libros",
@@ -19286,7 +19196,7 @@
     "cost": 57990,
     "price": 72500,
     "old": 72990,
-    "available": true,
+    "available": false,
     "sku": "9789506831837",
     "isbn": "9789506831837",
     "cat": "Libros",
@@ -23734,7 +23644,7 @@
     "cost": 72990,
     "price": 91200,
     "old": 99990,
-    "available": true,
+    "available": false,
     "sku": "9789506831608",
     "isbn": "9789506831608",
     "cat": "Libros",
@@ -24734,27 +24644,6 @@
     "image": null,
     "cover_source": null,
     "url": "https://vidalibros.com.co/products/detalles-de-salmos-20-tarjetas-de-promesas"
-  },
-  {
-    "id": 9531264991452,
-    "name": "Detalles de Proverbops 20 Tarjetas de Promesas",
-    "cost": 11890,
-    "price": 14900,
-    "old": 14190,
-    "available": false,
-    "sku": "88252630848",
-    "isbn": null,
-    "cat": "Regalos",
-    "tags": [
-      "Autor Pura Vida Gifts",
-      "Mastercategory Regaleria",
-      "Publisher PURA VIDA GIFTS",
-      "Section Cajitas de Promesas"
-    ],
-    "description": "Detalles de Fe Pastel Tamaño: 3 x 2 inches (75x50 mm) Cada sobre trae 20 tarjetas con versículos diferentes relacionados al tema del empaque. 6 modelos diferentes, 6 sobresitos de cada modelo. Total de 36 sobres por display. Tí­tulos de los 6 modelos diferentes: Oraciones Ánimo Fe Proverbios Salmos Sabidurí­a Empaque: Cada sobre de promesas está envuelta en una bolsa plástica.",
-    "image": null,
-    "cover_source": null,
-    "url": "https://vidalibros.com.co/products/detalles-de-proverbios-20-tarjetas-de-promesas"
   },
   {
     "id": 9531264893148,
@@ -28204,29 +28093,6 @@
     "url": "https://vidalibros.com.co/products/tira-magnetica-serenidad"
   },
   {
-    "id": 9531231961308,
-    "name": "Pack Libreta y Bolígrafo: Que Dios Dirija tu Vida",
-    "cost": 56990,
-    "price": 71200,
-    "old": 70990,
-    "available": false,
-    "sku": "723592077426",
-    "isbn": null,
-    "cat": "Regalos",
-    "tags": [
-      "Author Abba Gifts",
-      "Mastercategory Regalos",
-      "Publisher ABBA GIFTS",
-      "Section Boligrafos",
-      "Section Notepads",
-      "Type Regalos"
-    ],
-    "description": "Regale este hermoso set de libreta con bolígrafo empacado en una caja. Toma notas con estilo, con un mensaje inspiracional. Tamaño con libreta: 148x210mm. 184 páginas",
-    "image": null,
-    "cover_source": null,
-    "url": "https://vidalibros.com.co/products/pack-libreta-y-boligrafo-que-dios-dirija-tu-vida"
-  },
-  {
     "id": 9531231240412,
     "name": "Cuadro Bloque Blanco & Negro (3X4): Permanezcan Firmes en la Fe",
     "cost": 20990,
@@ -28270,31 +28136,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781546035930-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/sus-batallas-son-del-senor-conozca-a-su-enemigo-y-sea-mas-que-un-vencedor"
-  },
-  {
-    "id": 9531230978268,
-    "name": "La Biblia en Acción",
-    "cost": 80990,
-    "price": 101200,
-    "old": 126990,
-    "available": false,
-    "sku": "9780830784172",
-    "isbn": "9780830784172",
-    "cat": "Libros",
-    "tags": [
-      "Author Sergio Cariello",
-      "Formato Tapa Dura",
-      "Mastercategory Niños",
-      "OFERTA NAVIDENA",
-      "Publisher DAVID C COOK",
-      "Section Biblias para Niños",
-      "TOP 40 OFERTA NAVIDENA",
-      "Type Libros"
-    ],
-    "description": "Con más de 230 relatos bíblicos en orden cronológico y en formato de novela gráfica, La Biblia en acción edición ampliada en español ha ganado la reputación de entusiasmar tanto a niños, adolescentes, buscadores espirituales como a los amantes de los libros de historietas mientras descubren una vida de aventuras con Dios.Esta famosa edición ampliada de La Biblia en acción mejora la edición original al incluir: Historias adicionales del Antiguo Testamento sobre el viaje de Agar, las decisiones que tomaron las parteras en los días de Moisés y que cambiaron el mundo, y otras maneras en que Dios obró a través de Su pueblo. Fascinantes conexiones entre la historia de David y sus salmos. Un Nuevo Testamento actualizado que incluye parábolas y milagros previamente inexplorados. Más ilustraciones e información inspiradora acerca de las mujeres en la Biblia. Mapas mejorados para referencias más sencillas. 19 historias adicionales y 22 narraciones ampliadas junto con nuevas y llamativas ilustraciones de Sergio Cariello hacen de La Biblia en acción edición ampliada una singular manera de profundizar en la Palabra de Dios.With more than 230 chronological biblical narratives in the form of a graphic novel, The Action Bible Spanish Expanded Edition has gained a reputation for sparking excitement in kids, teens, seekers, and comic book lovers alike as they discover an adventurous life with God.This popular expanded edition of The Action Bible builds on the original to include: Additional Old Testament stories about Hagar’s journey, the world-changing choices of the midwives in Moses’s day, and other ways God worked through His people. Fascinating connections between David’s story and his psalms A refreshed New Testament including previously unexplored parables and miracles More empowering information and illustrations about women in the Bible Enhanced maps for easier reference An additional 19 stories and 22 expanded narratives, along with bold new illustrations from Sergio Cariello, make The Action Bible Expanded Edition a unique way to dig into God’s Word.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780830784172-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/la-biblia-en-accion"
   },
   {
     "id": 9531230453980,
@@ -32799,28 +32640,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781496486271-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/escuchando-a-jesus-en-medio-de-tu-dolor"
-  },
-  {
-    "id": 8274451136732,
-    "name": "El Poder de la Oración que Vence el Temor",
-    "cost": 18990,
-    "price": 23700,
-    "old": 24990,
-    "available": false,
-    "sku": "9780789924049",
-    "isbn": "9780789924049",
-    "cat": "Libros",
-    "tags": [
-      "Autor Stormie Omartian",
-      "Formato Bolsillo",
-      "Mastercategory Bolsillo",
-      "Publisher UNILIT",
-      "Section Oracion"
-    ],
-    "description": "Encuentra la paz que anhelas en medio de las cosas que te atemorizan, con la ayuda de esta colección de oraciones de Stormie Omartian.Usted puede ser libre del temor, estableciendo su corazón y su mente en las reconfortantes verdades de Dios. El poder de la oración que vence el temor le enseñará que pensar, que decir y que orar en los momentos de ansiedad.Si estás enfrentando miedo a la pérdida, al rechazo, al dolor o al futuro, este libro brindará la inspiración para orar efectivamente. About the Author Encuentra la paz que anhelas en medio de las cosas que te atemorizan, con la ayuda de esta colección de oraciones de Stormie Omartian.Usted puede ser libre del temor, estableciendo su corazón y su mente en las reconfortantes verdades de Dios. El poder de la oración que vence el temor le enseñará que pensar, que decir y que orar en los momentos de ansiedad.Si estás enfrentando miedo a la pérdida, al rechazo, al dolor o al futuro, este libro brindará la inspiración para orar efectivamente.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780789924049-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/el-poder-de-la-oracion-que-vence-el-temor"
   },
   {
     "id": 8274450415836,
@@ -38827,7 +38646,7 @@
     "cost": 22990,
     "price": 28700,
     "old": 30990,
-    "available": true,
+    "available": false,
     "sku": "9780829706017",
     "isbn": "9780829706017",
     "cat": "Libros",
@@ -53414,28 +53233,6 @@
     "url": "https://vidalibros.com.co/products/a-cara-descubierta"
   },
   {
-    "id": 9016017584348,
-    "name": "Libreta Imitación Piel Púrpura con Cierre: Amor de Dios",
-    "cost": 37990,
-    "price": 47500,
-    "old": 61990,
-    "available": false,
-    "sku": "9798885163804",
-    "isbn": "9798885163804",
-    "cat": "Regalos",
-    "tags": [
-      "Autor Abba",
-      "Mastercategory Regaleria",
-      "OFERTA NAVIDENA",
-      "Publisher ABBA",
-      "Section Diarios y Cuadernos de Notas"
-    ],
-    "description": "Tamaño: 148x210 mm. 160 páginas. Versículo en cada página. Tapa imitación piel con cierre. Versículo grabado en cada libreta.",
-    "image": "https://covers.openlibrary.org/b/isbn/9798885163804-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/libreta-imitacion-piel-purpura-con-cierre-amor-de-dios"
-  },
-  {
     "id": 9016009228508,
     "name": "Biblia NTV Manual Letra Grande con Filament Símil Piel Azul Oscuro Índice Letra Roja",
     "cost": 134990,
@@ -56094,27 +55891,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780829772258-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/el-pastor-fructifero"
-  },
-  {
-    "id": 8054021423324,
-    "name": "Biblia RVR 1977 Reflexiones de C.S. Lewis Piel Azul Marino",
-    "cost": 161990,
-    "price": 202500,
-    "old": 206990,
-    "available": false,
-    "sku": "9780829770896",
-    "isbn": "9780829770896",
-    "cat": "Biblias",
-    "tags": [
-      "Formato Piel",
-      "Mastercategory Biblias",
-      "Publisher VIDA",
-      "Translation RVR 1977"
-    ],
-    "description": "Invite a C. S. Lewis a su lectura de las EscriturasC. S. Lewis fue uno de los gigantes intelectuales del siglo XX y posiblemente el escritor cristiano más provocador e influyente de su época. Durante más de cuarenta años, generaciones de lectores han encontrado inspiración en su visión única de la interacción de Dios en el mundo y en sus vidas. La RVR Biblia Reflexiones de C. S. Lewis ofrece lecturas compuestas por selecciones de los célebres clásicos espirituales de Lewis, una colección que incluye Mero cristianismo, Cartas del diablo a su sobrino, El gran divorcio, El problema del dolor, Los milagros, Una pena en observación, El peso de la gloria y La abolición del hombre, así como cartas, poesía y obras menos conocidas de Lewis. Cuando lea esta Biblia en su versión RVR, se encontrará con C. S. Lewis como compañero de meditación. En su lectura devocional de la Biblia aprenderá de las obras y del peregrinaje espiritual de C. S. Lewis y formará parte de su disciplina espiritual. Características:El texto tradicional de la RVRMás de 600 selecciones de C. S. Lewis para el estudio y la lectura devocionalEnsayos introductorios sobre la visión de C. S. Lewis de las EscriturasÍndices para guiarle en cada lecturaConcordancia para ayudarle a encontrar palabras y pasajes bíblicos conocidosFormato a doble columnaPágina de presentación RVR, The C. S. Lewis BibleInvite C. S. Lewis into your reading of ScriptureC. S. Lewis was one of the intellectual giants of the twentieth century and arguably the most thought-provoking and influential Christian writer of his day. For over forty years, generations of readers have found insight and inspiration from his uniquely articulate view of God?s interaction in the world and in our lives. The RVR C. S. Lewis Bible provides readings comprised of selections from Lewis?s celebrated spiritual classics, a collection that includes Mere Christianity, The Screwtape Letters, The Great Divorce, The Problem of Pain, Miracles, A Grief Observed, The Weight of Glory and The Abolition of Man, as well as letters, poetry, and Lewis?s less-familiar works.Each reading in this RVR Bible, paired alongside relevant passages in the Bible, offers C. S. Lewis as a companion to your daily meditation of Scripture. As you engage in your devotional Bible reading, you will also gain insight from his writings and spiritual journey as you invite Lewis into your spiritual discipline. Features:The traditional text of the RVROver 600 selections from C. S. Lewis for contemplation and devotional readingIntroductory essays on C. S. Lewis?s view of ScriptureIndexes to guide you to each readingConcordance to help you find familiar biblical words and passagesDouble-column formatPresentation page About the Author Clive Staples Lewis (1898-1963) fue uno de los intelectuales más importantes del siglo veinte y podría decirse que fue el escritor cristiano más influyente de su tiempo. Fue profesor particular de literatura inglesa y miembro de la junta de gobierno en la Universidad Oxford hasta 1954, cuando fue nombrado profesor de literatura medieval y renacentista en la Universidad Cambridge, cargo que desempeñó hasta que se jubiló. Sus contribuciones a la crítica literaria, literatura infantil, literatura fantástica y teología popular le trajeron fama y aclamación a nivel internacional. C. S. Lewis escribió más de treinta libros, lo cual le permitió alcanzar una enorme audiencia, y sus obras aún atraen a miles de nuevos lectores cada año. Sus más distinguidas y populares obras incluyen Las crónicas de Narnia, Los cuatro amores, Cartas del diablo a su sobrino y Mero cristianismo.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829770896-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1977-c-s-lewis-piel-azul-marino-interior-a-dos-colores"
   },
   {
     "id": 8025936036060,
@@ -67465,28 +67241,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781621361770-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/carta-a-un-hijo"
-  },
-  {
-    "id": 8025899172060,
-    "name": "Cada Mañana con el Espíritu Santo",
-    "cost": 28990,
-    "price": 36200,
-    "old": 53990,
-    "available": false,
-    "sku": "9781629988221",
-    "isbn": "9781629988221",
-    "cat": "Libros",
-    "tags": [
-      "Autor Jennifer LaClaire",
-      "Formato Tapa Dura",
-      "Mastercategory Vida Cristiana",
-      "Publisher CASA CREACION",
-      "Section Carismatico"
-    ],
-    "description": "Muchas personas están clamando a Jesús, pero pocas están en comunión regularmente con el Espíritu Santo. Sin embargo, el Espíritu Santo mora en nuestro espíritu. Somos su templo (1 Cor. 06:19), y Él es nuestro consolador, intercesor, abogado, fortalecedor. El Espíritu Santo nos guía a toda verdad, incluyendo la verdad sobre nuestro Salvador (Juan 16:13). Y el Espíritu Santo nos está hablando más de lo que usted y yo sabemos. Cada mañana con el Espíritu Santo es un devocional diario escrito como si el Espíritu Santo estuviera hablando directamente a su vida. A través de su diario personal en momentos de adoración, oración, o en simplemente enla vida cotidiana, Jennifer LeClaire ha grabado las palabras que el Espíritu Santo le ha dado, y ella las comparte con usted enCada mañana con el Espíritu Santo. En cada pagina díaria se incluye un breve mensaje del Espíritu Santo, una revelante Escritura o referencias, y una oración de introducción. About the Author Jennifer LeClaire dirige IHOP en Fort Lauderdale, es autora de varios libros, entre ellosManual del guerrero espiritual para derrotar a Jezabel. Con un potente testimonio del poder de Dios para convertir las cenizas en belleza, ella comparte su historia con las mujeres que necesitan entender el amor y la gracia de Dios en un mundo perdido y moribundo. Jennifer sirve como editora de noticias para la revistaCharisma.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781629988221-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/cada-manana-con-el-espiritu-santo"
   },
   {
     "id": 8025896943836,
@@ -81358,29 +81112,6 @@
     "image": null,
     "cover_source": null,
     "url": "https://vidalibros.com.co/products/plaque-corazon-crea-en-mi"
-  },
-  {
-    "id": 8025947144412,
-    "name": "Plan de Batalla Diario de Oración",
-    "cost": 28990,
-    "price": 36200,
-    "old": 45990,
-    "available": false,
-    "sku": "9781433689987",
-    "isbn": "9781433689987",
-    "cat": "Libros",
-    "tags": [
-      "Autor Alex Kendrick",
-      "Autor Stephen Kendrick",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "Publisher BROADMAN HOLMAN",
-      "Section Oracion"
-    ],
-    "description": "Plan de Batalla, diario de oración proporciona a los lectores un plan de oración, que puedan llevar a todas partes sin importar a dónde van. Este diario es pequeño como para caber en el bolsillo o en el bolso, pero lo suficientemente resistente y durable gracias a su cubierta de tapa dura, cierre elástico, y cinta. El contenido está lejos de solo ser hojas de papel con lineas pues le ofrece al lector instrucciones de oración guiadas, organización de peticones de oración, recordatorios de las Escrituras, seguimiento de oraciones contestadas, y mucho más.The Battle Plan Prayer Journal provides users with a prayer planning, execution, and tracking resource that they can carry with them no matter where they go. The journal is small enough to fit in a pocket or purse, but sturdy enough to last through a hardback cover, elastic closure, and ribbon. The content is far from plain lined sheets and instead provides the user with guided prayer prompts, prayer request organization, scripture reminders, answered prayer tracking, and more.About the AuthorStephen Kendrick es pastor asociado principal de predicación y oración de la Iglesia Bautista Sherwood de Albany, Georgia. También es guionista y productor cinematográfico (Desafío a los Gigantes, A Prueba de Fuego y Reto de Valientes) y, junto a su hermano Alex, ha colaborado en la autoría de El Desafío del Amor, que ocupó el primer puesto en la lista de títulos exitosos del New York Times, y posteriormente de La Resolución para Hombres. Kendrick y su esposa, Jill, tienen seis hijos.Alex Kendrick es pastor asociado de misiones cinematográficas de la Iglesia Bautista Sherwood. Es también actor, escritor y director cinematográfico ,Él y su esposa, Christina, tienen seis hijos.Stephen Kendrick is senior associate pastor of preaching and prayer at Sherwood Baptist Church in Albany, Georgia. He is also a screenwriter (Facing the Giants, Fireproof, Courageous) and movie producer and co-wrote the New York Times best seller The Resolution for Men with his brother, Alex. Stephen and his wife, Jill, have six children.Alex Kendrick is associate pastor of movie outreach for Sherwood Baptist Church. He is also an actor, writer, and director whose film credits include Facing the Giants, Fireproof, and Courageous. He and his wife, Christina, have six children.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781433689987-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/plan-de-batalla-diario-de-oracion"
   },
   {
     "id": 8025946882268,
