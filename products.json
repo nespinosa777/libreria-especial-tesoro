@@ -28,7 +28,7 @@
     "cost": 53990,
     "price": 67500,
     "old": 64990,
-    "available": true,
+    "available": false,
     "sku": "9780789928740",
     "isbn": "9780789928740",
     "cat": "Biblias",
@@ -840,7 +840,7 @@
     "cost": 45990,
     "price": 57500,
     "old": 61990,
-    "available": true,
+    "available": false,
     "sku": "9781430088431",
     "isbn": "9781430088431",
     "cat": "Biblias",
@@ -1458,7 +1458,7 @@
     "cost": 30990,
     "price": 38700,
     "old": 37990,
-    "available": true,
+    "available": false,
     "sku": "9780829707267",
     "isbn": "9780829707267",
     "cat": "Libros",
@@ -1773,8 +1773,8 @@
       "Section Niños"
     ],
     "description": "Pecas, dedos, dedos de los pies y nariz; este entretenido libro de pasta dura para contar, ayuda a los más pequeños a reconocer las partes del maravilloso cuerpo que Dios les dio. ¡Cuenta del 1 al 10 y vuelve a comenzar agradeciendo a Dios en el proceso! En los librosPalabritas importantes, solo se necesitan unas pocas palabras para contar una gran historia. Creado especialmente para los más pequeños, estos libros hacen que las verdades bíblicas sean fáciles de comprender y de disfrutar para los niños ¡y para sus padres también! Freckles, fingers, toes, and nose-this delightful counting board book helps toddlers recognize parts of the wonderful bodies God gave us. Count from 1 to 10, and then start over again, thanking God along the way! In the Palabritas Importantes board books, it only takes a few words to tell a big story. Crafted especially for toddlers, these books make biblical truths easily understandable and enjoyable for little ones and their parents too!",
-    "image": "https://covers.openlibrary.org/b/isbn/9781087722702-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/dios-me-hizo-1-2-3-edicion-bilingue"
   },
   {
@@ -2954,7 +2954,7 @@
     "cost": 72990,
     "price": 91200,
     "old": 95990,
-    "available": true,
+    "available": false,
     "sku": "9798885165419",
     "isbn": "9798885165419",
     "cat": "Biblias",
@@ -6752,8 +6752,8 @@
       "Section Libros De Regalo"
     ],
     "description": "Despeja la mesa, saca tus lápices de colores y vuelve a disfrutar del placer de colorear. Invita a otros a acompañarte: gracias a sus páginas perforadas, es una actividad ideal para compartir. Está repleto de patrones caleidoscópicos, diseños estilo papel tapiz e ilustraciones encantadoras y originales que piden a gritos que les des color. El libro cuenta con una encuadernación resistente. Incluye 62 páginas perforadas para colorear, impresas en papel grueso de alta calidad. Diseñado para brindar diversión, serenidad, calma e inspiración tranquila. Contiene etiquetas de regalo, marcapáginas y tarjetas para colorear, además de una página de presentación para dedicatorias y breves citas bíblicas intercaladas. Tamaño: 8 1/2 x 11 pulgadas.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781432115753-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/libro-para-colorear-un-gran-dia"
   },
   {
@@ -8376,8 +8376,8 @@
       "Section Carismatico"
     ],
     "description": "¿Está usted bajo su abrigo? Hay un lugar secreto bajo la sombra del Altísimo, donde hay libertad, provisión y protección. Aún hay creyentes que no disfrutan de ese lugar secreto. Antes bien, buscan libertad y seguridad fuera de él, en un plano donde existe lo opuesto. Han sido engañados creyendo que la libertad verdadera y duradera se encuentra fuera de la autoridad divina.Bajo el abrigo expone las tácticas sutiles que el enemigo usa contra los creyentes: la falta en reconocer y relacionarse correctamente con la autoridad divina. Con ejemplos prácticos, de su propia experiencia y una base bíblica sólida, este libro nos recuerda que el Reino de Dios es sólo eso: un reino, gobernado por un Rey, donde hay orden y autoridad. Usted podría preguntarse, y qué de esos líderes corruptos o malvados. ¿Cómo podría haber protección aún bajo ellos? Aprenda a ver más allá de la autoridad inmediata y conectarse con la de Dios. Sus promesas sobrepasan las leyes humanas y en El podemos confiar. En este revelador mensaje descubra:Cómo la sumisión bíblica verdadera difiere de la obedienciaCómo evitar estar en lo correcto a pesar de que parezca incorrectoCómo responder y sobreponerse a la injusticiaLa razón para la autoridad establecida por DiosCómo se desarrolla la feY mucho másBajo el abrigo es un mensaje transformador vestido de esperanza. Una palabra actualizada para cada creyente que desea caminar en la plenitud del carácter de Dios. About the AuthorJohn Bevere es un autor de éxitos de libreria, conferencista muy solicitado y ministro ungido de la Palabra de Dios. El y su esposa, Lisa, también autora de éxitos, fundaron el ministerioJohn Bevere Ministries en 1990. El ministerio ha ido creciendo hasta ser uno de alcance international que incluye programas semanales para la televisión. The Messenger (El mensajero). Es autor de los libros: Así dice el Señor, La trampa de Satanás, Quebrando la intimidación y la Serie Fortaleza. El y Lisa, con sus cuatro hijos, viven en Colorado. E. U. A.",
-    "image": null,
-    "cover_source": null,
+    "image": "https://covers.openlibrary.org/b/isbn/9781591854463-L.jpg",
+    "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/bajo-el-abrigo"
   },
   {
@@ -9936,7 +9936,7 @@
     "cost": 95990,
     "price": 120000,
     "old": 149990,
-    "available": true,
+    "available": false,
     "sku": "9780789928634",
     "isbn": "9780789928634",
     "cat": "Biblias",
@@ -10034,7 +10034,7 @@
     "cost": 72990,
     "price": 91200,
     "old": 95990,
-    "available": true,
+    "available": false,
     "sku": "9798893843521",
     "isbn": "9798893843521",
     "cat": "Biblias",
@@ -10083,7 +10083,7 @@
     "cost": 72990,
     "price": 91200,
     "old": 95990,
-    "available": true,
+    "available": false,
     "sku": "9798893843460",
     "isbn": "9798893843460",
     "cat": "Biblias",
@@ -10108,7 +10108,7 @@
     "cost": 72990,
     "price": 91200,
     "old": 95990,
-    "available": true,
+    "available": false,
     "sku": "9798893843477",
     "isbn": "9798893843477",
     "cat": "Biblias",
@@ -10133,7 +10133,7 @@
     "cost": 84990,
     "price": 106200,
     "old": 107990,
-    "available": true,
+    "available": false,
     "sku": "9798893840902",
     "isbn": "9798893840902",
     "cat": "Biblias",
@@ -11602,7 +11602,7 @@
     "cost": 72990,
     "price": 91200,
     "old": 91990,
-    "available": true,
+    "available": false,
     "sku": "9798885168335",
     "isbn": "9798885168335",
     "cat": "Biblias",
@@ -11807,7 +11807,7 @@
     "cost": 157990,
     "price": 197500,
     "old": 199990,
-    "available": true,
+    "available": false,
     "sku": "9798885161558",
     "isbn": "9798885161558",
     "cat": "Biblias",
@@ -14265,7 +14265,7 @@
     "cost": 22990,
     "price": 28700,
     "old": 34990,
-    "available": true,
+    "available": false,
     "sku": "9781433619038",
     "isbn": "9781433619038",
     "cat": "Biblias",
@@ -14572,7 +14572,7 @@
     "cost": 76990,
     "price": 96200,
     "old": 99990,
-    "available": true,
+    "available": false,
     "sku": "9798885165921",
     "isbn": "9798885165921",
     "cat": "Biblias",
@@ -16542,8 +16542,8 @@
       "Section Referencia"
     ],
     "description": "Contiene todo el texto del Nuevo Testamento en caracteres griegos según los originales, incluyendo debajo de cada palabra la traducción literal española. El predicador hallará aquí la palabra exacta castellana equivalente al vocablo griego que le interesa, y al preparar su sermón podrá apreciar significados que de otra forma le habrían sido inaccesibles. El estudiante de griego dispondrá de un auxiliar de Valor extraordinario para proporcionarle una más rápida comprensión de este idioma. From the Back Cover Contains the complete text of the New Testament in Greek characters with the literal translation of each word underneath. The preacher will find the exact Spanish word for any Greek word he is interested in in order to prepare his sermon. This text will help him understand the New Testament in a way that was previously inaccesible. The Greek scholar will use this text for a more copmplete understanding of the Greek language. About the Author Francisco Lacueva nació en Barcelona, España, en el año 1911. En esa ciudad fue ordenado como sacerdote católico. Recibió un Doctorado en Teología Dogmática por la Universidad Pontificia de Salamanca y se convirtió en el Canónigo Magistral de la catedral de Tarazona. Su conversión al cristianismo protestante se produjo en 1961, por medio de su contacto personal con el pastor y autor Samuel Vila, fundador de la Editorial CLIE. En 1962 comenzó a predicar en iglesias evangélicas. Se trasladó a Inglaterra, donde se casó y trabajó en diversas organizaciones evangélicas. Más tarde se trasladó a Guatemala, donde fue profesor del Seminario Teológico de Centroamérica, para después regresar a España, donde dio clases de Instituto Bíblico en Galicia. Después del fallecimiento de su esposa, regresó a Inglaterra para estar cerca de sus hijas. Fue un autor prolífico y escribió numerosos libros que fueron publicados por la Editorial CLIE.",
-    "image": "https://covers.openlibrary.org/b/isbn/9788472288775-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/nt-interlineal-griego-espanol"
   },
   {
@@ -17113,7 +17113,7 @@
     "cost": 103990,
     "price": 130000,
     "old": 134990,
-    "available": true,
+    "available": false,
     "sku": "9780899227054",
     "isbn": "9780899227054",
     "cat": "Biblias",
@@ -17235,7 +17235,7 @@
     "cost": 68990,
     "price": 86200,
     "old": 88990,
-    "available": true,
+    "available": false,
     "sku": "9781644733875",
     "isbn": "9781644733875",
     "cat": "Biblias",
@@ -19317,7 +19317,7 @@
     "cost": 141990,
     "price": 177500,
     "old": 180990,
-    "available": true,
+    "available": false,
     "sku": "9798885161602",
     "isbn": "9798885161602",
     "cat": "Biblias",
@@ -19340,7 +19340,7 @@
     "cost": 157990,
     "price": 197500,
     "old": 199990,
-    "available": true,
+    "available": false,
     "sku": "9798885161541",
     "isbn": "9798885161541",
     "cat": "Biblias",
@@ -21882,7 +21882,7 @@
     "cost": 34990,
     "price": 43700,
     "old": 41990,
-    "available": true,
+    "available": false,
     "sku": "9780789928573",
     "isbn": "9780789928573",
     "cat": "Libros",
@@ -24872,8 +24872,8 @@
       "Section Promotional"
     ],
     "description": "En Cachorros de León, los lectores principiantes aprenden sobre las crías de león. Un texto cuidadosamente elaborado utiliza palabras de uso frecuente, patrones oracionales repetitivos y referencias visuales contundentes para apoyar a los lectores principiantes, garantizando así el éxito en la lectura al evitar que se enfrenten a demasiados desafíos a la vez. Cachorros de León incluye herramientas para docentes, así como recursos introductorios de no ficción, como etiquetas, un índice, palabras clave y un índice.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781641285452-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/los-cachorros-del-leon"
   },
   {
@@ -24960,8 +24960,8 @@
       "Section Promotional"
     ],
     "description": "En Crías de las Cebras, los lectores principiantes aprenden sobre las crías de cebra. Un texto cuidadosamente elaborado utiliza palabras de uso frecuente, patrones oracionales repetitivos y referencias visuales contundentes para apoyar a los lectores principiantes, garantizando así el éxito en la lectura al evitar que se enfrenten a demasiados desafíos a la vez. Zebra Foals incluye herramientas para docentes, así como recursos introductorios de no ficción, como etiquetas, un índice, palabras clave y un índice.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781641285377-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/las-crias-de-la-cebra"
   },
   {
@@ -28481,7 +28481,7 @@
     "cost": 148990,
     "price": 186200,
     "old": 227990,
-    "available": true,
+    "available": false,
     "sku": "9781087762999",
     "isbn": "9781087762999",
     "cat": "Biblias",
@@ -33503,8 +33503,8 @@
       "Section Mujeres"
     ],
     "description": "Do you find it hard to make time for Bible study? You intend to do it, but before you know it, another week has passed and you haven?t picked up God?s Word. This book provides simple tools for you to open the Bible regularly and dig into God's Word-even if you only have five minutes!Minutes 1-2: Read a few verses pulled from a lengthier passage. If time allows, read the full passage listed for you in each Bible study.Minute 3: Understand. Ponder thoughtful questions designed to help you apply the verses from the Bible to your own life. Consider these throughout your day as well.Minute 4: Apply. Read a brief devotional based on the scripture you read. Think about what you are learning and how you can apply the scriptural truths to your own life.Minute 5: Pray. A prayer starter will help you to begin a time of conversation with God.The 5-Minute Bible Study for Women will help you establish the discipline of consistent study of God?s Word. You will find that even five minutes focused on scripture and prayer has the power to make a huge difference in your daily life. Soon you will be making time for more! ¿Te resulta difícil sacar tiempo para estudiar la Biblia? Tienes la intención de hacerlo pero, sin que te des cuenta, pasa otra semana y no has tocado la Palabra de Dios. Este libro te proporciona herramientas sencillas para que abras la Biblia con regularidad y profundices en la Palabra de Dios, ¡aunque solo tengas cinco minutos!Minutos 1-2: Lee unos cuantos versículos extraídos de un pasaje más extenso. Si el tiempo te lo permite, lee toda la porción indicada en cada estudio bíblico.Minuto 3: Entiende. Medita a conciencia las preguntas diseñadas para ayudarte a aplicar los versículos de la Biblia a tu propia vida. Considéralos también a lo largo de tu día.Minuto 4: Aplica. Lee un breve devocional basado en el versículo del día. Piensa en lo que estás aprendiendo y en cómo puedes aplicar las verdades bíblicas a tu propia vida.Minuto 5: Ora. El iniciador de oración te ayudará a comenzar un tiempo de conversación con Dios. Estudio bíblico de 5 minutos para mujeres te ayudará a establecer la disciplina de un estudio sistemático de la Palabra de Dios. Descubrirás que cinco minutos centrada en las Escrituras y en la oración tienen poder de marcar una enorme diferencia en tu vida diaria. ¡Pronto estarás sacando tiempo para más! About the Author Barbour Publishing is a leading Christian book publisher offering bestselling books featuring exceptional value, biblical encouragement, and the highest quality. Barbour is the home of New York Times Bestselling author Wanda E. Brunstetter along with well-known fiction authors Gilbert Morris, Olivia Newport, Michelle Griep and many others. If your interest is Christian Living or Bible Reference, you?ll find excellent titles by bestselling authors Josh McDowell, Jonathan McKee, Debora Coty, and Stephen M. Miller?s The Complete Guide to the Bible. Barbour also publishes the top classic devotionals God Calling by A.J. Russell, and Come Away My Beloved by Frances J. Roberts. With inspirational Christian books available in all genres--fiction for adults and children, Bible Promise books, devotionals, Bibles, Bible reference, puzzle books, and gift books there's something for everyone to enjoy.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781643528472-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/estudio-biblico-de-5-mins-para-mujeres"
   },
   {
@@ -37418,8 +37418,8 @@
       "Section Matrimonio"
     ],
     "description": "Tú puedes producir una hermosa música sexual. El Dr. Kevin Leman psicólogo y experto en familia, lo deja en claro, si tú y tu cónyuge trabajan en conjunto, crearán algunos de los sonidos más sensacionales que se hayan escuchado. About the Author Dr. Kevin Leman Psicólogo, escritor y orador conocido internacionalmente, ha enseñado de manera entretenida a audiencias de todo el mundo con su ingenio y su sicología llena de sentido común. Ha escrito más de treinta libros, incluyendo «Tengan un nuevo hijo para el viernes», «Sexo y comunicación en el matrimonio» y «Música entre las sábanas». El Dr. Leman y su esposa, Sande, viven en Tucson, Arizona. Tienen cinco hijos y dos nietos.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780789915368-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/musica-entre-las-sabanas-favoritos"
   },
   {
@@ -41667,8 +41667,8 @@
       "Section Familia"
     ],
     "description": "Criar a los hijos segun el camino de Dios se lleva a cabo con solicitud, compasión y sentido común, igual que Dios el Padre nos cría a nosotros como sus hijos. El reconocido autor MacArthur presenta estas eficaces características de la crianza de los hijos de manera llana y lógica. Profundiza en temas vitales de la crianza bíblica como: el papel del padre, el papel de la madre, como enseñar con sabiduría, la disciplina y otros. [Pastor MacArthur presents an in-depth discussion of vital biblical parenting subjects.] About the Author John MacArthur, es el pastor-maestro de la Grace Community Church en Sun Valley, California. Además, es presidente de The Master's College and Seminary. Es un prolífico autor con muchos éxitos de ventas. Su estilo popular de exposición y enseñanza de la Biblia puede escucharse a diario en su programa radial de difusión internacional \"Gracia a vosotros\".John MacArthur is pastor-teacher of Grace Community Church in Sun Valley, California, as well as author, conference speaker, president of The Master's College and featured teacher with Grace to You, an international radio broadcast. His more than six dozen books have sold millions of copies worldwide and include more than two dozen volumes of The MacArthur New Testament Commentary series.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780825457029-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/como-ser-padres-cristianos-exitosos"
   },
   {
@@ -44375,8 +44375,8 @@
       "Section Referencia"
     ],
     "description": "Disenado para ayudar al estudiante a visualizar la historia biblica.",
-    "image": null,
-    "cover_source": null,
+    "image": "https://covers.openlibrary.org/b/isbn/9780311036578-L.jpg",
+    "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/panorama-de-la-biblia-curso-de-estudio"
   },
   {
@@ -54314,7 +54314,7 @@
     "cost": 45990,
     "price": 57500,
     "old": 65990,
-    "available": true,
+    "available": false,
     "sku": "9780881132717",
     "isbn": "9780881132717",
     "cat": "Libros",
@@ -55972,8 +55972,8 @@
       "Section Carismatico"
     ],
     "description": "Sea un portador de la gloria de Dios Jesús dice, ?La gloria que me diste, yo les he dado, para que sean uno, así como nosotros somos uno? (Juan 17:22). Dios lo creó a usted para morar en su presencia, entender su corazón, y experimentar su poder divino, transformando su vida y capacitándolo para hacer milagros y maravillas que revelen su majestad en la tierra. Por medio de las revelaciones que Guillermo Maldonado presenta en La gloria de Dios, usted personalmente puede...Desarrollar pasión y sed por DiosSer encendido por el fuego de Dios para hacer lo ?imposible?Convertirse en un testigo dinámico y ver vidas transformadasConfirmar el evangelio con señales sobrenaturalesEntrar en el descanso espiritual y ver a Dios obrar¡Recibir el milagro que necesite!La gloria de Dios es una realidad que se experimenta. Entre hoy en su presencia manifestada y sea transformado para siempre. Be a Carrier of God?s Glory Jesus said,?And the glory which You gave Me I have given them, that they may be one just as We are one? (John 17:22 NKJV). God designed you to dwell in His presence, understand His heart, and experience His divine power-transforming your life and enabling you to do miracles and wonders that reveal His majesty on earth. Through the insights Guillermo Maldonado presents inThe Glory of God, you can personally?Develop a passion and thirst for GodBe ignited by God?s fire to do the ?impossible?Become a dynamic witness and see lives transformedConfirm the gospel with supernatural signsEnter into spiritual rest-and watch God workReceive the miracle you need! The glory of God is a reality to be experienced. Enter into His manifest presence today and be changed forever. Review La revelación profética de Guillermo Maldonado sobre los fundamentos apostólicos de la iglesia, y su pasión y hambre por ver la manifestación del reino sobrenatural de Dios en la tierra en nuestros tiempos modernos, son contagiosos.-Dr. Myles Munroe, Presidente y fundador, Bahamas Faith Ministries Int?lHe conocido a Guillermo Maldonado desde hace varios años, y nuestra amistad ha crecido durante ese tiempo. Su ministerio está causando un gran impacto e influencia en América Latina.-Marcos Witt, Pastor asociado, Lakewood Church, Lakewood, TexasLas enseñanzas frescas de Guillermo Maldonado ofrecen esperanza y respuestas a los problemas cotidianos.-Jonás González, Presidente, cadena de televisión EnlaceLos libros del Pastor Maldonado son muy útiles, contienen Grandes revelaciones, y sin duda dan dirección de Dios?. He visto el ministerio del Pastor Maldonado por dentro y por fuera, y me gusta el fruto de ambos.-Marilyn Hickey, Presidente, Marilyn Hickey MinistriesEstoy impresionado con la gran presencia de Dios que rodea a Guillermo Maldonado 24/7?. Él no sólo camina en milagros extraordinarios, señales y prodigios, sino que también ha sido sobrenaturalmente dotado para discipular a otros, para que se muevan en el mismo poder sobrenatural de Dios.-Sid Roth, Anfitrión del programa de televisión ¡It?s Supernatural!Las prédicas del Pastor Guillermo Maldonado son un banquete espiritual que inspira a las almas?. Él anima a los quebrantados de corazón y les da esperanza. Él aviva la fe de los enfermos y ayuda a aquellos que han perdido su camino, para encontrar el camino de regreso al Señor.-Porfirio Lobo Sosa, Presidente de la República de Honduras, Centro AméricaEl Pastor Maldonado es un prolífico y consumado escritor cuyo ministerio llega a los fieles de todo el mundo.-Dr. Eduardo J. Padrón, Presidente, Miami Dade CollegeUn hecho contundente en la vida de Guillermo Maldonado es que él ha tomado literalmente las palabras de Jesús, de ?ir y hacer discípulos a todas las naciones?. Si su deseo es ser un hacedor de discípulos, lo invito a abrazar al Pastor Maldonado y sus enseñanzas.-Pastor Rich Wilkerson, Trinity Church Miami y Peacemakers Ministries",
-    "image": "https://covers.openlibrary.org/b/isbn/9781603744911-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/la-gloria-de-dios-experimente-un-encuentro-sobrenatural-con-su-presencia-spanish-edition-1"
   },
   {
@@ -65002,8 +65002,8 @@
       "Section Vida Cristiana"
     ],
     "description": "El autor guía a las esposas a entender los pasos hacía una exitosa reconciliación. Este libro está escrito especialmente para la esposa que desea recuperar a su esposo a pesar de la decisión de él de separarse. About the Author Gary Smalley es presidente y fundador de Smalley Relationship Center. Realiza congresos en todo el país y ofrece recursos para familias e iglesias familiares. Se han vendido más de seis millones de copias de sus libros en todo el país. La Bendición y Las dos caras del amor han sido ganadores del premio «Angel» por: Mejor contribución a la vida familiar.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780881135596-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/recupere-a-su-esposo-ante"
   },
   {
@@ -71171,8 +71171,8 @@
       "Type Libros"
     ],
     "description": "Engaño cultural, Jen Oshman invita a las lectoras a rechazar promesas vacías y destructivas de los ídolos del mundo para acoger algo mucho más valioso y nos proyecta una visión para que las mujeres experimenten una verdadera esperanza y paz en Jesús, invitándolas a reconocer una identidad inquebrantable en Él. Este recurso, ayudará a muchas mujeres a encontrar la libertad y el gozo explorando el diseño que Dios tiene para sus vidas.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781087770796-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/engano-cultural"
   },
   {
@@ -72269,8 +72269,8 @@
       "Section Vida Cristiana"
     ],
     "description": "Cuando se habla de códigos de sabiduría esto implica un sistema de enseñanzas, preceptos, leyes, reglas o principios espirituales por los cuales el hombre puede desatar su potencial y disfrutar el éxito y vida abundante que necesita. Basado en el libro de los Proverbios, el Dr. Edwin Santiago expone verdades poderosas, las cuales él llama «Códigos de sabiduría». Cuando estos códigos son estudiados, descifrados y aplicados en forma práctica, permiten alcanzar sabiduría e inteligencia, y recibir las bendiciones que están determinadas para el hombre.Descifremos junto al Apóstol Santiago los ocho principios que forman los Códigos de sabiduría. From the Back Cover This book will help you grow in understanding and knowledge. You will receive the blessings that God has for you. About the Author Edwin Santiago es graduado del Instituto Teológico de las Asambleas de Dios. Es anfitrión de su propio congreso anual de liderazgo \"Rompiendo los límites\".Conduce el programa de televisión \"Fe Explosiva\" y es pastor de la iglesia Tabernáculo de Amor.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829752045-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/codigos-de-sabiduria"
   },
   {
@@ -74050,8 +74050,8 @@
       "Section Historia"
     ],
     "description": "\"La historia de Israel encierra un importante mensaje para la Iglesia de hoy: el plan de Dios triunfa a pesar de las vicisitud que sufra su pueblo, de la oposición de sus enemigos y del fracaso humano\" (Prólogo). El autor invita al creyente, a través del lenguaje sencillo y la abundante información que presenta en esta obra, a acercarse a la sección histórica del Antiguo Testamento con la visión de que es algo actual, que tiene que ver con su propia vida y con la de la Iglesia. Los cuestionarios colocados en puntos estratégicos del texto, y las oportunas reflexiones del escritor, son un motivo más para que la Editorial Vida tenga la seguridad de que este comentario será especialmente útil para el pueblo creyente de habla hispana. From the Back Cover 'The story of Israel includes an important message for the church today: although His people suffer, God's plans always succeed. This book takes you from enemy opposition to human failure' (Prolog). The author invites the believer, through simple language and abundant information, to get close to the history of the Old Testament, which belongs in their life and in the church. About the Author Pablo Hoff es misionero de las asambleas de Dios con más de treinta años de servicio en América Latina. Ejerció labor docente en Bolivia y Argentina. Actualmente radica en Chile, y preside el Instituto Bíblico Pentecostal en la ciudad de Santiago. Es autor de varios libros de texto usados en institutos bíblicos y seminarios en América Latina, entre ellos Los Libros Históricos, El Pastor como Consejero, El Pentateuco, Se hizo Hombre y Otros Evangelios.",
-    "image": null,
-    "cover_source": null,
+    "image": "https://covers.openlibrary.org/b/isbn/9780829713596-L.jpg",
+    "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/libros-historicos"
   },
   {
@@ -88124,8 +88124,8 @@
       "Section Vida Cristiana"
     ],
     "description": "Perder la fortuna de la noche a la mañana, autodestruir el trabajo de 40 años, dilapidar la herencia, dejar a la familia en la miseria... estas son historias reales que vivieron líderes bíblicos a causa de sus propias decisiones.Sufrimos las consecuencias de nuestras decisiones financieras día a día, pero ¿tienes la certeza de que estás tomando buenas decisiones? En Decisiones que cuentan, el doctor Andrés Panasiuk enseña de forma clara y sencilla, principios bíblicos sólidos que te ayudarán a tomar decisiones económicas informadas, las cuales te llevarán a lugares donde nunca has estado antes...Las decisiones cuentan y te pueden llevar por el camino del fracaso o del éxito, ¿dónde te llevarán tus decisiones hoy?",
-    "image": "https://covers.openlibrary.org/b/isbn/9781602559295-L.jpg",
-    "cover_source": "Open Library",
+    "image": null,
+    "cover_source": null,
     "url": "https://vidalibros.com.co/products/decisiones-que-cuentan-principios-para-tomar-decisiones-economicas-que-te-cambiaran-la-vida-spanish-edition-1"
   },
   {
