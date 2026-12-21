@@ -1540,28 +1540,6 @@
     "url": "https://vidalibros.com.co/products/mirate-como-dios-te-mira-1"
   },
   {
-    "id": 8025932071132,
-    "name": "La Trilogía Cósmica",
-    "cost": 70990,
-    "price": 88700,
-    "old": 123990,
-    "available": false,
-    "sku": "9781400232253",
-    "isbn": "9781400232253",
-    "cat": "Libros",
-    "tags": [
-      "Autor C.S. Lewis",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "Publisher GRUPO NELSON",
-      "Section Vida Cristiana"
-    ],
-    "description": "La trilogía cósmicaEsta magnífica edición marca el 85º aniversario de la clásica recopilación de ciencia ficción de C. S. Lewis que presenta los viajes del Dr. Ransom en Marte, Venus y la Tierra. Con un prólogo exclusivo de cartas recopiladas de J.R.R. Tolkien, que inspiró a Lewis a escribir el primer volumen y en quien se basó en gran medida el personaje principal de Ransom, La trilogía cósmica es una notable obra de fantasía que demuestra la poderosa imaginación de C. S. Lewis.La trilogía cósmica incluye:Más allá del planeta silenciosoEl Dr. Ransom, un académico de Cambridge, es secuestrado y llevado en una nave espacial al planeta rojo de Malacandra, que él conoce como Marte. Sus captores planean saquear los tesoros del planeta y ofrecer a Ransom como sacrificio a las criaturas que viven allí.PerelandraTras escapar de Marte, el Dr. Ransom es llevado al paradisíaco planeta de Perelandra, o Venus. Cuando su antiguo enemigo también llega y es tomado por las fuerzas del mal, Ransom se encuentra en una lucha desesperada por salvar la inocencia de este mundo parecido al Edén.Esa horrible fortalezaInvestigando la verdad sobre sus sueños proféticos, Jane Studdock se encuentra con el legendario Dr. Ransom, que sufre mucho tras sus viajes. Una siniestra sociedad dirigida por sus antiguos adversarios pretende aprovechar los antiguos poderes de un Merlín resucitado en su ambición por subyugar a los habitantes de la Tierra.The Space TrilogyThis magnificent volume edition marks the 85th anniversary of C.S. Lewis's classic science fiction compilation featuring the journeys of Dr. Ransom on Mars, Venus, and Earth. With an exclusive foreword from compiled letters by J.R.R. Tolkien, who inspired Lewis to write the first volume and on whom the main character of Ransom was largely based, The Space Trilogy is a remarkable work of fantasy, demonstrating the powerful imagination of C. S. Lewis.The Space Trilogy, 85th Edition includes:Out of the Silent Planet Dr. Ransom, a Cambridge academic, is abducted and taken on a spaceship to the red planet of Malacandra, which he knows as Mars. His captors are plotting to plunder the planet's treasures and offer Ransom as a sacrifice to the creatures who live there.Perelandra Having escaped from Mars, Dr. Ransom is called to the paradise planet of Perelandra, or Venus. When his old enemy also arrives and is taken over by the forces of evil, Ransom finds himself in a desperate struggle to save the innocence of this Eden-like world.That Hideous Strength, Investigating the truth about her prophetic dreams, Jane Studdock encounters the fabled Dr. Ransom, who is in great pain after his travels. A sinister society run by his old adversaries intends to harness the ancient powers of a resurrected Merlin in their ambition to subjugate the people of Earth. About the Author Clive Staples Lewis (1898-1963) fue uno de los intelectuales más importantes del siglo veinte y podría decirse que fue el escritor cristiano más influyente de su tiempo. Fue profesor particular de literatura inglesa y miembro de la junta de gobierno en la Universidad Oxford hasta 1954, cuando fue nombrado profesor de literatura medieval y renacentista en la Universidad Cambridge, cargo que desempeñó hasta que se jubiló. Sus contribuciones a la crítica literaria, literatura infantil, literatura fantástica y teología popular le trajeron fama y aclamación a nivel internacional. C. S. Lewis escribió más de treinta libros, lo cual le permitió alcanzar una enorme audiencia, y sus obras aún atraen a miles de nuevos lectores cada año. Sus más distinguidas y populares obras incluyen Las crónicas de Narnia, Los cuatro amores, Cartas del diablo a su sobrino y Mero cristianismo.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781400232253-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/la-trilogia-cosmica"
-  },
-  {
     "id": 8025929515228,
     "name": "La Historia de Pablo",
     "cost": 2990,
@@ -1927,25 +1905,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781087722702-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/dios-me-hizo-1-2-3-edicion-bilingue"
-  },
-  {
-    "id": 15547020804316,
-    "name": "Pack Navideño 4",
-    "cost": 59990,
-    "price": 75000,
-    "old": 301980,
-    "available": true,
-    "sku": "9781000300383",
-    "isbn": "9781000300383",
-    "cat": "Libros",
-    "tags": [
-      "OFERTA NAVIDENA",
-      "PACK NAVIDAD 2026"
-    ],
-    "description": "Pack Navideño 4 9781535999441 Biblia RVR 1960 de Estudio Temática Miguel Nuñez Piel Marrón Oscuro Marrón con Índice Broadman and Holman 9781558831933 Enciclopedia de Jesús Peter Dennis Lois Rock",
-    "image": "https://covers.openlibrary.org/b/isbn/9781000300383-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/pack-navideno-29"
   },
   {
     "id": 9531274526940,
@@ -9651,7 +9610,7 @@
     "cost": 22990,
     "price": 28700,
     "old": 26990,
-    "available": true,
+    "available": false,
     "sku": "9780825451027",
     "isbn": "9780825451027",
     "cat": "Libros",
@@ -10761,31 +10720,6 @@
     "url": "https://vidalibros.com.co/products/biblia-nvi-de-estudio-letra-grande-cafe-simil-piel-con-indice"
   },
   {
-    "id": 9119054201052,
-    "name": "Biblia NTV Valor Prémium con Filament Símil Piel Púrpura",
-    "cost": 45990,
-    "price": 57500,
-    "old": 68990,
-    "available": false,
-    "sku": "9781496488947",
-    "isbn": "9781496488947",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Regalo",
-      "DEVOCIONALES 2027",
-      "Features Audience Mujeres",
-      "Mastercategory Biblias",
-      "NOVEDADES 2025",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher TYNDALE",
-      "Translation NTV"
-    ],
-    "description": "Lea la confiable Nueva Traducción Viviente (NTV) en un formato atractivo y conveniente, ¡con un precio accesible!La Biblia valor prémium NTV con Filament es la manera perfecta de leer y disfrutar la Palabra de Dios, con un precio accesible. Esta Biblia es atractiva, portátil, fácil de leer y tiene la confiable y muy querida Nueva Traducción Viviente (NTV). También está habilitada con la innovadora aplicación «Filament Bible».Las características especiales de esta Biblia incluyen: El texto claro y preciso de la Nueva Traducción Viviente Lista alfabética de los libros de la Biblia Tamaño de letra de 8,25 puntos para una cómoda experiencia de lectura Diseño delgado, conveniente, atractivo y portátil Un precio muy accesible Habilitada para la aplicación «Filament Bible», que provee contenido adicional relacionado con cada página Amplifique su estudio bíblico con la aplicación Filament, ¡completamente gratis!¡Descubra un mundo de conocimiento e inspiración al alcance de su mano! La aplicación «Filament Bible» es su puerta de entrada a una experiencia de estudio bíblico más profunda y enriquecedora. Cada página de su Biblia conecta de manera fácil y conveniente a toda una colección de recursos relacionados, que incluyen: Alrededor de 25.000 notas de estudio, escritas por más de 40 eruditos bíblicos, que ofrecen una comprensión más profunda de las Escrituras La Biblia en audio que hace posible un acercamiento fresco a la Palabra de Dios en cualquier momento y en cualquier lugar Más de 100 videos que proveen información clave sobre el trasfondo y el significado de la Biblia Más de 30 mapas e infografías que explican la geografía y el trasfondo cultural de la Biblia Cientos de perfiles biográficos y artículos temáticos que revelan a las personas y las historias detrás de los versículos, enriqueciendo su conexión con el texto bíblico 2000 artículos devocionales que proporcionan inspiración diaria y numerosas oportunidades para la reflexión personal Planes de lectura para guiar su viaje a través de las Escrituras Una biblioteca de música de adoración perfecta para escuchar durante su estudio personal o para inspirar la adoración a lo largo del día Simplemente tome su dispositivo móvil o su tableta, abra la aplicación «Filament Bible» y deje que comience el aprendizaje. Es simple, conveniente y extremadamente enriquecedora.La Nueva Traducción Viviente es una traducción de la Biblia clara y precisa. Es fácil de comprender, y transmite el significado preciso de los idiomas originales en un estilo de escritura fluido y natural que promueve una lectura significativa y accesible.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781496488947-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-ntv-valor-premium-con-filament-simil-piel-purpura"
-  },
-  {
     "id": 9119052923100,
     "name": "Biblia RVR 1960 Compacta Letra Grande 11 puntos Símil Piel Fucsia",
     "cost": 65990,
@@ -11066,7 +11000,7 @@
     "cost": 186990,
     "price": 233700,
     "old": 289990,
-    "available": true,
+    "available": false,
     "sku": "9781496486646",
     "isbn": "9781496486646",
     "cat": "Biblias",
@@ -12442,7 +12376,7 @@
     "cost": 53990,
     "price": 67500,
     "old": 68990,
-    "available": true,
+    "available": false,
     "sku": "9781496461636",
     "isbn": "9781496461636",
     "cat": "Libros",
@@ -13570,30 +13504,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781430091905-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-gigante-floreada-simil-piel-con-indice"
-  },
-  {
-    "id": 8684901138652,
-    "name": "Biblia para Niñas",
-    "cost": 41990,
-    "price": 52500,
-    "old": 53990,
-    "available": true,
-    "sku": "9780789907929",
-    "isbn": "9780789907929",
-    "cat": "Libros",
-    "tags": [
-      "Autor Larsen",
-      "Autor Tuck",
-      "Formato Tapa Dura",
-      "Mastercategory Niños",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher UNILIT",
-      "Section Biblias para Niños"
-    ],
-    "description": "Durante mucho tiempo querido por los niños y los padres por igual, este libro de cuentos clásicos de la Biblia han sido revisados y actualizados a fondo para una nueva generación de niños. Con ilustraciones caprichosas y coloridas, y una fuente más Grande y fácil de leer, estos libros de cuentos de la Biblia fomentarán un tiempo tranquilo de calidad con mamá e inculcarán en niños y niñas un amor por la Biblia a una edad temprana. Cada historia de la Biblia incluye una breve reflexión y un versículo de la Biblia para recordaracontenido específico de género para involucrar a niños y niñas y aplicar las lecciones que aprenden en sus vidas.A las mamás les encantará acurrucarse con sus pequeños cada noche para compartir estas queridas historias. About the Author Carolyn Larsen es una pintora de multimedia. Dice: «¡Hago lo que me encanta y me encanta lo que hago!». Carolyn recibió su licenciatura en Educación del Arte en la Universidad de Nevada y, desde entonces, le ha sacado provecho a la instrucción de algunos de los mejores artistas y maestros en los Estados Unidos. Las exposiciones selectas incluyen Golden Gate Park, San Francisco; The Triton Museum of Art, Santa Clara; The Tait Museum, Los Gatos; Gallery Saratoga; y Kensington Art Centre, Campbell, donde fue la Directora de la Galería de la Escuela de Arte durante doce años. Sus pinturas cuelgan en colecciones privadas y corporativas por toda la costa oeste. Los medios son el aceite, la acuarela y el pastel. Su estilo es representativo e impresionista, y el contenido es tan variado como lo es el mundo. // Carolyn Larsen is a multi-media painter. She says: I do what I love, and I love what I do! Carolyn received her B.A. in Art Education from the University of Nevada, and has taken advantage of instruction from some of the finest artist/teachers in the United States since then. Selected exhibits include Golden Gate Park, San Francisco; The Triton Museum of Art, Santa Clara; The Tait Museum, Los Gatos; Gallery Saratoga; and Kensington Art Centre, Campbell, where she was Director of Gallery Art School for 12 years. Her paintings hang in private and corporate collections throughout the west coast. Her media is oil, watercolor and pastel. Her style is representational/impressionistic, and subject matter is as varied as is the world. Caron Turk es la ilustradora de la Biblia para Niñas: Historias bíblicas para madres e hijas. Sus maravillosas ilustraciones encantarán y deleitarán a las mujeres de todas las edades. // Caron Turk is the illustrator of the Little girl s Bible Storybook. Her wonderful illustrations will charm and delight women of al ages.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780789907929-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-para-ninas-historias-bi-2"
   },
   {
     "id": 8684900384988,
@@ -16955,7 +16865,7 @@
     "cost": 45990,
     "price": 57500,
     "old": 68990,
-    "available": true,
+    "available": false,
     "sku": "9781424565153",
     "isbn": "9781424565153",
     "cat": "Libros",
@@ -22399,7 +22309,7 @@
     "cost": 14990,
     "price": 18700,
     "old": 20990,
-    "available": true,
+    "available": false,
     "sku": "9781646915651",
     "isbn": "9781646915651",
     "cat": "Libros",
@@ -24995,28 +24905,6 @@
     "image": null,
     "cover_source": null,
     "url": "https://vidalibros.com.co/products/espejito-compacto-de-cuero-mama"
-  },
-  {
-    "id": 9531241038044,
-    "name": "Marcador de Libro con Ribbon Si Dios está de Nuestra Parte",
-    "cost": 4690,
-    "price": 5900,
-    "old": 5990,
-    "available": false,
-    "sku": "723592074517",
-    "isbn": null,
-    "cat": "Regalos",
-    "tags": [
-      "Autor Abba",
-      "Mastercategory Regalos",
-      "NOVEDADES 2025",
-      "Publisher ABBA",
-      "Section Seperadores"
-    ],
-    "description": "Hermosos marcadores con cinta y mensajes inspiradores Dale un toque especial a tu lectura con estos elegantes marcadores, diseñados con una fina cinta y mensajes inspiradores que motivan en cada página. Tamaño: 50 x 150 mmVariedad: Disponible en 25 modelos Únicos Perfectos para libros, Biblias o como un detalle especial para regalar.",
-    "image": null,
-    "cover_source": null,
-    "url": "https://vidalibros.com.co/products/marcador-de-libro-con-ribbon-si-dios-esta-de-nuestra-parte"
   },
   {
     "id": 9531240906972,
@@ -47742,7 +47630,7 @@
     "cost": 45990,
     "price": 57500,
     "old": 70990,
-    "available": true,
+    "available": false,
     "sku": "9780829736694",
     "isbn": "9780829736694",
     "cat": "Libros",
@@ -73248,8 +73136,8 @@
       "Section Vida Cristiana"
     ],
     "description": "En los últimos años hemos sido testigos de un aumento significativo en los ministerios que elaboran estrategias para equipar a las mujeres para sus múltiples llamados (trabajo, hogar, iglesia, cónyuge, etc.). El impulso ha sido nada menos que espectacular, ya que ha respondido a preguntas de por qué y qué debe suceder. Sin embargo, como cualquier movimiento, la necesidad de mostrar cómo hacer esto no ha sido tan clara. En De la Biblia a la vida el lector encontrará respuestas sobre su vida profesional, las tareas domésticas, el ministerio de la iglesia local, amar a su prójimo, etc. que lo guiarán hacia vidas florecientes y fieles ante el rostro de Dios. \"",
-    "image": null,
-    "cover_source": null,
+    "image": "https://covers.openlibrary.org/b/isbn/9781087768663-L.jpg",
+    "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/de-la-biblia-a-la-vida"
   },
   {
@@ -78377,7 +78265,7 @@
     "cost": 28990,
     "price": 36200,
     "old": 32990,
-    "available": true,
+    "available": false,
     "sku": "723592073503",
     "isbn": null,
     "cat": "Regaleria",
