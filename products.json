@@ -1,5 +1,125 @@
 [
   {
+    "id": 8054050324700,
+    "name": "Set de Marcadores (2 X 12 Modelos) Plastificados",
+    "cost": 14990,
+    "price": 18700,
+    "old": 18990,
+    "available": true,
+    "sku": "82526712018",
+    "isbn": null,
+    "cat": "Regaleria",
+    "tags": [
+      "Autor Pura Vida Gifts",
+      "Mastercategory Regaleria",
+      "Publisher PURA VIDA GIFTS",
+      "Section Marcadores"
+    ],
+    "description": "Hermosa cajita con 24 marcadores en 12 diseños distintos, cada uno con versículos inspiradores para motivar y edificar. Empaque: Cajita de cartón resistente con orificio reforzado para colgar, ideal para exhibición y fácil acceso.",
+    "image": null,
+    "cover_source": null,
+    "url": "https://vidalibros.com.co/products/set-de-marcadores-2-x-12-modelos-plastificados"
+  },
+  {
+    "id": 15547026637020,
+    "name": "Pack Navideño 25",
+    "cost": 124990,
+    "price": 156200,
+    "old": 194980,
+    "available": false,
+    "sku": "9781000300598",
+    "isbn": "9781000300598",
+    "cat": "Libros",
+    "tags": [
+      "HOMEPAGE FEATURED",
+      "OFERTA NAVIDENA",
+      "PACK NAVIDAD 2026"
+    ],
+    "description": "Pack Navideño 25 9798400509568 Biblia NTV Inspira con Filament Símil Piel Paraíso Floral Tyndale 9781087771205 Palabras del Cielo Broadman and Holman",
+    "image": "https://covers.openlibrary.org/b/isbn/9781000300598-L.jpg",
+    "cover_source": "Open Library",
+    "url": "https://vidalibros.com.co/products/pack-navideno-50"
+  },
+  {
+    "id": 15547021164764,
+    "name": "Pack Navideño 6",
+    "cost": 54990,
+    "price": 68700,
+    "old": 182980,
+    "available": true,
+    "sku": "9781000300406",
+    "isbn": "9781000300406",
+    "cat": "Libros",
+    "tags": [
+      "OFERTA NAVIDENA",
+      "PACK NAVIDAD 2026"
+    ],
+    "description": "Pack Navideño 6 9781496445902 Biblia RVR 1960 Referencia Ultrafina Letra Grande Palabras de Jesús en Rojo Símil Piel Ciruela Tyndale 9780825456671 Jesús: Preguntas y Respuestas John Macarthur",
+    "image": "https://covers.openlibrary.org/b/isbn/9781000300406-L.jpg",
+    "cover_source": "Open Library",
+    "url": "https://vidalibros.com.co/products/pack-navideno-31"
+  },
+  {
+    "id": 15547020476636,
+    "name": "Pack Navideño 3",
+    "cost": 35990,
+    "price": 45000,
+    "old": 102980,
+    "available": true,
+    "sku": "9781000300376",
+    "isbn": "9781000300376",
+    "cat": "Libros",
+    "tags": [
+      "HOMEPAGE FEATURED",
+      "OFERTA NAVIDENA",
+      "PACK NAVIDAD 2026"
+    ],
+    "description": "Pack Navideño 3 9781535991117 BIBLIA RVR 1960 PARA REGALOS Y PREMIOS NEGRO PLATA SIMIL PIEL RVR 1960 9781636096698 365 VERSICULOS ALENTADORES DE LA BIBLIA Casa Promesa",
+    "image": "https://covers.openlibrary.org/b/isbn/9781000300376-L.jpg",
+    "cover_source": "Open Library",
+    "url": "https://vidalibros.com.co/products/pack-navideno-28"
+  },
+  {
+    "id": 15547020312796,
+    "name": "Pack Navideño 2",
+    "cost": 54990,
+    "price": 68700,
+    "old": 161980,
+    "available": true,
+    "sku": "9781000300369",
+    "isbn": "9781000300369",
+    "cat": "Libros",
+    "tags": [
+      "HOMEPAGE FEATURED",
+      "OFERTA NAVIDENA",
+      "PACK NAVIDAD 2026"
+    ],
+    "description": "Pack Navideño 2 9791388120107 BIBLIA RVR 1960 COMPACTA LETRA GRANDE 11 PUNTOS SIMIL PIEL FLORAL LILA RVR 1960 9781636095936 EL DEVOCIONAL: MUJERES DE LA BIBLIA Casa Promesa",
+    "image": "https://covers.openlibrary.org/b/isbn/9781000300369-L.jpg",
+    "cover_source": "Open Library",
+    "url": "https://vidalibros.com.co/products/pack-navideno-27"
+  },
+  {
+    "id": 15547020083420,
+    "name": "Pack Navideño 1",
+    "cost": 39990,
+    "price": 50000,
+    "old": 149980,
+    "available": true,
+    "sku": "9781000300352",
+    "isbn": "9781000300352",
+    "cat": "Libros",
+    "tags": [
+      "HOMEPAGE FEATURED",
+      "OFERTA NAVIDENA",
+      "PACK NAVIDAD 2026"
+    ],
+    "description": "Pack Navideño 1 9781783739400 BIBLIA COMPLETA ILUSTRADA PARA NINOS Janice Emmerson 9781558831377 LA PASTORCITA DE BELEN Carey Morning",
+    "image": "https://covers.openlibrary.org/b/isbn/9781000300352-L.jpg",
+    "cover_source": "Open Library",
+    "url": "https://vidalibros.com.co/products/pack-navideno-26"
+  },
+  {
     "id": 9531266007260,
     "name": "100 Devocionales para Mujeres. Promesas de Dios con Sopa de Letras",
     "cost": 37990,
@@ -99,31 +219,6 @@
     "url": "https://vidalibros.com.co/products/claves-para-un-matrimonio-feliz-y-saludable"
   },
   {
-    "id": 9267634897116,
-    "name": "Biblia RVR 1960 Tamaño Manual Letra Grande Tapa Dura Espada Tapa Dura",
-    "cost": 72990,
-    "price": 91200,
-    "old": 95990,
-    "available": true,
-    "sku": "9798893843477",
-    "isbn": "9798893843477",
-    "cat": "Biblias",
-    "tags": [
-      "Features Audience Hombres",
-      "Features Font Size Letra Grande",
-      "Format Tamano Manual",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher ABBA",
-      "Translation RVR 1960"
-    ],
-    "description": "Reina Valera 1960, tamaño manual (138x212 mm), Tapa dura con elástico, canto pintado, palabras de Jesús en rojo, concordancia , Concordancia de personajes bíblicos. ayudas, referencias cruzadas. 32 páginas a todo color con ayudas y esquemas. 12 mapas a todo color .Letra 12.5 puntos.",
-    "image": "https://covers.openlibrary.org/b/isbn/9798893843477-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-tamano-manual-letra-grande-tapa-dura-espada-tapa-dura"
-  },
-  {
     "id": 9267634700508,
     "name": "Biblia RVR 1960 Tamaño Manual Letra Grande Colección Supreme Cordero y León Símil Piel",
     "cost": 84990,
@@ -196,30 +291,6 @@
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-gigante-simil-piel-rosa-flores-con-indice-con-cierre"
   },
   {
-    "id": 8025890717916,
-    "name": "Biblia RVR 1960 Letra Gigante Símil Piel Mariposas Turquesa con Índice y Cierre",
-    "cost": 157990,
-    "price": 197500,
-    "old": 199990,
-    "available": false,
-    "sku": "9798885161541",
-    "isbn": "9798885161541",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Regalo",
-      "Features Audience Mujeres",
-      "Features Font Size Letra Gigante",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher Sociedad Biblica",
-      "Translation RVR 1960"
-    ],
-    "description": "Reina Valera 1960, tamaño Gigante (170x235 mm), Letra gigante 15 puntos, i/piel impresa, con cierre, índice, canto pintado, palabras de Jesús en rojo, concordancia , Concordancia de personajes bíblicos. ayudas, referencias cruzadas. 32 páginas a todo color con ayudas y esquemas. 12 mapas a todo color .Letra 15 puntos",
-    "image": "https://covers.openlibrary.org/b/isbn/9798885161541-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-letra-gigante-simil-piel-mariposas-turquesa-con-indice-con-cierre"
-  },
-  {
     "id": 9016001036508,
     "name": "Biblia RVR 1960 Letra Grande Tamaño Manual Símil Piel Rosado",
     "cost": 69990,
@@ -268,29 +339,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780829772524-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-nbla-artistica-ilustrada-multicolor-crema-simil-piel"
-  },
-  {
-    "id": 8054016344284,
-    "name": "Biblia RVR 1960 de Estudio Guerra Espiritual Tapa Dura con Índice",
-    "cost": 149990,
-    "price": 187500,
-    "old": 191990,
-    "available": true,
-    "sku": "9781955682657",
-    "isbn": "9781955682657",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Estudio",
-      "Formato Tapa Dura",
-      "Mastercategory Biblias",
-      "Publisher CASA CREACION",
-      "Section",
-      "Translation RVR 1960"
-    ],
-    "description": "Biblia RVR 1960 de Estudio Guerra Espiritual Tapa Dura con Índice",
-    "image": "https://covers.openlibrary.org/b/isbn/9781955682657-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-estudio-guerra-espiritual-tapa-dura-con-indice"
   },
   {
     "id": 8025957859548,
@@ -531,7 +579,7 @@
     "cost": 54990,
     "price": 68700,
     "old": 132980,
-    "available": false,
+    "available": true,
     "sku": "9781000300444",
     "isbn": "9781000300444",
     "cat": "Libros",
@@ -540,37 +588,10 @@
       "OFERTA NAVIDENA",
       "PACK NAVIDAD 2026"
     ],
-    "description": "Pack Navideño 10 9781949206593 BIBLIA PARA NINOS: DESCUBRE Y EXPERIMENTA LA BIBLIA Janice Emmerson 9780781435987 SEIS LINDOS DIAS: LA MARAVILLA HISTORIA DE LA CREACION David Acquistapace",
+    "description": "Pack Navideño 10 9781558831810 Historias Inolvidables de la Biblia Helen Cann Murray Watts 9780781435987 Seis Lindos Días: la Maravilla Historia de la Creación David Acquistapace",
     "image": "https://covers.openlibrary.org/b/isbn/9781000300444-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/pack-navideno-35"
-  },
-  {
-    "id": 15406994620636,
-    "name": "Biblia RVR 1960 Compacta Tricolor Marrón Ichtus Símil Piel con Índice y Cierre",
-    "cost": 111990,
-    "price": 140000,
-    "old": 140990,
-    "available": true,
-    "sku": "9798885169547",
-    "isbn": "9798885169547",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Regalo",
-      "Features Audience Jovenes",
-      "Features Font Size Letra Grande",
-      "Features Format Biblias Compactas",
-      "Format Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher ABBA BIBLES",
-      "Translation RVR 1960",
-      "Type Biblias"
-    ],
-    "description": "Reina Valera 1960, tamaño compacto (110x160 mm), I/piel con cierre e índice, canto dorado palabras de Jesús en rojo. Concordancia amplia de palabras de la Biblia, concordancia personajes. 32 páginas a todo color con ayudas y esquemas. 12 mapas a todo color .Referencias cruzadas. Letra: 12 puntos.",
-    "image": "https://covers.openlibrary.org/b/isbn/9798885169547-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-compacta-tricolor-marron-ichtus-simil-piel-con-indice-y-cierre"
   },
   {
     "id": 15406854570204,
@@ -1521,29 +1542,6 @@
     "url": "https://vidalibros.com.co/products/tres-caras-del-amor-las"
   },
   {
-    "id": 8025956942044,
-    "name": "Biblia RVR 1960 de Estudio Thompson Estudiante Tapa Dura",
-    "cost": 149990,
-    "price": 187500,
-    "old": 191990,
-    "available": true,
-    "sku": "9780829757866",
-    "isbn": "9780829757866",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Estudio",
-      "Formato Tapa Dura",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher VIDA",
-      "Translation RVR 1960"
-    ],
-    "description": "La Santa Biblia Thompson edición Especial para el Estudio Bíblico RVR 1960, ofrece una serie de herramientas enriquecedoras al momento de analizar cada rincón de la Palabra de Dios. Algo que hace ésta Biblia única son las notas en cadena escritas por el Dr. Thompson, contribuyendo aún más al entendimiento de las Escrituras.Entre el material que brinda, el lector encontrará una sección de temas de la vida cotidiana que lo guiarán a aplicar los principios de Dios de manera práctica y sencilla. El lector también descubrirá semblanzas de personajes bíblicos, notas arqueológicas, entre otros temas de gran ayuda. Igualmente cuenta con un útil buscador temático, siendo esta una característica importante de esta Biblia.Sin lugar a dudas, es una Biblia especial para estudiar a detalle y de manera profunda todos aquellos temas y personajes de interés para el crecimiento espiritual.Características:Más de 1,600 tópicos relacionados con la vida diaria que lo guiarán a versículos conectados a un tópico.100 tablas en cadena de las Escrituras.Notas arqueológicas.Semblanzas de los personajes prominentes de la Biblia.Lista de profecías cumplidas acerca de Jesús.Tablas de personajes.Mapas a todo color.Introducción a cada libro de la Biblia.Buscador temático.Special Edition Thompson Study Bible RVR 1960The Special Edition Thompson Study Bible RVR 1960 offers a series of enriching tools to analyze every corner of the Word of God. Something that makes this Bible unique is the chain notes written by Dr. Thompson, further contributing to the understanding of the Scriptures.Among the material it provides, the reader will find a section on topics from everyday life that will guide him to apply the principles of God in a practical and simple way. The reader will also discover portraits of Biblical characters, archaeological notes, among other helpful topics. It also has a useful thematic search engine, this being an important feature of this Bible.Undoubtedly, it is a special Bible to study in detail and in depth all those topics and characters of interest, for spiritual growth.Features:More than 1,600 topics related to daily life that will guide you to verses connected to the topic.100 chain tables of Scripture.Archaeological notes.Portraits of the prominent figures in the Bible.List of fulfilled prophecies about Jesus.Tables of characters.Maps in full color.Introduction to each book of the Bible.Thematic search engine. From the Back Cover The Thompson Study Bible is one of the most complete study Bibles you can find. It uses 1600 life related topics and a simple format. Many of the helps are moved up into the Scripture. Maps, charts, character studies all become relevant to the passage you are reading.",
-    "image": "https://covers.openlibrary.org/b/isbn/9780829757866-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/rvr60-thompson-ed-estudiante-td"
-  },
-  {
     "id": 8025956647132,
     "name": "Biblia RVR 1960 Letra Grande Tamaño Manual con Referencias Chocolate Ciruela Verde Jade Símil Piel",
     "cost": 74990,
@@ -2021,29 +2019,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781629460130-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/estamos-juntos-en-verdad"
-  },
-  {
-    "id": 9531233272028,
-    "name": "Biblia Em Portugués RA045LG Tapa Imitación Cuero Negro",
-    "cost": 45990,
-    "price": 57500,
-    "old": 57990,
-    "available": true,
-    "sku": "7898521806651",
-    "isbn": "7898521806651",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Portugues",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "Publisher SOCIEDAD BIBLICA",
-      "Section Portugues",
-      "Translation PORTUGUES"
-    ],
-    "description": "Biblia em Portugues RA045LG Tapa imitación cuero negro",
-    "image": "https://covers.openlibrary.org/b/isbn/7898521806651-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-em-portugues-ra045lg-tapa-imitacion-cuero-negro"
   },
   {
     "id": 9267638272220,
@@ -5717,29 +5692,6 @@
     "url": "https://vidalibros.com.co/products/el-credo-de-los-apostoles-1"
   },
   {
-    "id": 15406923710684,
-    "name": "Fundamentos de la Fe Cristiana",
-    "cost": 149990,
-    "price": 187500,
-    "old": 191990,
-    "available": true,
-    "sku": "9780789902399",
-    "isbn": "9780789902399",
-    "cat": "Libros",
-    "tags": [
-      "Autor J.M. Boice",
-      "Formato Rustica",
-      "Mastercategory Referencia",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher UNILIT",
-      "Section Referencia"
-    ],
-    "description": "En un volumen sistemático, James Boice ofrece un panorama de la teología cristiana amplio y comprensible. Estudiantes y pastores sacarán provecho de esta rica fuente que abarca todas las principales doctrinas del cristianismo. Con erudición rigurosa y un corazón de pastor, Boice aborda con sumo cuidado los temas de la naturaleza de Dios, el carácter de su revelación natural y especial, la caída, así como la persona y la obra de Cristo. Luego, pasa a considerar la obra del Espíritu Santo en la justificación y la santificación. El libro concluye con discusiones de eclesiología y escatología. En esta edición revisada del material que originalmente se publicó en cuatro volúmenes, Boice mantiene el sentido práctico y exhaustivo que harán de esta una obra clásica de referencia y de texto en los años venideros About the Author En un volumen sistemático, James Boice ofrece un panorama de la teología cristiana amplio y comprensible. Estudiantes y pastores sacarán provecho de esta rica fuente que abarca todas las principales doctrinas del cristianismo. Con erudición rigurosa y un corazón de pastor, Boice aborda con sumo cuidado los temas de la naturaleza de Dios, el carácter de su revelación natural y especial, la caída, así como la persona y la obra de Cristo. Luego, pasa a considerar la obra del Espíritu Santo en la justificación y la santificación. El libro concluye con discusiones de eclesiología y escatología. En esta edición revisada del material que originalmente se publicó en cuatro volúmenes, Boice mantiene el sentido práctico y exhaustivo que harán de esta una obra clásica de referencia y de texto en los años venideros",
-    "image": "https://covers.openlibrary.org/b/isbn/9780789902399-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/fundamentos-de-la-fe-cristiana"
-  },
-  {
     "id": 15406923219164,
     "name": "Fuera del Salero para Servir al Mundo",
     "cost": 61990,
@@ -6833,30 +6785,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780311463626-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/la-oracion-del-senor"
-  },
-  {
-    "id": 15406868201692,
-    "name": "La Obra de Cristo",
-    "cost": 45990,
-    "price": 57500,
-    "old": 61990,
-    "available": true,
-    "sku": "9798893847772",
-    "isbn": "9798893847772",
-    "cat": "Libros",
-    "tags": [
-      "Autor Phil Ware",
-      "DEVOCIONALES 2027",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher ABBA",
-      "Section Devocional"
-    ],
-    "description": "La obra de Cristo es una invitación diaria a contemplar a Jesús tal como se revela en el Evangelio de Juan: el Verbo eterno hecho carne, el Hijo enviado por el Padre, la luz verdadera que alumbra a todo hombre. A lo largo de 365 lecturas, este devocional propone un recorrido profundo y transformador por uno de los evangelios más teológicos, íntimos y gloriosos de las Escrituras. Día tras día, el lector camina a través de Juan descubriendo no solo lo que Jesús hizo, sino quién es Él. Sus señales, sus declaraciones \"Yo soy\", sus encuentros personales y sus palabras finales conducen a una revelación clara: Cristo vino para dar vida, y vida en abundancia. Cada meditación dirige la mirada a la obra completa del Hijo de Dios -su encarnación, su obediencia perfecta, su sacrificio redentor y su victoria gloriosa. Este recorrido anual no es meramente informativo, sino profundamente formativo. El Evangelio de Juan invita a creer, a permanecer y a descansar en Cristo. A lo largo del año, el lector es llamado a una fe viva, a una comunión más profunda con Dios y a una vida transformada por la verdad del evangelio. Con un enfoque pastoral y bíblico, La obra de Cristo conecta las grandes verdades teológicas de Juan con la vida diaria, mostrando que conocer a Jesús es conocer al Padre, y que creer en Él es entrar en la vida eterna aquí y ahora. Este devocional es más que una lectura diaria: es un camino de adoración, fe y asombro. Un año caminando por el Evangelio de Juan, contemplando la gloria de Cristo y siendo renovados por la obra perfecta que Él ya ha cumplido.",
-    "image": "https://covers.openlibrary.org/b/isbn/9798893847772-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/la-obra-de-cristo"
   },
   {
     "id": 15406867644636,
@@ -9096,32 +9024,6 @@
     "url": "https://vidalibros.com.co/products/biblia-nvi-de-premio-negro"
   },
   {
-    "id": 15406796603612,
-    "name": "Biblia NTV Ultrafina con Filament Símil Piel Café Rústico Cierre",
-    "cost": 84990,
-    "price": 106200,
-    "old": 114990,
-    "available": true,
-    "sku": "9798400513800",
-    "isbn": "9798400513800",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Regalo",
-      "DEVOCIONALES 2027",
-      "Features Audience Hombres",
-      "Features Font Size Ultrafina",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher TYNDALE",
-      "Translation NTV"
-    ],
-    "description": "La Biblia ultrafina NTV con Filament de Tyndale ofrece un texto legible, un diseño atractivo y referencias cruzadas en una Biblia delgada con un tamaño fácil de transportar. Y aunque tiene el mismo precio cómodo de las Biblias básicas de texto, la Biblia ultrafina NTV ofrece mucho más, al incluir la innovadora aplicación «Filament Bible». Esta aplicación le permite utilizar su teléfono móvil o tableta para conectar cada página a una amplia gama de contenido relacionado con la Biblia. La aplicación «Filament Bible» convierte esta Biblia de texto en una poderosa herramienta devocional y de estudio que lo ayudará a aprovechar al máximo su tiempo en la Palabra de Dios y mejorar su experiencia de lectura. Lo mejor es que no hay ningún costo adicional, ya que la aplicación «Filament Bible» es un valor agregado a nuestra Biblia sin costo alguno para usted. Y por supuesto, usted puede utilizar esta Biblia con o sin la aplicación, pero cuando quiera profundizar más en la lectura de las Escrituras, simplemente tome su teléfono o tableta, descargue la aplicación «Filament Bible» y descubra un mundo de conocimiento e inspiración. Es muy fácil de usar. Características de la Biblia: El texto preciso, comprensible y agradable al oído de la Nueva Traducción Viviente Palabras de Cristo en rojo Referencias cruzadas Localizador de versículos de Tyndale Página de presentación Maps a todo color Encuadernación delgada y duradera Habilitada para la aplicación Filament, que provee contenido adicional en cada página",
-    "image": "https://covers.openlibrary.org/b/isbn/9798400513800-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-ntv-ultrafina-con-filament-simil-piel-cafe-rustico-cierre"
-  },
-  {
     "id": 15406795620572,
     "name": "Biblia NTV Ultrafina con Filament Café Símil Piel con Índice",
     "cost": 99990,
@@ -11240,7 +11142,7 @@
     "cost": 107990,
     "price": 135000,
     "old": 138990,
-    "available": true,
+    "available": false,
     "sku": "9798885168885",
     "isbn": "9798885168885",
     "cat": "Biblias",
@@ -12503,7 +12405,7 @@
     "cost": 72990,
     "price": 91200,
     "old": 95990,
-    "available": true,
+    "available": false,
     "sku": "9781644737767",
     "isbn": "9781644737767",
     "cat": "Biblias",
@@ -12625,29 +12527,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781496486837-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/biblia-ntv-ultrafina-con-filament-floral-simil-piel-con-cierre"
-  },
-  {
-    "id": 8819281658076,
-    "name": "Biblia NTV de Estudio Diario Vivir Letra Grande Símil Piel Azul Café Claro",
-    "cost": 211990,
-    "price": 265000,
-    "old": 268990,
-    "available": true,
-    "sku": "9781496435453",
-    "isbn": "9781496435453",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Estudio",
-      "Features Font Size Letra Grande",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "Publisher TYNDALE",
-      "Translation NTV"
-    ],
-    "description": "La Biblia de estudio del diario vivir NTV se ha mantenido como una de las Biblias favoritas por muchos años y continúa siendo una de las Biblias de estudio de mayor venta en la actualidad. Provee valiosa información acerca de los principales personajes bíblicos, además de una introducción a cada libro con datos importantes, resúmenes y esquemas para que todo lector obtenga una mejor comprensión del contexto en el que fue escrita la Biblia. Es el único recurso bíblico que incorpora la erudición más actualizada para responder a las preguntas de la vida diaria. Incluye aproximadamente 10.000 notas y guías actualizadas y más de 200 mapas. La Biblia de estudio del diario vivir contiene el texto claro y comprensible de la NTV, una concordancia, palabras de Cristo en rojo y una página de presentación.La NTV es una traducción excepcional de la Biblia, redactada en un español fácil de comprender y fiel a los idiomas originales. Es el fruto del trabajo de un equipo de más 50 destacados eruditos de la Biblia. La erudición y la claridad de la NTV le dan vida aun a los pasajes más difíciles. Sin embargo, lo más impresionante de la NTV son los testimonios de cómo esta Biblia está cambiando la vida de las personas al hablarles directamente al corazón. Por eso la llamamos «LA VERDAD CON CLARIDAD».A favorite for many years, theBiblia de estudio del diario vivir NTV [Life Application Study Bible NTV] continues to be one of the most popular study Bibles available today. TheBiblia de estudio del diario vivir provides valuable information about key Bible characters, as well as book introductions with vital statistics, overviews, and timelines to help the reader gain a deeper understanding of the context in which the Scriptures were written. It?s the one Bible resource that incorporates today?s top scholarship in answering your real-life questions. Includes nearly 10,000 completely updated notes and guides, and more than 200 maps designed to help readers apply God?s truth to everyday life. TheBiblia de estudio del diario vivir contains the clear and understandable NTV text. Classic features include a concordance, words of Christ in red, and a presentation page.The NTV is an authoritative Bible translation uniquely and faithfully rendered into today?s Spanish from the ancient texts by more than 50 leading Bible scholars. Its scholarship and clarity breathe life into the most difficult-to-understand Bible passages. That?s why we call it ?La verdad con claridad? (The Truth Made Clear).",
-    "image": "https://covers.openlibrary.org/b/isbn/9781496435453-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-ntv-estudio-diario-vivir-letra-grande-azul-cafe-claro-sentipiel"
   },
   {
     "id": 8819281297628,
@@ -13164,31 +13043,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9780311031450-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/cbmh-21-galatas-colosenses-2"
-  },
-  {
-    "id": 8684907790556,
-    "name": "Biblia RVR 1960 Referencia Ultrafina Letra Grande Palabras de Jesús en Rojo Símil Piel Ciruela",
-    "cost": 65990,
-    "price": 82500,
-    "old": 153990,
-    "available": true,
-    "sku": "9781496445902",
-    "isbn": "9781496445902",
-    "cat": "Biblias",
-    "tags": [
-      "BIBLIAS 50 DESCUENTO",
-      "Features Font Size Letra Grande",
-      "Features Font Size Ultrafina",
-      "Formato Simil Piel",
-      "Mastercategory Biblias",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher TYNDALE",
-      "Translation RVR 1960"
-    ],
-    "description": "La edición de referencia Ultrafina, letra Grande ha sido una Biblia muy popular por varios años. Esta edición ofrece el texto tradicional de la Reina-Valera 1960 en letra Grande para proveer una experiencia de lectura muy confortable para todos. Sus características de lujo incluyen introducciones a los libros, referencias cruzadas en la columna central, un sistema de estudio de palabras con diccionario e índice de términos en hebreo y en griego, una concordancia, mapas a todo color, las palabras de Cristo en rojo, una cinta marcadora, cantos dorados y una página de presentación.The edición de referencia Ultrafina, letra Grande [Slimline Reference Edition, Large Print] has been a very popular Bible for many years. This edition offers the traditional Reina-Valera 1960 text in large print for a comfortable reading experience. Deluxe features include book introductions, a center-column cross-reference and word-study system with a dictionary and index of Hebrew and Greek terms, a concordance, full-color maps, the words of Christ in red, a ribbon marker, gilded page edges, and a presentation page.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781496445902-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-rvr-1960-referencia-ultrafina-letra-grande-letra-roja-sentipiel-ciruela"
   },
   {
     "id": 8684907364572,
@@ -20272,28 +20126,6 @@
     "url": "https://vidalibros.com.co/products/lo-que-dios-hace-cuando-las-mujeres-oran"
   },
   {
-    "id": 9531231994076,
-    "name": "Marcador de Libro con Ribbon: Echen Sobre Él Toda Su Ansiedad",
-    "cost": 4690,
-    "price": 5900,
-    "old": 5990,
-    "available": true,
-    "sku": "723592074579",
-    "isbn": null,
-    "cat": "Regalos",
-    "tags": [
-      "Author Abba Gifts",
-      "Mastercategory Regalos",
-      "Publisher ABBA GIFTS",
-      "Section Seperadores",
-      "Type Regalos"
-    ],
-    "description": "Hermosos marcadores con cinta y mensajes inspiradores Dale un toque especial a tu lectura con estos elegantes marcadores, diseñados con una fina cinta y mensajes inspiradores que motivan en cada página. Tamaño: 50 x 150 mmVariedad: Disponible en 25 modelos Únicos Perfectos para libros, Biblias o como un detalle especial para regalar.",
-    "image": null,
-    "cover_source": null,
-    "url": "https://vidalibros.com.co/products/marcador-de-libro-con-ribbon-echen-sobre-el-toda-su-ansiedad"
-  },
-  {
     "id": 9531231076572,
     "name": "Cuadro Palabra Oro (7X5): Amor",
     "cost": 37990,
@@ -25935,29 +25767,6 @@
     "url": "https://vidalibros.com.co/products/biblia-rvr-1960-de-apuntes-tapa-dura-rosada-con-flores"
   },
   {
-    "id": 9267642335452,
-    "name": "Biblia NTV Ultrafina  Letra Grande con Filament Símil Piel Gris Índice Letra Roja Cierre",
-    "cost": 122990,
-    "price": 153700,
-    "old": 191990,
-    "available": true,
-    "sku": "9798400501234",
-    "isbn": "9798400501234",
-    "cat": "Biblias",
-    "tags": [
-      "Bible Type Biblias de Regalo",
-      "DEVOCIONALES 2027",
-      "Mastercategory Biblias",
-      "NOVEDADES 2025",
-      "Publisher TYNDALE",
-      "Translation NTV"
-    ],
-    "description": "La experiencia de lectura de la Biblia fácil de leer y ¡llevada al siguiente nivel! La nueva Biblia ultrafina NTV, letra grande con Filament ofrece un texto legible de 10,25 puntos, un diseño atractivo, referencias cruzadas, las palabras de Cristo en rojo, una página de presentación y mapas a todo color: todo en una Biblia delgada y fácil de transportar. La Biblia ultrafina NTV, letra grande ofrece mucho más que una típica Biblia de texto, gracias a la innovadora aplicación «Filament Bible». Amplifique su estudio bíblico con la aplicación Filament, ¡completamente gratis! ¡Descubra un mundo de conocimiento e inspiración al alcance de su mano! La aplicación «Filament Bible» es su puerta de entrada a una experiencia de estudio bíblico más profunda y enriquecedora. Cada página de su Biblia conecta de manera fácil y conveniente a toda una colección de recursos relacionados, que incluyen: Alrededor de 25.000 notas de estudio, escritas por más de 40 eruditos bíblicos, que ofrecen una comprensión más profunda de las Escrituras La Biblia en audio que hace posible un acercamiento fresco a la Palabra de Dios en cualquier momento y en cualquier lugar Más de 100 videos que proveen información clave sobre el trasfondo y el significado de la Biblia Más de 30 mapas e infografías que explican la geografía y el trasfondo cultural de la Biblia Cientos de perfiles biográficos y artículos temáticos que revelan a las personas y las historias detrás de los versículos, enriqueciendo su conexión con el texto bíblico 2000 artículos devocionales que proporcionan inspiración diaria y numerosas oportunidades para la reflexión personal Planes de lectura para guiar su viaje a través de las Escrituras Una biblioteca de música de adoración perfecta para escuchar durante su estudio personal o para inspirar la adoración a lo largo del día Simplemente tome su dispositivo móvil o su tableta, abra la aplicación «Filament Bible» y deje que comience el aprendizaje. Es simple, conveniente y extremadamente enriquecedora. La Nueva Traducción Viviente es una traducción de la Biblia clara y precisa. Es fácil de comprender, y transmite el significado preciso de los idiomas originales en un estilo de escritura fluido y natural que promueve una lectura significativa y accesible.",
-    "image": "https://covers.openlibrary.org/b/isbn/9798400501234-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/biblia-ntv-ultrafina-letra-grande-con-filament-simil-piel-gris-indice-letra-roja-cierre"
-  },
-  {
     "id": 9267642237148,
     "name": "Biblia NTV Ultrafina  Letra Grande con Filament Símil Piel Flores Rosa Índice Letra Roja",
     "cost": 122990,
@@ -26079,7 +25888,7 @@
     "cost": 37990,
     "price": 47500,
     "old": 57990,
-    "available": true,
+    "available": false,
     "sku": "9781960436740",
     "isbn": "9781960436740",
     "cat": "Libros",
@@ -30235,29 +30044,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781087778457-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/dignas"
-  },
-  {
-    "id": 8274444648668,
-    "name": "Desde la Palabra de Dios al Corazón de la Mujer",
-    "cost": 24990,
-    "price": 31200,
-    "old": 40990,
-    "available": true,
-    "sku": "9781683228301",
-    "isbn": "9781683228301",
-    "cat": "Libros",
-    "tags": [
-      "Autor Janice Thompson",
-      "DEVOCIONALES 2027",
-      "Formato Espiral",
-      "Mastercategory Familia",
-      "Publisher CASA PROMESA",
-      "Section Mujeres"
-    ],
-    "description": "Celebrate the Beautiful Bond You Share with Your Father in Heaven Here is a delightful devotional journal that includes ninety thought-provoking readings that speak to your heart, sharing spiritual truths from God's Word. Topics include:You Have a PurposeYou Are BeautifulYou Are Lovedand dozens moreSet in a charming design, From God's Word to a Woman?s Heart Devotional Journal is a great reminder of God's limitless love for you. It?s the perfect book to give as a gift or use for personal quiet time. Este primoroso diario devocional contiene noventa lecturas que incitan a la reflexión, y le hablan al corazón de la mujer mediante verdades espirituales de la Palabra de Dios. Entre los temas encontrarás:Tú tienes un propósitoTú eres hermosaTú eres amada Diario devocional Desde la Palabra de Dios al corazón de la mujer es un extraordinario recordatorio del infinito amor de Dios, bajo una primorosa presentación. Es el libro ideal para regalar o para usarlo en esos momentos de tranquilidad personal. Book Description Here is a delightful women?s devotional journal that celebrates the beautiful bond shared between the heavenly Father and His cherished daughters. Ninety thought-provoking readings speak to your heart, sharing spiritual truths from God's Word, including: You Have a Purpose, You Are Beautiful, You Are Loved. . .and dozens more. Este primoroso diario devocional para mujeres celebra el hermoso vínculo existente entre el Padre celestial y Sus apreciadas hijas. Noventa lecturas, que incitan a la reflexión, le hablan al corazón de la mujer y comparten verdades espirituales de la Palabra de Dios, incluidas ?Tú tienes un propósito?, ?Tú eres hermosa?, ?Tú eres amada? y muchas más. About the Author Barbour Publishing is a leading Christian book publisher offering bestselling books featuring exceptional value, biblical encouragement, and the highest quality. Barbour is the home of New York Times Bestselling author Wanda E. Brunstetter along with well-known fiction authors Gilbert Morris, Olivia Newport, Michelle Griep and many others. If your interest is Christian Living or Bible Reference, you?ll find excellent titles by bestselling authors Josh McDowell, Jonathan McKee, Debora Coty, and Stephen M. Miller?s The Complete Guide to the Bible. Barbour also publishes the top classic devotionals God Calling by A.J. Russell, and Come Away My Beloved by Frances J. Roberts. With inspirational Christian books available in all genres--fiction for adults and children, Bible Promise books, devotionals, Bibles, Bible reference, puzzle books, and gift books there's something for everyone to enjoy.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781683228301-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/desde-la-palabra-de-dios-al-corazon-de-la-mujer-di"
   },
   {
     "id": 8274444255452,
@@ -34574,28 +34360,6 @@
     "url": "https://vidalibros.com.co/products/si-en-realidad-quisiera-acercarme-a-dios-yo"
   },
   {
-    "id": 8890293485788,
-    "name": "Enciclopedia de Jesús",
-    "cost": 24990,
-    "price": 31200,
-    "old": 70990,
-    "available": true,
-    "sku": "9781558831933",
-    "isbn": "9781558831933",
-    "cat": "Libros",
-    "tags": [
-      "Autor Peter Dennis Lois Rock",
-      "Formato Rustica",
-      "Mastercategory Referencia",
-      "Publisher DESAFIO",
-      "Section Referencia"
-    ],
-    "description": "Esta obra excelentemente ilustrada se ubica en el contexto histórico y geográfico del primer siglo de la era cristiana. Nos ayuda a entender cómo las enseñanzas de Jesús lograron inspirar la fe cristiana y que sigue influenciando el mundo de hoy. También nos sirve para entender mejor los tiempos en que Jesús vivió. Los capítulos aparecen en orden cronológico, desde el nacimiento de Jesús, los sucesos de sus milagros como, por ejemplo, cuando convierte el agua en vino, cuando sana a los enfermos, cuando alimenta a cinco mil personas con tan solo unos cuantos panes y peces. Continua con su juicio, crucifixión y muerte, su resurrección y su constante influencia en el cristianismo y el mundo de hoy.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781558831933-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/enciclopedia-de-jesus"
-  },
-  {
     "id": 8890291683548,
     "name": "Biblia RVR 1960 Interactiva para Niños Letra Grande Verde Símil Piel Con Cierre",
     "cost": 76990,
@@ -38763,31 +38527,6 @@
     "image": "https://covers.openlibrary.org/b/isbn/9781087703244-L.jpg",
     "cover_source": "Open Library",
     "url": "https://vidalibros.com.co/products/clasicos-de-la-fe-agustin-de-hipona"
-  },
-  {
-    "id": 8054044950748,
-    "name": "Palabras del Cielo",
-    "cost": 20990,
-    "price": 26200,
-    "old": 45990,
-    "available": true,
-    "sku": "9781087771205",
-    "isbn": "9781087771205",
-    "cat": "Libros",
-    "tags": [
-      "Author B&H Español",
-      "DEVOCIONALES 2027",
-      "Formato Rustica",
-      "Mastercategory Vida Cristiana",
-      "NOVEDADES NOVIEMBRE 2026",
-      "Publisher BROADMAN HOLMAN",
-      "Section Devocional",
-      "TOP 40 DEVOCIONALES 2027"
-    ],
-    "description": "Este libro incluye 90 devocionales diseñados para guiarte a través de tu tiempo con Dios. Palabras del cielo profundizará la relación del lector con Dios al extraer implicaciones prácticas de la Escritura y aplicar los Valores y la sabiduría que se encuentran en ella a la vida diaria.",
-    "image": "https://covers.openlibrary.org/b/isbn/9781087771205-L.jpg",
-    "cover_source": "Open Library",
-    "url": "https://vidalibros.com.co/products/palabras-del-cielo"
   },
   {
     "id": 8054041018588,
